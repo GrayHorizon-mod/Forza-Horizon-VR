@@ -39,7 +39,7 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 5. Press `Ctrl+Space` to recenter (it also recenters automatically the first time the headset reports you’re wearing it).
 6. **First-time setup:** A welcome wizard appears in the headset offering to adjust picture trims, choose an upscaler and foveated rendering, and start Learning mode.
 7. **Adjust HUD & seating:** Press `F12` to open the in-headset menu for seat/head position, HUD panels, and video options. Navigate with Arrow keys, `Enter`, and `Esc`, or [bind a single wheel/controller button](HUD-AND-SEAT.md#using-the-menu-on-a-wheel-or-a-controller).
-8. Fine-tune HUD capture boxes if any gauge is clipped or two panels overlap (see [HUD-AND-SEAT.md](HUD-AND-SEAT.md)).
+8. Fine-tune HUD capture boxes if any gauge is clipped or two panels overlap.  See [HUD-AND-SEAT.md](HUD-AND-SEAT.md) for information and a menu summary.
 
 ### Learning mode (experimental)
 
