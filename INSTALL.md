@@ -1,104 +1,110 @@
-# Install
+# Installation
 
-Official downloads are only from the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest) page.
+Official downloads are available **only** on the [Releases](https://github.com) page. Download the zip matching your game:
 
-One zip per game, always the latest: [GrayHorizon-FH3.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH3.zip), [GrayHorizon-FH4.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH4.zip), [GrayHorizon-FH5.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH5.zip), or [GrayHorizon-FH6.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH6.zip).
+* **Forza Horizon 6:** [GrayHorizon-FH6.zip](https://github.com)
+* **Forza Horizon 5:** [GrayHorizon-FH5.zip](https://github.com)
+* **Forza Horizon 4:** [GrayHorizon-FH4.zip](https://github.com)
+* **Forza Horizon 3:** [GrayHorizon-FH3.zip](https://github.com) *(Uses a separate sandboxed launcher — see [Forza Horizon 3](#forza-horizon-3))*
 
-Forza Horizon 3 installs differently from the others: see [Forza Horizon 3](#forza-horizon-3).
+---
 
-## Steam
+## Automatic Install (FH4, FH5 & FH6)
+
+For **Forza Horizon 4, 5, and 6** (Steam or Game Pass / Microsoft Store), `GrayHorizon Settings.exe` handles the file installation automatically:
 
 1. Download the zip for your game.
-2. Right-click the game in Steam → Manage → Browse local files.
-3. Copy everything from the zip into that folder (next to `ForzaHorizon4.exe` / `ForzaHorizon5.exe` / `ForzaHorizon6.exe`):
-   - `xinput1_3.dll` (the mod) and `openxr_loader.dll`
-   - `GrayHorizon Settings.exe`
-   - `gh4vr.ini` / `gh5vr.ini` / `gh6vr.ini`
-   - FH4: the DLSS and FSR DLLs included in the zip. FH5: the FSR DLLs included in the zip
-4. Set the game settings (see [Quick start](README.md#quick-start)).
-5. Start the game with the headset connected and switch to cockpit view.
-6. Press `Ctrl+Space` to recenter. The mod also recenters automatically the first time the headset reports you are wearing it.
+2. Right-click the zip → **Extract All** into any folder (for example, on your Desktop or in `Downloads`).
+3. Open `GrayHorizon Settings.exe` in the extracted folder and select your game install when prompted.
+   * **Steam:** Copies the mod DLLs, Settings app, `.ini`, and upscaler DLLs directly into your game folder.
+   * **Game Pass / Microsoft Store:** Windows will ask for administrator permission to copy the files into your game's `Content` folder and rename `xinput1_3.dll` to `xinput1_4.dll`.
+4. Configure your in-game HUD and video settings (see [Quick start](README.md#quick-start)).
+5. Launch the game with your VR headset connected and press `Ctrl+Space` to recenter (the mod also auto-recenters the first time you put the headset on).
 
-Settings, log, HUD layout, seat positions, and performance files stay in the game folder (`gh4vr*`, `gh5vr*`, or `gh6vr*`).
+> [!TIP]
+> After auto-installing, you can launch `GrayHorizon Settings.exe` from the installed game folder (or your Start menu/shortcut) anytime—you no longer need the temporary extracted zip folder.
 
-Uninstall: delete the files you copied plus the `gh?vr*` files the mod created.
+---
 
-## Game Pass / Microsoft Store (FH5 and FH6 only)
+## Steam (Manual Install)
 
-FH4 is no longer sold or on Game Pass. Its old Store version cannot be modded — use the Steam version.  
-If you have FH4 progress on the old Store/Game Pass version, the separate [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) can move a profile to Steam (or back) if you own both and are signed in with the same Xbox account.
+If you prefer to copy the files yourself on Steam:
 
-1. In the Xbox app, right-click the game → Manage → Files. Browse to the install folder. The game is in the `Content` folder (example: `C:\XboxGames\Forza Horizon 6\Content`).
-   - Older installs may show an “Enable advanced management features” button — turn it on if present.
-2. Copy everything from the zip into that Content folder:
-   - `xinput1_3.dll`, `openxr_loader.dll`, `GrayHorizon Settings.exe`, and the `.ini`
-3. Windows will ask for administrator permission — allow it.
-4. Rename `xinput1_3.dll` to `xinput1_4.dll` in the Content folder. Game Pass versions load the mod under that name.
-5. Set the game settings (see [Quick start](README.md#quick-start)). Game Pass has its own video/HUD settings, separate from any Steam copy.
-6. Launch from the Xbox app with the headset connected and switch to cockpit view.
+1. Download the zip for your game.
+2. Right-click the game in Steam → **Manage** → **Browse local files**.
+3. Copy **all files** from the zip into that folder (next to `ForzaHorizon4.exe`, `ForzaHorizon5.exe`, or `ForzaHorizon6.exe`):
+   * `xinput1_3.dll` (the mod) and `openxr_loader.dll`
+   * `GrayHorizon Settings.exe`
+   * `gh4vr.ini` / `gh5vr.ini` / `gh6vr.ini`
+   * **FH4 only:** The DLSS and FSR DLLs included in the zip
+   * **FH5 only:** The FSR DLLs included in the zip
+4. Set your in-game video and HUD settings (see [Quick start](README.md#quick-start)).
+5. Start the game with your headset connected and switch to **cockpit view**.
+6. Press `Ctrl+Space` to recenter.
+
+> [!NOTE]
+> **File Locations:** Settings, logs, HUD layouts, seat positions, and performance files stay directly in the game folder (`gh4vr*`, `gh5vr*`, or `gh6vr*`).
+
+---
+
+## Game Pass / Microsoft Store (Manual Install — FH5 & FH6 Only)
+
+> [!IMPORTANT]
+> **Forza Horizon 4** is no longer sold or on Game Pass, and its old Microsoft Store version **cannot be modded**—use the Steam version instead. If you have FH4 progress on the old Store/Game Pass version, the separate [FH4 Save Converter](https://github.com) can transfer your profile to Steam (or back) if you own both versions on the same Xbox account.
+
+1. In the Xbox app, right-click the game → **Manage** → **Files** → **Browse** to open the install folder. The game executable lives inside the `Content` subfolder (example: `C:\XboxGames\Forza Horizon 6\Content`).
+   * *Older installs may show an **Enable advanced management features** button — turn it on first if present.*
+2. Copy **all files** from the zip into that `Content` folder (`xinput1_3.dll`, `openxr_loader.dll`, `GrayHorizon Settings.exe`, and the `.ini`).
+3. Allow administrator permission when Windows prompts you.
+4. **Rename `xinput1_3.dll` to `xinput1_4.dll`** in the `Content` folder (Game Pass versions load the mod under that name).
+5. Set your in-game video and HUD settings (see [Quick start](README.md#quick-start)). *(Note: Game Pass stores its own video/HUD settings separately from any Steam copy).*
+6. Launch from the Xbox app with your headset connected and switch to **cockpit view**.
 7. Press `Ctrl+Space` to recenter.
 
-**Where settings are stored:** the game cannot write to its own folder, so the mod keeps its files in `Documents\GrayHorizon\FH5` or `Documents\GrayHorizon\FH6`. The `.ini` in the Content folder is only the starting copy. Edit the one in Documents (or use GrayHorizon Settings, which uses that folder automatically).
+### Game Pass Notes
+* **Where settings are stored:** Windows prevents Store games from writing to their own install folder, so GrayHorizon keeps your active files in `Documents\GrayHorizon\FH5` or `Documents\GrayHorizon\FH6`. The `.ini` in the `Content` folder is only the initial starting copy—always edit the one in `Documents` or use `GrayHorizon Settings.exe` (which uses that folder automatically).
+* **Monitor Auto HDR:** If the game window on your monitor looks brighter or darker than the headset, Windows may be applying Auto HDR to Store games. That only affects the desktop monitor; disable Auto HDR in Windows Display Settings if you want them to match.
 
-Updates: GrayHorizon Settings replaces `xinput1_4.dll` and will ask for administrator rights if needed.
-
-Uninstall: delete the files you copied into Content and the `Documents\GrayHorizon\FH5` or `FH6` folder.
-
-**Note:** If the game window on your monitor looks brighter or darker than the headset, Windows may be applying Auto HDR to Store games. That only affects the monitor. Turn it off in Windows display settings if you want them to match.
+---
 
 ## Forza Horizon 3
 
-FH3 runs in Windows’ app sandbox. That changes two things:
+FH3 runs inside Windows' UWP app sandbox, which changes how it installs and launches:
 
-- **SteamVR must be installed.** GrayHorizon picks it for FH3, regardless of the default OpenXR runtime.  Without SteamVR the game simply starts without VR.
-- **FH3 is started from GrayHorizon Settings** (its **Start Forza Horizon 3** button).  You will be asked if you want to create a desktop shortcut.  If you accept, you can start FH3 from the shortcut in the future, otherwise you can start from the settings program, or directly by running "GrayHorizon FH3.exe".  SteamVR is required.  FH3 Data Out (telemetry for motion rigs, shakers and dashboards) is included.
+* **SteamVR is required:** GrayHorizon selects SteamVR for FH3 regardless of your default OpenXR runtime. Without SteamVR installed, the game launches flat without VR.
+* **Launch from GrayHorizon Settings:** Start FH3 using the **Start Forza Horizon 3** button in `GrayHorizon Settings.exe` (or the desktop shortcut it offers to create, or `GrayHorizon FH3.exe`). Launching from the Start menu or Xbox app does not load VR.
+* **Telemetry included:** Full **FH3 Data Out** telemetry (for motion rigs, bass shakers, and dashboards) is bundled.
+* **Intel Arc note:** The launcher does not load `FH3ArcFix` yet.
 
-**Microsoft Store install (the usual one, in `C:\Program Files\WindowsApps`):**
+### Microsoft Store Install (Standard, in `C:\Program Files\WindowsApps`)
+1. Unzip `GrayHorizon-FH3.zip` into a folder of your own (such as `Documents\GrayHorizon-FH3` or `D:\Games\GrayHorizon-FH3`)—**not** inside `Program Files`. Keep all extracted files together.
+2. Open `GrayHorizon Settings.exe` and press **Start Forza Horizon 3** (bottom right).
+3. Say **Yes** when asked to create a desktop shortcut so you can launch FH3 directly in the future (`GrayHorizon FH3.exe` also works—it opens Settings and launches the game the same way).
+   * *Note: `GrayHorizon FH3.exe` grants FH3 permission to read your mod folder without administrator rights and injects the mod. Some antivirus programs flag custom game launchers—if yours blocks `GrayHorizon FH3.exe`, add an exclusion for this folder.*
 
-- Unzip `GrayHorizon-FH3.zip` into a folder of your own (Documents, `D:\Games`, ...), not into Program Files. Keep its files together.
-- Open `GrayHorizon Settings.exe` and press **Start Forza Horizon 3** (bottom right). Say yes to the desktop shortcut it offers, and start FH3 from that from then on. `GrayHorizon FH3.exe` still works: it opens GrayHorizon Settings and starts the game the same way.
+### Unlocked / Loose Folder Copy of FH3
+1. If your install has a developer mode option, turn it on.
+2. Close FH3, rename the game's `GFSDK_Aftermath_Lib_UWP.x64.dll` to `gfsdk_orig.dll`, and copy all files from `GrayHorizon-FH3.zip` into the game folder. *(If `gfsdk_orig.dll` is already there, the mod is already installed—skip the rename so you don't overwrite the game's original DLL).*
+3. Open `GrayHorizon Settings.exe` and press **Start Forza Horizon 3** (and accept the desktop shortcut prompt if desired).
+   * *Note: If started from the Start menu or Xbox app on a loose copy, VR still works, but OpenXR Toolkit settings and FH3 Data Out will not work and a warning message will appear (`start_note=0` in `gh3vr.ini` turns this message off).*
 
-- The launcher (`GrayHorizon FH3.exe`, which GrayHorizon Settings uses) gives FH3 permission to read that one folder (no administrator rights needed) and starts the game with the mod. FH3 started from the Start menu or the Xbox app does not use VR. Some antivirus programs distrust launchers that load a mod into a game this way. If yours blocks `GrayHorizon FH3.exe`, allow it for this folder.
+### FH3 Details & Features
+* **Where files are stored:** The sandbox only lets FH3 write to its own data folder: `%LOCALAPPDATA%\Packages\Microsoft.OpusPG_8wekyb3d8bbwe\LocalState` (paste that path into File Explorer's address bar). Your `gh3vr*` settings, logs, HUD layout, and seat positions live there, and `F3` screenshots go into its `Screenshots` subfolder. `GrayHorizon Settings.exe` finds this folder automatically.
+* **DLSS:** NVIDIA stores its DLSS files in `C:\ProgramData\NVIDIA\NGX`, which the Windows sandbox cannot read:
+  * *Standard Microsoft Store install:* DLSS will not start, even with folder permission (NVIDIA's driver rejects it with `0xbad00002` in the log). Use **FSR** or **TAA** there.
+  * *Loose folder copy:* DLSS works once FH3 is granted read permission. Open **Command Prompt as administrator** and run this once (the uninstaller shows the command to revert it):
+    ```cmd
+    icacls "C:\ProgramData\NVIDIA\NGX" /grant "*S-1-15-2-1987231219-3494637732-3076478737-3503969843-3465841799-2831659819-1889736820:(OI)(CI)(RX)"
+    ```
+* **OpenXR Toolkit:** Works in FH3 when launched from GrayHorizon Settings or `GrayHorizon FH3.exe`. On a new install it starts disabled—tick **Allow OpenXR Toolkit** under **GrayHorizon Settings → Options** first. Due to sandbox limits, features requiring extra DLL access (such as eye tracking) are unavailable in FH3.
+* **FH3 Data Out (Telemetry):** Because FH3 never received the native Data Out option of later games, `FH3DataOut.exe` (included beside GrayHorizon Settings) sends the exact same UDP telemetry packet from outside the game for SimHub, FlyPT Mover, DR Sim Manager, and similar tools.
+  * On GrayHorizon Settings' **Data Out** tab, tick **Start FH3 Data Out with the game** and configure up to three `address:port` destinations (SimHub listens on `127.0.0.1:8888` by default). It launches minimized with FH3 and closes when the game exits. Standalone settings are stored in `FH3DataOut.ini` (see `FH3 Data Out.html` in the zip for more details).
 
-**A copy of FH3 in a normal folder you can write to:** 
+---
 
-- If your install has a developer mode, turn that option on.
+## ReShade (Optional)
 
-- Close FH3, rename the game’s `GFSDK_Aftermath_Lib_UWP.x64.dll` to `gfsdk_orig.dll`, copy all the files from the zip into the game folder. If `gfsdk_orig.dll` is already there, the mod is installed: skip the rename, or it replaces the game’s own DLL with the mod.
-- Open GrayHorizon Settings.exe and press Start Forza Horizon 3. You will be asked if you want to create a desktop shortcut. If you accept, you can start FH3 from the shortcut in the future, otherwise you can start from the settings program, or directly by running "GrayHorizon FH3.exe".  If started from the Start menu or the Xbox app, VR still works, but OpenXR Toolkit's settings and FH3 Data Out don't and a message stating this will appear  (`start_note=0` in `gh3vr.ini` turns the message off).
+GrayHorizon can render [ReShade](https://reshade.me) effects (sharpening, color grading, LUTs, etc.) inside the headset across all four games on both Steam and Game Pass. GrayHorizon loads ReShade directly, so you do not need to run ReShade's own installer.
 
-**Where its files are:** the sandbox only lets FH3 write to its own data folder, `%LOCALAPPDATA%\Packages\Microsoft.OpusPG_8wekyb3d8bbwe\LocalState` (paste that into Explorer’s address bar). The settings, log, HUD layout and seat positions are there (`gh3vr*`), and F3 screenshots go into its `Screenshots` folder. GrayHorizon Settings finds them by itself.
-
-**DLSS:** NVIDIA keeps its DLSS files in `C:\ProgramData\NVIDIA\NGX`, which the sandbox cannot read.  On the Microsoft Store install, DLSS does not start, even with permission: NVIDIA’s driver turns it down (`0xbad00002` in the log). Use FSR or TAA there.
-
-On a copy in a normal folder, DLSS works once FH3 has that permission. Open Command Prompt as administrator and run this once (the uninstaller shows the command to take it back):
-
-```
-icacls "C:\ProgramData\NVIDIA\NGX" /grant "*S-1-15-2-1987231219-3494637732-3076478737-3503969843-3465841799-2831659819-1889736820:(OI)(CI)(RX)"
-```
-
-**OpenXR Toolkit:** works in FH3 when started from GrayHorizon Settings or "GrayHorizon FH3.exe".  Due to the sandbox, its access to other DLLs, such as needed for eye tracking, is not available in FH3.
-
-**FH3 Data Out:** FH3 never got the Data Out telemetry option of the later games. `FH3DataOut.exe`, included beside GrayHorizon Settings, sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. On GrayHorizon Settings' **Data Out** tab, tick **Start FH3 Data Out with the game** and set where it sends to (up to three address:port destinations; SimHub listens on `127.0.0.1:8888` unless set otherwise). It then starts minimized with FH3 and closes with it. Its settings are kept in `FH3DataOut.ini` beside it, which you can also edit by hand when running it on its own. More in `FH3 Data Out.html` in the download.
-
-**Intel Arc:** the launcher does not load FH3ArcFix yet.
-
-**Uninstall:** close FH3 and GrayHorizon Settings, run `Uninstall GrayHorizon FH3.cmd` from the mod’s folder (it says what it will do and asks first; it also removes the desktop shortcut), then delete the folder. The mod never changes the game’s files or your saves. On a copy in a normal folder, also rename `gfsdk_orig.dll` back.
-
-## Updates
-
-GrayHorizon Settings checks the GitHub Releases page when it opens. If a newer version exists, an update button appears.  
-- The game must be closed.  
-- Only the mod’s files are replaced. Your `.ini` and HUD layout are left alone.  
-- Every update is signature-checked. A download that does not match is thrown away and nothing changes.  
-- If GrayHorizon Settings itself was updated, it restarts.  
-- `gh?vr_update.log` records every check and install (Game Pass: in `Documents\GrayHorizon\FH5` or `FH6`).  
-- Only GrayHorizon Settings contacts the internet, and only for this check. The mod itself does not.  
-- The version is shown in GrayHorizon Settings, and on the Details tab of the mod DLL in Explorer.  
-- You can turn the check off in Settings.
-
-## Uninstall summary
-
-- Steam: delete the DLLs, Settings exe, and the `gh?vr*` files in the game folder.  
-- Game Pass: delete the files in the Content folder and the `Documents\GrayHorizon\FH*` folder.
-- FH3: run `Uninstall GrayHorizon FH3.cmd`, then delete the mod’s folder.
+1. Close the game. In **GrayHorizon Settings → Options**, press **Set up ReShade...** next to **ReShade effects in VR**, and confirm.
+2. Settings downloads ReShade and its default shaders, configures them for the game, and ticks **ReShade effects in VR** (`reshade=1`). This takes about a minute; the status line shows progress.
