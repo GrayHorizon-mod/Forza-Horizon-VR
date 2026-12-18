@@ -108,3 +108,34 @@ GrayHorizon can render [ReShade](https://reshade.me) effects (sharpening, color 
 
 1. Close the game. In **GrayHorizon Settings → Options**, press **Set up ReShade...** next to **ReShade effects in VR**, and confirm.
 2. Settings downloads ReShade and its default shaders, configures them for the game, and ticks **ReShade effects in VR** (`reshade=1`). This takes about a minute; the status line shows progress.
+3. 3. Start the game, press Home on your keyboard to open the ReShade overlay on your monitor, and tick the effects you want. They appear in the headset immediately.
+[!TIP]
+Press Set up ReShade... once per game you want ReShade in. Pressing it again later updates ReShade to the newest version while preserving your presets and active effects. To turn ReShade off, untick ReShade effects in VR.
+
+## How ReShade Works in GrayHorizon
+
+- **What gets downloaded:** Settings downloads ReShade with full add-on support from reshade.me (required for VR sync; Settings verifies ReShade's digital signature and extracts only ReShade64.dll without running ReShade's installer) along with ReShade's two default shader packs from GitHub (Standard effects and SweetFX). ReShade is created by crosire, not GrayHorizon.
+- **Where files go:** Inside the active mod folder where GrayHorizon's .ini lives (the game folder on Steam, Documents\GrayHorizon\FH5 or FH6 on Game Pass, or FH3's mod/data folders). The DLL is placed in a ReShade subfolder, shaders in reshade-shaders, and configs in ReShade.ini and ReShadePreset.ini. Nothing is written to C:\Program Files\WindowsApps.
+- **FH3 behavior:** Always start FH3 from GrayHorizon Settings. With ReShade effects in VR ticked, Settings copies ReShade into the FH3 folder as d3d12.dll on launch, and renames it to d3d12.dll.off when unticked.
+- **Automatic monitor-to-headset sync:** ReShade maintains separate effect states for the monitor and headset (ReShadeVR.ini). GrayHorizon automatically mirrors your preset, active effects, order, and settings from the monitor overlay to the headset. It disables ReShade's built-in Effect Runtime Sync add-on to prevent double-reloading frame rate drops (reshade_builtin_sync=1 in the .ini reverts to ReShade's built-in sync).
+- **Zero-cost monitor preview while driving:** Running ReShade on the desktop monitor costs nearly as much GPU time as running it in the headset. While VR is active, GrayHorizon automatically turns off ReShade effects on the monitor whenever the Home overlay is closed, and turns them back on when you open the overlay to adjust settings (reshade_monitor=1 keeps monitor effects on at all times, including for desktop screenshots). This is handled by the GrayHorizon ReShade add-on.
+- **No global OpenXR conflicts:** If you previously disabled ReShade's OpenXR layer in the Windows Registry because of issues in other VR games, leave it off—GrayHorizon activates the layer solely for Forza without double-loading, and works alongside OpenXR Toolkit and motion compensation.
+- **Depth effects disabled by default:** ReShade's Generic Depth add-on checks every draw call (causing heavy FPS loss) and only aligns with one eye in VR, breaking depth effects like MXAO and Depth of Field. Color and sharpening shaders do not need it, so GrayHorizon disables it automatically (reshade_depth=1 re-enables it).
+- **Performance & custom shaders:** Every shader runs at full headset resolution per eye—if you enable heavy effects, re-run Learning mode so resolution scaling accounts for the extra load. You can add extra shader packs by dropping them into reshade-shaders\Shaders and reshade-shaders\Textures.
+- **Using an existing ReShade install:** If you already ran ReShade's own installer with full add-on support targeting OpenXR, simply tick ReShade effects in VR. GrayHorizon loads C:\ProgramData\ReShade\ReShade64.dll by default (override with reshade_dll). On Game Pass, use the button in GrayHorizon Settings instead of ReShade's installer.
+
+## Updates
+
+GrayHorizon Settings.exe checks the GitHub Releases page whenever it opens (this is the only component that connects to the internet, and you can disable the check in Settings). If a newer release is available, an Update button appears:
+- Make sure the game is closed before updating.
+- Every download is cryptographically signature-checked—if a file fails verification, it is discarded and nothing is modified.
+- Only the mod binaries are replaced; your .ini config, HUD layouts, and seat positions are untouched.
+- On Game Pass, Settings replaces xinput1_4.dll and prompts for administrator permission if needed. If GrayHorizon Settings.exe itself updates, it restarts automatically.
+- Update activity is logged to gh?vr_update.log (located in Documents\GrayHorizon\FH5 or FH6 on Game Pass).
+- You can check your installed version inside GrayHorizon Settings or on the Details tab of the mod DLL in File Explorer.
+
+## Uninstalling
+
+- **Steam:** Delete the copied DLLs, GrayHorizon Settings.exe, ReShade folders (if installed), and all gh?vr* files in the game folder.
+- **Game Pass:** Delete the mod files in the game's Content folder, then delete the Documents\GrayHorizon\FH5 or FH6 folder.
+- **Forza Horizon 3:** Close FH3 and GrayHorizon Settings, run Uninstall GrayHorizon FH3.cmd from your mod folder (it shows what it will remove, asks first, and deletes the desktop shortcut), then delete the mod folder. (On a loose-folder copy, also rename gfsdk_orig.dll back to GFSDK_Aftermath_Lib_UWP.x64.dll).
