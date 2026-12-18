@@ -1,15 +1,13 @@
 # GrayHorizon: VR mods for Forza Horizon 3, 4, 5 and 6
 
-Not affiliated with Playground / Turn 10 / Xbox / Microsoft.  Use at your own risk.
+Not affiliated with Playground / Turn 10 / Xbox / Microsoft. Use at your own risk.
 
-Four separate injectors (one per game) that share the same design and the same settings program.  
-Each gives a 3D cockpit view and 3D chase cams with full head tracking through OpenXR.
+Four separate injectors (one per game) that share the same design and settings program, putting most of the game into stereo 3D with full OpenXR head tracking—cockpit, exterior cameras, and menus included.
 
-GrayHorizon is free.  If it provides enjoyment for you, [tips are welcome](https://www.ko-fi.com/GrayHorizon), but you are under no obligation to do so.
+GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https://ko-fi.com), though you are under no obligation to do so.
 
-**Official downloads are only from the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest) page.**  
-**Latest download:** [FH3](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH3.zip) · [FH4](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH4.zip) · [FH5](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH5.zip) · [FH6](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH6.zip) (one zip per game).  
-The full list of changes is on the [release page](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest).
+**Official downloads are only from the [Releases](https://github.com) page.**  
+**Latest download:** [FH3](https://github.com) · [FH4](https://github.com) · [FH5](https://github.com) · [FH6](https://github.com) (one zip per game) · [Full changelog](https://github.com)
 
 <p align="center" width="100%">
 <img src="media/fh3-hot-wheels.jpg" alt="FH3 Hot Wheels — minimap and speedometer in the cockpit, an event flag out in the world" width="24%">
@@ -18,65 +16,64 @@ The full list of changes is on the [release page](https://github.com/GrayHorizon
 <img src="media/fh6-tokyo.jpg" alt="FH6 Tokyo — minimap on the dash" width="24%">
 </p>
 
+## Features
+
+- **Full 3D views & cameras:** Stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode, photo mode, Forzavista, and cutscenes.
+- **VR floating menus:** Pause menus, the garage, and the map float on a virtual screen in front of you.
+- **Performance & scaling:** Built-in frame generation at half frame rate, stable cockpit camera (removes head-bob / G-force lean for motion rigs), canted per-eye rendering, optional foveated rendering, and picture trim.
+- **Upscaling & anti-aliasing:** Supports DLSS (NVIDIA RTX), FSR (any GPU), or the mod's built-in TAA.
+- **Learning mode:** Automatically finds the best picture size, render scale, and frame rate mode for your PC in around 10-15 minutes while you play.
+- **Custom HUD & seating:** Floating per-car HUD panels (minimap, speedometer, race info, etc.) and auto-saved per-car seat/head positions.
+- **3D screenshots & ReShade:** Capture 3D screenshots viewable inside your headset, plus optional [ReShade](INSTALL.md#reshade-optional) effects in VR installed with one click in Settings.
+- **Toolkit & motion compensation:** Supports OpenXR Toolkit (enable under **Options** in Settings) and OpenXR motion compensation.
+- **Easy control & telemetry:** Full `F12` in-headset menu (or single-button wheel/controller navigation), a toggle in Settings to disable the mod without uninstalling, and full **FH3 Data Out** telemetry matching FH4/5/6.
+
 ## Quick start
 
-1. Download the zip for your game (the links at the top, or from Releases).
-2. Extract the files next to the game’s `.exe`:
-   - Steam: right-click the game → Manage → Browse local files.
-   - Game Pass / Microsoft Store (FH5 & FH6 only): Xbox app → Manage → Files → Content folder. Rename `xinput1_3.dll` to `xinput1_4.dll`.
-   - FH3 (Microsoft Store) is different: unzip it into a folder of your own, open `GrayHorizon Settings.exe` and press **Start Forza Horizon 3**. You will be asked if you want to create a desktop shortcut.  If you accept, you can start FH3 from the shortcut in the future, otherwise
-   you can start from the settings program, or directly by running "GrayHorizon FH3.exe".  SteamVR is required.  FH3 Data Out (telemetry for motion rigs, shakers and dashboards) is included. See [Forza Horizon 3](INSTALL.md#forza-horizon-3).
-3. HUD and gameplay: Make sure your HUD Safe Frame is set to the default.  These are Horizontal 7 / Vertical 20 in FH3, Horizontal 8 / Vertical 37 in FH4, and Horizontal 5 / Vertical 9 in FH5 and FH6. In FH6, set Radar position to Center right.
-4. Launch with the headset connected and switch to cockpit view.
+1. Download the zip for your game from the links above or the [Releases](https://github.com) page.
+2. **Install:**
+   - **FH4, FH5, and FH6 (Steam or Game Pass):** Right-click the zip → **Extract All**, open `GrayHorizon Settings.exe` in the extracted folder, and pick your game to auto-install (Game Pass prompts for administrator permission). Prefer to copy the files yourself? See [manual install](INSTALL.md#steam-manual-install).
+   - **FH3 (Microsoft Store):** Unzip into a folder of your own (not `Program Files`), open `GrayHorizon Settings.exe`, and click **Start Forza Horizon 3**. Accept the desktop shortcut prompt if you want one-click launches later (`GrayHorizon FH3.exe` also works). Requires **SteamVR**; includes **FH3 Data Out**. See [Forza Horizon 3](INSTALL.md#forza-horizon-3).
+3. **HUD & game defaults:** Keep HUD Safe Frame set to the default (**FH3:** H 7 / V 20 · **FH4:** H 8 / V 37 · **FH5 & FH6:** H 5 / V 9). In **FH6**, set Radar position to **Center right**.
+4. Launch the game with your headset connected.
 5. Press `Ctrl+Space` to recenter (it also recenters automatically the first time the headset reports you’re wearing it).
-6. Adjust the seat/head position, HUDs, video options with the `F12` key to bring up menu.  By default, use the arrow keys, `Enter`, and `ESC` to navigate.  For easier use, you can [use your wheel or controller](HUD-AND-SEAT.md#using-the-menu-on-a-wheel-or-a-controller), which only requires one dedicated button.
-7. While the screen capture areas for the HUDs should be close, you might be missing part of a gauge, or have two HUDs overlapping each other.  See [HUD-AND-SEAT.md](HUD-AND-SEAT.md) for information on adjusting this.
+6. **First-time setup:** A welcome wizard appears in the headset offering to adjust picture trims, choose an upscaler and foveated rendering, and start Learning mode.
+7. **Adjust HUD & seating:** Press `F12` to open the in-headset menu for seat/head position, HUD panels, and video options. Navigate with Arrow keys, `Enter`, and `Esc`, or [bind a single wheel/controller button](HUD-AND-SEAT.md#using-the-menu-on-a-wheel-or-a-controller).
+8. Fine-tune HUD capture boxes if any gauge is clipped or two panels overlap (see [HUD-AND-SEAT.md](HUD-AND-SEAT.md)).
 
-**Learning mode:  --Experimental--** 
-- The mod can help adjust your resolution and scaling for optimum performance and the best quality in usually around 10 minutes.
-- The first startup with a new headset runs initial setup, and the headset will ask you to restart the game.
-- The next few times (generally only 3 but up to 5) the game is started, learning begins: drive at least 3 minutes, then restart anytime after the headset says so.
-- After learning mode is complete, the size it learned for your PC will be saved.  Please note the image or fps may get worse before getting better when learning mode is active as different adjustments are measured.  See [Learning mode](SETTINGS.md#learning-mode).
+### Learning mode (experimental)
 
-Uninstall = delete the files you copied (and the `Documents\GrayHorizon` folder on Game Pass). FH3: run `Uninstall GrayHorizon FH3.cmd` (it also removes the desktop shortcut), then delete its folder.
+Learns the best picture size, render scale, and frame rate mode for your PC in a few short drives (~10 minutes) with no game restarts required:
 
-Full install steps, Game Pass notes, and the FH4 Save Converter are in [INSTALL.md](INSTALL.md).
+- New headsets see welcome pages first (trims, upscaler, foveated rendering); the final page launches Learning mode.
+- Drive somewhere busy. **FH5** and **FH6** adjust sizes while you drive; **FH3** and **FH4** ask you to pause for each change. Image quality or FPS may temporarily drop while sizes are tested.
+- When finished, pause the game to choose **Smooth** (full rate) or **Sharp** (half rate + frame generation). Re-run anytime from the headset menu (**System → Learning mode**), such as after changing trims or graphics settings (see [Learning mode](SETTINGS.md#learning-mode)).
+
+### Uninstall
+
+- **FH4 / FH5 / FH6:** Delete the mod's files from the game folder (plus `Documents\GrayHorizon` on Game Pass).
+- **FH3:** Run `Uninstall GrayHorizon FH3.cmd` (also removes the desktop shortcut), then delete its folder.
+
+Full install steps, Game Pass notes, and the [FH4 Save Converter](https://github.com) are in [INSTALL.md](INSTALL.md).
 
 ## Compatibility
 
 | Game | Tested version | Notes |
 |------|----------------|-------|
-| Forza Horizon 3 | Microsoft Store 1.0.125.x | Microsoft Store, started from GrayHorizon Settings (or its desktop shortcut). SteamVR only (FH3 runs in Windows’ app sandbox). See [Forza Horizon 3](INSTALL.md#forza-horizon-3). |
-| Forza Horizon 4 | Steam 1.478.564.0 | Steam only. Use the [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) to move progress from the old Store/Game Pass version. |
+| Forza Horizon 3 | Microsoft Store 1.0.125.x | Microsoft Store only; launch from GrayHorizon Settings or its desktop shortcut. SteamVR only (runs in Windows’ app sandbox). See [Forza Horizon 3](INSTALL.md#forza-horizon-3). |
+| Forza Horizon 4 | Steam 1.478.564.0 | Steam only. Use [FH4 Save Converter](https://github.com) to move progress from the old Store/Game Pass version. |
 | Forza Horizon 5 | Steam 1.688.109.0 / Store 3.688.109.0 and later | Steam and Game Pass / Microsoft Store |
 | Forza Horizon 6 | Steam 6.461.691.0 / Store 3.461.691.0 and later | Steam and Game Pass / Microsoft Store |
 
-A game update can potentially break the hooks.  FH6 has been built to generally survive updates.
-
-## Features
-
-- 3D cockpit with head tracking
-- 3D chase cameras with 360 degree support (use right mouse button, then drag left or right)
-- Built in frame generation when running at half frame rate
-- Stable cockpit camera (removes game head-bob / g-force lean) - great for motion simulators
-- Learning mode: finds the best picture and scaling size for your PC, usually in less than 10 minutes
-- HUD broken into floating panels you can place per car (minimap, speedometer, race info, etc.)
-- Seat/head position adjustable per car and automatically saved
-- Canted per-eye rendering, optional foveated rendering and picture trim
-- Supports DLSS (NVIDIA RTX) or FSR (any graphics card), or the mod’s own TAA
-- In-headset menu (F12, or use wheel/controller) allows control of everything without removing your headset
-- The mod can be fully disabled while staying installed by an option in the settings program
-- OpenXR tooolkit is supported (ReShade support coming soon)
-- Motion compensation via OpenXR is supported
-- When using FH3, full data out support is included, same format as FH4/5/6.  Great for motion rigs, dashboards, etc. 
+Game updates can potentially break hooks; FH6 has been built to generally survive updates.
 
 ## Requirements
 
-- One of the game versions above (own the game; this does not include any game files)
-- A PC VR headset with an OpenXR runtime.  **FH3 works with SteamVR only.** See [SteamVR](TECHNICAL.md#steamvr) for more information.
-- NVIDIA RTX for DLSS. FSR and the mod's own TAA work on any card.
+- A supported game version above (own the game; no game files are included).
+- A PC VR headset with an OpenXR runtime (**SteamVR only** for FH3; see [SteamVR](TECHNICAL.md#steamvr)).
+- NVIDIA RTX for DLSS. FSR and the mod's own TAA work on any GPU.
 
-Online play is at your own risk. The mods hook camera and rendering.
+Online play is at your own risk because the mods hook camera and rendering.
 
 ## More
 
@@ -85,16 +82,15 @@ Online play is at your own risk. The mods hook camera and rendering.
 - [HUD layouts, seat position, headset menu](HUD-AND-SEAT.md)
 - [Performance notes & suggested settings](PERFORMANCE.md)
 - [Technical details, SteamVR and known issues](TECHNICAL.md)
+- [GrayHorizon on UnflatVR](https://unflatvr.com/game/pcvr/grayhorizon-grayhorizon-mod/)
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/issues) or join the discussion in the [GrayHorizon Flat2VR Modding Discord channel](https://discord.com/channels/747967102895390741/1561119008768663643).
+Open an [issue](https://github.com) or join the [Flat2VR Modding Discord](https://discord.com) and visit the [GrayHorizon channel](https://discord.com).
 
-If opening an issue:
-
-1. Try safe mode first (`safe_mode=1`, or the box in GrayHorizon Settings). If the problem is gone, turn the extras back on one at a time.
-2. Attach the log from a run where it happened. Steam: the game folder (`gh4vr.log` / `gh5vr.log` / `gh6vr.log`). Game Pass: `Documents\GrayHorizon\FH5` or `FH6`. FH3: `%LOCALAPPDATA%\Packages\Microsoft.OpusPG_8wekyb3d8bbwe\LocalState` (`gh3vr.log`; paste the path into Explorer’s address bar). The log is replaced at each launch. The previous three are kept as `...prev1.log` to `...prev3.log`. The `==== summary` block lists your GPU, headset, OpenXR runtime and the settings. If the game crashed, the end of the log says where.
-3. Say what you saw and when: in the cockpit or a menu, one eye or both, and which key or button you had just pressed.
-   
+1. **Test safe mode:** Toggle safe mode on GrayHorizon Settings' **Tools** page. If the issue disappears, re-enable extras one at a time to isolate it.
+2. **Generate a support package:** In **GrayHorizon Settings → Tools**, click **Make a support package...** to save a single zip to your desktop containing your settings, the last four session logs, the performance summary, PC/VR runtime specs, and recent crash reports (with an option to include your latest headset screenshot). Your Windows username and PC name are scrubbed automatically, and nothing is uploaded. Create this right after the issue occurs and attach the zip to your issue.
+3. **Describe what happened:** Note whether you were in the cockpit or a menu, whether it affected one eye or both, and which key or button you had just pressed.
 
 Source is not public yet.
+
