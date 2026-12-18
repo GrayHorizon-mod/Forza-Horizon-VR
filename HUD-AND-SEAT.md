@@ -2,113 +2,146 @@
 
 ## HUD elements
 
-The mod takes the game’s HUD apart into separate elements (minimap, speedometer, radar, race info / lap times, pop-ups, etc.) and places each one as a floating panel in the cockpit.
+GrayHorizon splits the game's flat HUD into individual floating panels in the cockpit (minimap, speedometer, FH6 radar, race info / lap times, pop-ups, etc.):
 
-- Turn an element off and it disappears from both the cockpit and the main view.
-- The Speedometer row (or the panels hotkey) hides/shows the speedometer for the current session.
-- `hud_panels=3` in the ini turns the whole system off and leaves the game’s flat HUD.
-- A new install starts with the speedometer on and no background behind any element. Set your own in Adjust HUD.
+- **Individual toggles:** Turning an element off removes it from both the cockpit and the main view.
+- **Quick speedometer toggle:** Use the **Speedometer** row in the menu (or the panels hotkey) to hide or show the speedometer for your current session.
+- **Disable floating panels:** Set `hud_panels=3` in the `.ini` to turn the panel system off completely and leave the game's standard flat HUD.
+- **Default look:** A fresh install starts with the speedometer enabled and no background behind any panel. Customize backgrounds and opacity in **Adjust HUD**.
 
-## Calibrating/adjusting the HUD for first time use
+---
 
-The HUDs have been set to be as close as possible, as long as the correct HUD safe frame values are set.  However, due to the different shapes and sizes of headsets, manual calibration may be required for a perfect fit.
+## First-time HUD calibration
 
-- Press F12 (or the menu hotkey/button you set) to open the menu, then choose **Adjust HUD**.
-- Select the element that is not right, such as a speedo that is missing part of the gauge
-- Select **Capture area**
-- Generally, the size will be correct, but the area that is being captured might be slightly out of place.  Select **Move it** and use the arrows to get a perfect capture.
-- Exit the menu.  The capture area will be saved and used for all cars.
+Default HUD capture areas are pre-aligned for standard HUD Safe Frame settings (**FH3:** H 7 / V 20 · **FH4:** H 8 / V 37 · **FH5 & FH6:** H 5 / V 9). Because headset lenses and field-of-view shapes vary, you may need a quick calibration if a gauge is clipped or panels overlap:
+
+1. Press `F12` (or your bound menu button) and select **Adjust HUD**.
+2. Use **Element** (Left/Right) to select the panel that needs fixing (for example, a speedometer missing its outer edge).
+3. Select **Capture area** → **Move it**, then use the arrow keys / D-pad to frame the gauge cleanly.
+4. Exit the menu. Capture areas are saved globally and apply to all cars.
+
+---
 
 ## Arranging the HUD
 
-Press F12 (or the menu hotkey/button you set) to open the menu, then choose **Adjust HUD**.
+Press `F12` (or your bound button) to open the menu, highlight **Adjust HUD** on the left sidebar, and press `Enter` or `Right`.
 
-<img src="media/menu-adjust-hud.png" alt="Adjust HUD: element, on / off, move, distance, size, opacity, background, capture area, save as the default" width="420">
+<img src="media/menu-adjust-hud.png" alt="Adjust HUD menu showing categories on the left (Cockpit, Adjust HUD, View, Graphics, System) and controls on the right (Element, On / off, Move it, Distance, Size, Opacity, Background, Capture area, Save as the default for all cars)" width="520">
 
 | Row | Action |
 |-----|--------|
-| Element | Left/right to pick which one |
-| On/off | Toggle this element |
-| Move it | Enter, then arrows move it (1 cm steps). Enter or Back when done |
-| Distance | Nearer / farther |
-| Size | Smaller / larger |
-| Opacity | 0–100% (always-on elements only) |
-| Background | Black background underneath (0–100%) |
-| Capture area | Move/resize the on-screen area the HUD captures |
-| Save as default for all cars | Makes the current layout the default |
+| **Element** | Left / Right to choose a HUD panel (e.g., `map`, `speedo`, `radar`, `race info`) |
+| **On / off** | Toggle the selected panel on or off |
+| **Move it** | Press Enter, then use Arrows / D-pad to move in 1 cm steps (Enter or Back when done) |
+| **Distance** | `< nearer / farther >` |
+| **Size** | `< smaller / larger >` |
+| **Opacity** | 0–100% transparency *(always-on panels only)* |
+| **Background** | Add a black backdrop behind the panel from 0–100% *(always-on panels only)* |
+| **Capture area** | Open submenu to move or resize the on-screen region captured for this panel |
+| **Save as the default for all cars** | Overwrite the global default layout with your current layout |
 
-Back saves the layout for the current car and returns to the main menu.  
-Hold a direction to repeat.
+- **Saving & repeating:** Pressing **Back** saves the layout for the current car (shown at the top left under the version badge) and returns to the category list. Hold any direction to repeat.
+- **Always-on panels:** Opacity and Background apply only to persistent elements (map, speedometer, drive mode box, and FH6 radar).
+- **Direct keyboard shortcuts (while Adjust HUD is open):**
+  - `Tab` / `Ctrl+Tab`: Next element / Toggle on or off
+  - `Arrows` (`Shift` = 1 mm) / `PgUp` & `PgDn`: Move panel / Farther & nearer
+  - `+` / `-` and `Ctrl` + `+` / `-`: Size / Opacity
+  - `Ctrl+PgUp` / `Ctrl+PgDn`: Background opacity
+  - `Alt+Arrows` (`Shift` = 10 px) / `Ctrl+Arrows`: Move / Resize capture area
 
-Opacity and background only apply to always-on elements (map, speedometer, drive mode box, FH6 radar).
+---
 
-While Adjust HUD is open, the old calibration keys work too: Tab (next element), Ctrl+Tab (on / off), arrows (move; Shift = 1 mm), PgUp / PgDn (farther / nearer), + / - (size), Ctrl + plus / minus (opacity), Ctrl+PgUp / PgDn (background), Alt + arrows (move the capture area; Shift = 10 pixels), Ctrl + arrows (resize it).
+## Per-car HUD layouts
 
-## HUD layout per car
+Because cockpit dash heights vary (for example, a tall truck vs. a low sports car), GrayHorizon tracks layouts per vehicle automatically:
 
-All HUDs can be moved so they look right. In a large truck you may want the race info higher than in a small car.
+- **Automatic detection:** The mod identifies vehicles by their internal game name (such as `aud_rs4_06`)—no manual profile setup needed.
+- **Per-car overrides:** The first time you edit a HUD layout inside a car, that car receives its own copy of the default layout and auto-saves changes when you exit the menu.
+- **Updating defaults:** **Save as the default for all cars** updates the baseline layout for future cars without overwriting vehicles that already have custom layouts. Capture areas are always saved globally.
 
-The first time you edit the HUD in a car, that car gets its own copy of the default layout.  
-Changes are saved automatically when you exit the menu.  
-“Save as the default for all cars” updates the default without touching cars that already have their own layout.
+### Config files & resetting
+Layout files live alongside your `.ini` (in the game folder on Steam, `Documents\GrayHorizon\FH5` or `FH6` on Game Pass, or `LocalState` on FH3):
+- `gh3vr_panels.ini` / `gh4vr_panels.ini` / `gh5vr_panels.ini` / `gh6vr_panels.ini` — global default layout and capture areas
+- `gh3vr_car_hud.ini` / `gh4vr_car_hud.ini` / `gh5vr_car_hud.ini` / `gh6vr_car_hud.ini` — per-car layout sections (e.g., `[aud_rs4_06]`)
 
-Capture areas are for the on-screen HUD capture, not the car, and are saved globally.
+To revert the current car to the default layout, use **System → Reset this car's HUD layout** in the headset menu (or delete its `[car_name]` section from `gh*vr_car_hud.ini`). To restore the mod's original built-in layout, use **Reset to defaults** in `GrayHorizon Settings.exe` (**Options** tab) with **HUD layouts** checked.
 
-The mod knows which car you are in by the car’s own name in the game (for example `aud_rs4_06`), so per-car layouts and seat positions need no setup.
-
-Files (next to the ini, in `Documents\GrayHorizon\FH*` on Game Pass, or in FH3’s `LocalState`):
-- `gh3vr_panels.ini` / `gh4vr_panels.ini` / `gh5vr_panels.ini` / `gh6vr_panels.ini` — default layout and capture areas
-- `gh3vr_car_hud.ini` / `gh4vr_car_hud.ini` / `gh5vr_car_hud.ini` / `gh6vr_car_hud.ini` — one section per car (`[aud_rs4_06]`)
-
-Delete a car’s section to put it back on the default. To start over with the built-in layout, use **Reset to defaults** in GrayHorizon Settings (Options tab) with **HUD layouts** ticked.
+---
 
 ## Seat position
 
-The seat rows in the headset menu, or the seat hotkeys (Ctrl+Up / Ctrl+Down, Ctrl+PgUp / Ctrl+PgDn), move your eye point 1 cm at a time. Hold to repeat. The position is saved for the car you are in, under `[seats]` in the ini. Other cars use the default: 13 cm forward of the game’s own cockpit camera, in every game. Delete a car’s line to put it back.
+- **Adjusting:** Use the seat rows in **Cockpit** (`Seat forward / back`, `Seat up / down`) or the seat hotkeys (`Ctrl+Up` / `Ctrl+Down` and `Ctrl+PgUp` / `Ctrl+PgDn`) to shift your eye point in 1 cm steps (hold to repeat).
+- **Per-car saving:** Positions save automatically per car under `[seats]` in your `.ini`. Unedited cars use the default position (13 cm forward of the game's native cockpit camera). Use **System → Reset seat position** in the headset menu (or delete the car's line under `[seats]`) to reset it.
+
+---
 
 ## Chase view
 
-You can orbit around the car with the mouse. Use the right mouse and drag left or right.
+When using 3D chase cameras, hold the **right mouse button** and drag left or right to orbit the camera around the car.
+
+---
 
 ## In-headset menu summary
 
-Press **F12** (or the button you give it). The menu opens in the lower part of the view, so the windshield stays in sight. Every row shows what it is set to now.
+Press `F12` (or your bound button) to open the menu in the lower portion of your view so the windshield stays in sight. The top-left badge displays your GrayHorizon version and the active car's internal ID (for example, `Car: vw_corrado_95`).
 
-<img src="media/menu.png" alt="The in-headset menu: Recenter, seat, speedometer, Adjust HUD, screenshot and video" width="420">
+Use **Up / Down** to select a category on the left sidebar, **Enter or Right** to open its settings, and **Back** to return or close:
 
-- **Recenter** (selected when the menu opens: Enter recenters and closes it)
-- **Seat forward / back** and **Seat up / down** (left / right, 1 cm a step, shown in cm)
-- **Speedometer** on / off
-- **Hide HUD**: every HUD element off until you show it again (a hotkey for it can be set in GrayHorizon Settings, `hide_hud`)
-- **Adjust HUD**
-- **Screenshot** (F3). A JPEG of what you see, HUD included (both eyes side by side with **Screenshots of both eyes** ticked in GrayHorizon Settings), in `Pictures\GrayHorizon` (FH3: the `Screenshots` folder in its `LocalState`). In a menu it saves the flat screen.
-- **Video**: frame rate, performance display, stable camera, anti-aliasing (not shown with DLSS or FSR), sharpness, foveated rendering, frame generation (at half rate only), **Flat view** on / off (the whole game screen in front of you; moved here from the main page in 1.5), flat screen size (how big the flat screen looks in the headset, -5 to +5)
-- **Exposure (saved per car)**: left / right make the picture darker or brighter in quarter stops (-3 to +3), for the car you are in. Each car remembers its own (`[car_exposure]` in the ini). Shows *no car yet* until the game has said which car it is.
+<img src="media/menu.png" alt="In-headset menu showing Cockpit, Adjust HUD, View, Graphics, and System categories" width="520">
 
-Up / down choose a row, left / right change it, Enter selects, Back goes back a page or closes the menu. Notifications such as the frame rate still show, just above the menu.
+### Cockpit
+- **Recenter:** Selected by default when the menu opens—press Enter to recenter and close.
+- **Seat forward / back & Seat up / down:** Adjust eye position in 1 cm steps (displayed in cm, saved per car).
+- **Speedometer:** Toggle the speedometer panel on or off.  This is saved for the car you are currently driving.
+- **Hide HUD:** Temporarily hide every HUD element until toggled back on (also bindable to a hotkey in Settings via `hide_hud`).
+- **Exposure (saved per car):** Darken or brighten the picture in quarter-stop steps (`-3` to `+3`) saved per vehicle under `[car_exposure]` in the `.ini` *(shows `no car yet` until the game reports a vehicle)*.
+- **Take a 3D screenshot (`F3`):** Saves a JPEG of your VR view (HUD included) to `Pictures\GrayHorizon` (or `LocalState\Screenshots` on FH3). Captures both eyes side by side when **Screenshots of both eyes** is enabled in Settings, or captures the flat screen when taken inside a menu.
 
-F4 (`frame_capture`) is not in the menu. It writes large files in the game folder for a problem report.
+### Adjust HUD
+Toggle, position, scale, and calibrate individual floating HUD panels and capture areas (see [Arranging the HUD](#arranging-the-hud)).
 
-| Default | Name | Action |
-|---|---|---|
-| F12 | `menu` | Open / close |
-| Up / Down, D-pad | `menu_up` / `menu_down` | Choose a row |
-| Left / Right, D-pad | `menu_left` / `menu_right` | Change the row |
-| Enter, A | `menu_enter` | Select |
-| Esc, B | `menu_back` | Back / close |
+### View
+- **View 3D screenshots:** Browse your saved 3D screenshots directly inside the headset.
+- **Stable camera:** Removes cockpit head-bob and G-force lean (ideal for motion rigs).
+- **Flat view & Flat screen size:** Toggle a virtual flat view of the whole game screen and adjust its apparent size (`-5` to `+5`).
+- **Menu size:** Adjust the size of the in-headset GrayHorizon menu (`-5` to `+5`).
+- **Exposure (global):** Adjust overall brightness across all cars in quarter-stop steps (`-3` to `+3`).
 
-`XInput` in a binding (`XInput:HatUp`, `XInput:B1`) means any Xbox-style pad.
+### Graphics
+- **Size per eye, Upscaler, Scale preset & Render scale:** Adjust target per-eye resolution, choose your upscaler (**DLSS**, **FSR**, or built-in **TAA**) along with **DLSS preset** / anti-aliasing options, **Scale preset** (e.g., Quality), custom **Render scale** slider, and **Sharpness**.
+- **Trim:** Adjust per-eye picture trim percentages (`Top / Bottom / Inner / Outer`), then press **Apply** to commit resolution/trim changes.
+- **Foveated rendering:** Choose foveated rendering level (e.g., `quality`).
+- **Run at half frame rate & Frame generation:** Toggle half-rate mode and enable built-in frame generation (available at half rate only).
 
-**What the game sees.** Only the menu button is always blocked from the game. The other controls reach the game as usual, except while the menu is on screen.  In this case the game does not see them (keys, pad and wheel buttons alike).  FH4 only reads a wheel’s first 32 buttons. A higher one can still be a hotkey.
+### System
+- **Displays:** Toggle the on-screen **Frame rate readout** or **Performance display**.
+- **Setup:** Launch **Learning mode** anytime after changing trims or graphics settings, re-open the **Welcome & setup guide**, or **Restore settings from before the update**.
+- **Reset:** **Reset seat position**, **Reset exposure (global + this car)**, or **Reset this car's HUD layout**.
 
-## Using the menu on a wheel or a controller
+### Default menu bindings
 
-The menu is made for a wheel’s D-pad: recenter, adjust the seat or the HUD, and other options without taking your hands off the rim.
+| Default | Setting name | Action |
+|---------|--------------|--------|
+| `F12` | `menu` | Open / close menu |
+| `Up` / `Down`, D-pad | `menu_up` / `menu_down` | Select row |
+| `Left` / `Right`, D-pad | `menu_left` / `menu_right` | Change value |
+| `Enter`, `A` | `menu_enter` | Confirm / select |
+| `Esc`, `B` | `menu_back` | Back / close |
 
-1. Open GrayHorizon Settings. The **Menu** tab lists the key and button mappings.
-2. Click **Open / close** and press the rim button you want. The game never gets this button, so pick one you do not need in the game.
-3. Click **Up** and press up on the wheel’s D-pad. Do the same for **Down**, **Left** and **Right**. The box then reads like `Up, FANATEC Wheel:HatUp`.
-4. Click **Enter** and **Back** and press a rim button for each. The buttons the game uses to confirm and go back are a natural fit: the game does not get them while the menu is open.
-5. Click **Save**. The game picks the change up the next time it starts.
+*`XInput` bindings (such as `XInput:HatUp` or `XInput:B1`) work with any Xbox-compatible controller.*
 
-Pressing a button adds it to what is already in the box, and multiple keys or buttons can be entered.  To take a button out, delete it from the box along with its comma. While the menu is closed, the D-pad and the Enter and Back buttons work in the game as usual.
+**Input passthrough:** Only the **Open / close** button is permanently blocked from reaching the game. All other mapped keys, gamepad buttons, and wheel controls pass through to the game normally when the menu is closed, and are blocked from the game while the menu is open. *(Note: FH4 natively reads only a wheel's first 32 buttons, though higher button numbers still work as GrayHorizon hotkeys).*
+
+---
+
+You can control the entire VR menu without taking your hands off your wheel or controller:
+
+1. Open `GrayHorizon Settings.exe` and go to the **Menu** tab.
+2. On the **Open / close** row, click **`+ Add`** and press your chosen rim/controller button. *(Pick an unused button, as the game will never receive this input).*
+3. On **Up**, click **`+ Add`** and press Up on your wheel's D-pad, then repeat for **Down**, **Left**, and **Right** (you will see pill chips appear alongside the keyboard arrows, such as `FANATEC:Hat ↑`).
+4. Repeat for **Enter** and **Back** using your wheel's confirm and back buttons (they pass through to the game normally when the menu is closed, and are blocked from the game while the menu is open).
+5. Changes are saved automatically and apply the next time you launch the game.
+
+> [!TIP]
+> **Editing or removing bindings:** Click an existing binding chip to rebind it, or click the **`X`** on any chip to remove it while keeping your other keyboard or controller bindings intact.
+
