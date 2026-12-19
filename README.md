@@ -18,7 +18,7 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 
 ## Features
 
-- **Full 3D views & cameras:** Stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode, photo mode, Forzavista, and cutscenes.
+- **Full 3D views & cameras:** Stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode (with wheel steering), photo mode, Forzavista, and cutscenes.
 - **VR floating menus:** Pause menus, the garage, and the map float on a virtual screen in front of you.
 - **Performance & scaling:** Built-in frame generation at half frame rate, stable cockpit camera (removes head-bob / G-force lean for motion rigs), canted per-eye rendering, optional foveated rendering, and picture trim.
 - **Upscaling & anti-aliasing:** Supports DLSS (NVIDIA RTX), FSR (any GPU), or the mod's built-in TAA.
@@ -26,7 +26,8 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 - **Custom HUD & seating:** Floating per-car HUD panels (minimap, speedometer, race info, etc.) and auto-saved per-car seat/head positions.
 - **3D screenshots & ReShade:** Capture 3D screenshots viewable inside your headset, plus optional [ReShade](INSTALL.md#reshade-optional) effects in VR installed with one click in Settings.
 - **Toolkit & motion compensation:** Supports OpenXR Toolkit (enable under **Options** in Settings) and OpenXR motion compensation.
-- **Easy control & telemetry:** Full `F12` in-headset menu (or single-button wheel/controller navigation), a toggle in Settings to disable the mod without uninstalling, and full **FH3 Data Out** telemetry matching FH4/5/6.
+- **Easy control & telemetry:** Full F12 in-headset menu (or single-button wheel/controller navigation), one-click updates and a disable toggle in Settings, and full **FH3 Data Out** telemetry matching FH4/5/6.
+- **Multi-lingual UI:** Settings app and in-headset F12 menu available in English, German, French, Spanish, Japanese, Chinese, and Russian.
 
 ## Quick start
 
@@ -40,6 +41,10 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 6. **First-time setup:** A welcome wizard appears in the headset offering to adjust picture trims, choose an upscaler and foveated rendering, and start Learning mode.
 7. **Adjust HUD & seating:** Press `F12` to open the in-headset menu for seat/head position, HUD panels, and video options. Navigate with Arrow keys, `Enter`, and `Esc`, or [bind a single wheel/controller button](HUD-AND-SEAT.md#using-the-menu-on-a-wheel-or-a-controller).
 8. Fine-tune HUD capture boxes if any gauge is clipped or two panels overlap.  See [HUD-AND-SEAT.md](HUD-AND-SEAT.md) for information and a menu summary.
+
+### Update
+
+When a new release is available, an update button appears over the current version in **GrayHorizon Settings.exe**—click it to update in place.
 
 ### Learning mode (experimental)
 
