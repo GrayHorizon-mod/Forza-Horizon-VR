@@ -32,6 +32,15 @@
 Changes saved in `GrayHorizon Settings.exe` apply the next time the game starts.
 
 ---
+## Updating
+
+You do not need to uninstall or re-extract a new zip manually when a new release comes out:
+
+1. Open **GrayHorizon Settings.exe**.
+2. If an update is available, an **Update** button appears directly over the current version number.
+3. Click the button to download and apply the update in place—your saved HUD layouts, per-car seat positions, and settings are preserved.
+
+---
 
 ## Learning mode
 
