@@ -24,6 +24,13 @@ For **Forza Horizon 4, 5, and 6** (Steam or Game Pass / Microsoft Store), `GrayH
 > [!TIP]
 > After auto-installing, you can launch `GrayHorizon Settings.exe` from the installed game folder (or your Start menu/shortcut) anytime—you no longer need the temporary extracted zip folder.
 
+## Updating
+
+You do not need to uninstall or re-extract a new zip manually when a new release comes out:
+
+1. Open **GrayHorizon Settings.exe**.
+2. If an update is available, an **Update** button appears directly over the current version number.
+3. Click the button to download and apply the update in place—your saved HUD layouts, per-car seat positions, and settings are preserved.
 ---
 
 ## Steam (Manual Install)
