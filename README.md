@@ -91,7 +91,7 @@ Online play is at your own risk because the mods hook camera and rendering.
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/issues) or join the [Flat2VR Modding Discord](https://discord.com/channels/747967102895390741/1561119008768663643) and visit the [GrayHorizon channel](https://discord.com/channels/747967102895390741/1561119008768663643).
+Open an [issue](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/issues) or join the [Flat2VR Modding Discord](https://discord.com/invite/flat2vr) and visit the [GrayHorizon channel](https://discord.com/channels/747967102895390741/1561119008768663643).
 
 1. **Test safe mode:** Toggle safe mode on GrayHorizon Settings' **Tools** page. If the issue disappears, re-enable extras one at a time to isolate it.
 2. **Generate a support package:** In **GrayHorizon Settings → Tools**, click **Make a support package...** to save a single zip to your desktop containing your settings, the last four session logs, the performance summary, PC/VR runtime specs, and recent crash reports (with an option to include your latest headset screenshot). Your Windows username and PC name are scrubbed automatically, and nothing is uploaded. Create this right after the issue occurs and attach the zip to your issue.
