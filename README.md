@@ -4,7 +4,7 @@ Not affiliated with Playground / Turn 10 / Xbox / Microsoft. Use at your own ris
 
 Four separate injectors (one per game) that share the same design and settings program, putting most of the game into stereo 3D with full OpenXR head tracking—cockpit, exterior cameras, and menus included.
 
-GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https://ko-fi.com), though you are under no obligation to do so.
+GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https://ko-fi.com/GrayHorizon), though you are under no obligation to do so.
 
 **Official downloads are only from the [Releases](https://github.com) page.**  
 **Latest download:** [FH3](https://github.com) · [FH4](https://github.com) · [FH5](https://github.com) · [FH6](https://github.com) (one zip per game) · [Full changelog](https://github.com)
