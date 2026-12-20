@@ -7,7 +7,7 @@ Four separate injectors (one per game) that share the same design and settings p
 GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https://ko-fi.com/GrayHorizon), though you are under no obligation to do so.
 
 **Official downloads are only from the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases) page.**  
-**Latest download:** [FH3](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/GrayHorizon-FH3.zip) · [FH4](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/GrayHorizon-FH4.zip) · [FH5](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/GrayHorizon-FH5.zip) · [FH6](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/GrayHorizon-FH6.zip) (one zip per game)
+**Latest download:** [FH3](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH3.zip) · [FH4](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH4.zip) · [FH5](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH5.zip) · [FH6](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH6.zip) (one zip per game)
 
 <p align="center" width="100%">
 <img src="media/fh3-hot-wheels.jpg" alt="FH3 Hot Wheels — minimap and speedometer in the cockpit, an event flag out in the world" width="24%">
@@ -31,7 +31,7 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 
 ## Quick start
 
-1. Download the zip for your game from the links above or the [Releases](https://github.com) page.
+1. Download the zip for your game from the links above or the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest) page.
 2. **Install:**
    - **FH4, FH5, and FH6 (Steam or Game Pass):** Right-click the zip → **Extract All**, open `GrayHorizon Settings.exe` in the extracted folder, and pick your game to auto-install (Game Pass prompts for administrator permission). Prefer to copy the files yourself? See [manual install](INSTALL.md#steam-manual-install).
    - **FH3 (Microsoft Store):** Unzip into a folder of your own (not `Program Files`), open `GrayHorizon Settings.exe`, and click **Start Forza Horizon 3**. Accept the desktop shortcut prompt if you want one-click launches later (`GrayHorizon FH3.exe` also works). Requires **SteamVR**; includes **FH3 Data Out**. See [Forza Horizon 3](INSTALL.md#forza-horizon-3).
@@ -59,14 +59,14 @@ Learns the best picture size, render scale, and frame rate mode for your PC in a
 - **FH4 / FH5 / FH6:** Delete the mod's files from the game folder (plus `Documents\GrayHorizon` on Game Pass).
 - **FH3:** Run `Uninstall GrayHorizon FH3.cmd` (also removes the desktop shortcut), then delete its folder.
 
-Full install steps, Game Pass notes, and the [FH4 Save Converter](https://github.com) are in [INSTALL.md](INSTALL.md).
+Full install steps, Game Pass notes, and the [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) are in [INSTALL.md](INSTALL.md).
 
 ## Compatibility
 
 | Game | Tested version | Notes |
 |------|----------------|-------|
 | Forza Horizon 3 | Microsoft Store 1.0.125.x | Microsoft Store only; launch from GrayHorizon Settings or its desktop shortcut. SteamVR only (runs in Windows’ app sandbox). See [Forza Horizon 3](INSTALL.md#forza-horizon-3). |
-| Forza Horizon 4 | Steam 1.478.564.0 | Steam only. Use [FH4 Save Converter](https://github.com) to move progress from the old Store/Game Pass version. |
+| Forza Horizon 4 | Steam 1.478.564.0 | Steam only. Use [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) to move progress from the old Store/Game Pass version. |
 | Forza Horizon 5 | Steam 1.688.109.0 / Store 3.688.109.0 and later | Steam and Game Pass / Microsoft Store |
 | Forza Horizon 6 | Steam 6.461.691.0 / Store 3.461.691.0 and later | Steam and Game Pass / Microsoft Store |
 
@@ -91,7 +91,7 @@ Online play is at your own risk because the mods hook camera and rendering.
 
 ## Reporting a problem
 
-Open an [issue](https://github.com) or join the [Flat2VR Modding Discord](https://discord.com) and visit the [GrayHorizon channel](https://discord.com).
+Open an [issue](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/issues) or join the [Flat2VR Modding Discord](https://discord.com/channels/747967102895390741/1561119008768663643) and visit the [GrayHorizon channel](https://discord.com/channels/747967102895390741/1561119008768663643).
 
 1. **Test safe mode:** Toggle safe mode on GrayHorizon Settings' **Tools** page. If the issue disappears, re-enable extras one at a time to isolate it.
 2. **Generate a support package:** In **GrayHorizon Settings → Tools**, click **Make a support package...** to save a single zip to your desktop containing your settings, the last four session logs, the performance summary, PC/VR runtime specs, and recent crash reports (with an option to include your latest headset screenshot). Your Windows username and PC name are scrubbed automatically, and nothing is uploaded. Create this right after the issue occurs and attach the zip to your issue.

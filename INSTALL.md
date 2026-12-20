@@ -1,11 +1,11 @@
 # Installation
 
-Official downloads are available **only** on the [Releases](https://github.com) page. Download the zip matching your game:
+Official downloads are available **only** on the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest) page. Download the zip matching your game:
 
-* **Forza Horizon 6:** [GrayHorizon-FH6.zip](https://github.com)
-* **Forza Horizon 5:** [GrayHorizon-FH5.zip](https://github.com)
-* **Forza Horizon 4:** [GrayHorizon-FH4.zip](https://github.com)
-* **Forza Horizon 3:** [GrayHorizon-FH3.zip](https://github.com) *(Uses a separate sandboxed launcher — see [Forza Horizon 3](#forza-horizon-3))*
+* **Forza Horizon 6:** [GrayHorizon-FH6.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH6.zip)
+* **Forza Horizon 5:** [GrayHorizon-FH5.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH5.zip)
+* **Forza Horizon 4:** [GrayHorizon-FH4.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH4.zip)
+* **Forza Horizon 3:** [GrayHorizon-FH3.zip](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases/latest/download/GrayHorizon-FH3.zip) *(Uses a separate sandboxed launcher — see [Forza Horizon 3](#forza-horizon-3))*
 
 ---
 
@@ -57,7 +57,7 @@ If you prefer to copy the files yourself on Steam:
 ## Game Pass / Microsoft Store (Manual Install — FH5 & FH6 Only)
 
 > [!IMPORTANT]
-> **Forza Horizon 4** is no longer sold or on Game Pass, and its old Microsoft Store version **cannot be modded**—use the Steam version instead. If you have FH4 progress on the old Store/Game Pass version, the separate [FH4 Save Converter](https://github.com) can transfer your profile to Steam (or back) if you own both versions on the same Xbox account.
+> **Forza Horizon 4** is no longer sold or on Game Pass, and its old Microsoft Store version **cannot be modded**—use the Steam version instead. If you have FH4 progress on the old Store/Game Pass version, the separate [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) can transfer your profile to Steam (or back) if you own both versions on the same Xbox account.
 
 1. In the Xbox app, right-click the game → **Manage** → **Files** → **Browse** to open the install folder. The game executable lives inside the `Content` subfolder (example: `C:\XboxGames\Forza Horizon 6\Content`).
    * *Older installs may show an **Enable advanced management features** button — turn it on first if present.*

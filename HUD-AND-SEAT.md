@@ -134,6 +134,8 @@ Toggle, position, scale, and calibrate individual floating HUD panels and captur
 
 ---
 
+## Using the menu on a wheel or a controller
+
 You can control the entire VR menu without taking your hands off your wheel or controller:
 
 1. Open `GrayHorizon Settings.exe` and go to the **Menu** tab.
