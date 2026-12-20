@@ -6,8 +6,8 @@ Four separate injectors (one per game) that share the same design and settings p
 
 GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https://ko-fi.com/GrayHorizon), though you are under no obligation to do so.
 
-**Official downloads are only from the [Releases](https://github.com) page.**  
-**Latest download:** [FH3](https://github.com) · [FH4](https://github.com) · [FH5](https://github.com) · [FH6](https://github.com) (one zip per game) · [Full changelog](https://github.com)
+**Official downloads are only from the [Releases](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/releases) page.**  
+**Latest download:** [FH3](https://github.com) · [FH4](https://github.com) · [FH5](https://github.com) · [FH6](https://github.com) (one zip per game)
 
 <p align="center" width="100%">
 <img src="media/fh3-hot-wheels.jpg" alt="FH3 Hot Wheels — minimap and speedometer in the cockpit, an event flag out in the world" width="24%">
