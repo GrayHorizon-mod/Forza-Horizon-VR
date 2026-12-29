@@ -18,8 +18,8 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 
 ## Features
 
-- **Full 3D views & cameras:** Stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode (with wheel steering), photo mode, Forzavista, and cutscenes.
-- **VR floating menus:** Pause menus, the garage, and the map float on a virtual screen in front of you.
+- **Full 3D views & cameras:** True stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode (with wheel steering), photo mode, Forzavista, and cutscenes.
+- **VR floating menus:** Menus float on a virtual screen in front of you.
 - **Performance & scaling:** Built-in frame generation at half frame rate, stable cockpit camera (removes head-bob / G-force lean for motion rigs), canted per-eye rendering, optional foveated rendering, and picture trim.
 - **Upscaling & anti-aliasing:** Supports DLSS (NVIDIA RTX), FSR (any GPU), or the mod's built-in TAA.
 - **Learning mode:** Automatically finds the best picture size, render scale, and frame rate mode for your PC in around 10-15 minutes while you play.
