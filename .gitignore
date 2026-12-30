@@ -1,0 +1,11 @@
+# Build outputs and the SDKs you clone yourself (see README.md)
+*.dll
+*.exe
+*.obj
+*.res
+*.lib
+*.exp
+*.map
+*.pdb
+*.ilk
+FH4VR/third_party/

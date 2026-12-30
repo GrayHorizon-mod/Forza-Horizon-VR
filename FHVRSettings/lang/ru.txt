@@ -1,0 +1,1534 @@
+# GrayHorizon - Русский (ru)
+# Each English line is followed by its translation after "= ". Keep the % codes (%s, %d, %.1f ...) the same,
+# in the same order - or number them (%1$s, %2$d) to change the order. \n is a line break. Spaces at either end count.
+# An empty "= " line shows the English. Written in order by lang\extract_strings.py --merge (translations are kept).
+
+# --- Settings
+VR on / off
+= VR вкл. / выкл.
+Recenter
+= Центрировать
+Flat view on / off
+= Плоский вид вкл. / выкл.
+Status window show / hide
+= Показать / скрыть окно состояния
+Seat forward 1 cm
+= Сиденье вперёд 1 см
+Seat back 1 cm
+= Сиденье назад 1 см
+Seat up 1 cm
+= Сиденье вверх 1 см
+Seat down 1 cm
+= Сиденье вниз 1 см
+Foveated rendering: next level
+= Фовеальный рендеринг: следующий уровень
+Temporal anti-aliasing on / off
+= Временное сглаживание вкл. / выкл.
+Sharpening +0.1
+= Резкость +0,1
+Sharpening -0.1
+= Резкость -0,1
+HUD: speedometer on / off
+= HUD: спидометр вкл. / выкл.
+HUD: hide all / show again
+= HUD: скрыть всё / показать снова
+HUD calibration on / off
+= Калибровка HUD вкл. / выкл.
+HUD: save this layout as the default
+= HUD: сохранить эту раскладку по умолчанию
+Frame rate readout in the headset
+= Счётчик кадров в шлеме
+Performance display in the headset
+= Индикатор производительности в шлеме
+Capture (diagnostics)
+= Захват (диагностика)
+Screenshot (Pictures\\GrayHorizon)
+= Скриншот (Изображения\\GrayHorizon)
+Menu in the headset
+= Меню в шлеме
+Menu: up / down
+= Меню: вверх / вниз
+Menu: down
+= Меню: вниз
+Menu: left / right
+= Меню: влево / вправо
+Menu: right
+= Меню: вправо
+Menu: enter / back
+= Меню: выбор / назад
+Menu: back
+= Меню: назад
+Look up
+= Смотреть вверх
+Look down
+= Смотреть вниз
+Move left
+= Двигаться влево
+Move right
+= Двигаться вправо
+Move up
+= Подняться
+Move down
+= Опуститься
+Hide user interface
+= Скрыть интерфейс
+Reset cosmetic damage (photo mode)
+= Сбросить косметические повреждения (фоторежим)
+Turbo / Stabilize (drone), Quickshot (photo mode)
+= Турбо / Стабилизация (дрон), Быстрый снимок (фоторежим)
+Left Bumper
+= Левый бампер
+Right Bumper
+= Правый бампер
+Left Trigger
+= Левый триггер
+Right Trigger
+= Правый триггер
+View
+= Вид
+Menu
+= Меню
+Left Stick
+= Левый стик
+Right Stick
+= Правый стик
+D-pad Up
+= Крестовина вверх
+D-pad Down
+= Крестовина вниз
+D-pad Left
+= Крестовина влево
+D-pad Right
+= Крестовина вправо
+Enable GrayHorizon
+= Включить GrayHorizon
+VR enabled on startup
+= VR включён при запуске
+Half rate
+= Половинная частота
+Frame generation
+= Генерация кадров
+Open this window when the game starts
+= Открывать это окно при запуске игры
+Safe mode
+= Безопасный режим
+Allow OpenXR Toolkit
+= Разрешить OpenXR Toolkit
+ReShade effects in VR
+= Эффекты ReShade в VR
+Look for updates on GitHub
+= Проверять обновления на GitHub
+Use the wheel in the drone, photo mode and Forzavista
+= Использовать руль в дроне, фоторежиме и Forzavista
+Added %s - Save to keep it.
+= Добавлено: %s – сохраните, чтобы оставить.
+Ultra Performance
+= Ультра производительность
+Ultra Perf.
+= Ультра произв.
+Performance
+= Производительность
+Perf.
+= Произв.
+Balanced
+= Баланс
+Quality
+= Качество
+Ultra Quality
+= Ультра качество
+Ultra Q.
+= Ультра К
+native AA
+= нативное AA
+System default
+= Системный по умолчанию
+Start the game: it sets itself up for this headset, and learning mode starts as you drive.
+= Запустите игру: она настроится под этот шлем, и режим обучения начнётся, пока вы едете.
+Learning mode starts by itself at the next game start. Or set the size manually with the slider.
+= Режим обучения начнётся сам при следующем запуске игры. Или задайте размер вручную ползунком.
+Learning mode finds the best size and render scale for your PC in 3 drives of 3 minutes.
+= Режим обучения подбирает лучший размер и масштаб рендеринга для вашего ПК за 3 заезда по 3 минуты.
+Learning mode finds the best size for your PC in 3 drives of 3 minutes.
+= Режим обучения подбирает лучший размер для вашего ПК за 3 заезда по 3 минуты.
+ At half rate.
+=  На половинной частоте.
+Stop learning mode
+= Остановить обучение
+Start learning mode
+= Начать обучение
+The game's own resolution (resolution=off in the ini).\nMove the slider to use a size of your own.
+= Собственное разрешение игры (resolution=off в ini).\nПередвиньте ползунок, чтобы задать свой размер.
+Run the game once: it sets itself up for this headset.
+= Запустите игру один раз: она настроится под этот шлем.
+  (last used)
+=   (последний)
+Not seen yet: start the game in VR once
+= Ещё не обнаружен: запустите игру в VR один раз
+Could not start %s (%d).
+= Не удалось запустить %s (%d).
+Starting %s...
+= Запуск %s...
+FSR (as set in the ini - AMD's files are missing)
+= FSR (по ini – файлов AMD нет)
+Run the game once first: it sets itself up for this headset.
+= Сначала запустите игру один раз: она настроится под этот шлем.
+Not saved yet: the hotkey for "%s" is not understood (%s).
+= Ещё не сохранено: горячая клавиша для "%s" не распознана (%s).
+ If Windows Security blocked it: Ransomware protection > Controlled folder access > allow GrayHorizon Settings.exe, or check that the file is not read-only.
+=  Если это заблокировала Безопасность Windows: Защита от программ-шантажистов > Контролируемый доступ к папкам > разрешите GrayHorizon Settings.exe, или проверьте, что файл не только для чтения.
+GrayHorizon Settings - not saved
+= GrayHorizon Settings – не сохранено
+Nothing was changed.
+= Ничего не изменено.
+Saved.
+= Сохранено.
+The game is running: they apply the next time it starts.
+= Игра запущена: изменения вступят в силу при её следующем запуске.
+They apply the next time the game starts.
+= Изменения вступят в силу при следующем запуске игры.
+The language is saved. The game uses it the next time it starts.\n\nRestart GrayHorizon Settings now to show it here?
+= Язык сохранён. Игра будет использовать его при следующем запуске.\n\nПерезапустить GrayHorizon Settings сейчас, чтобы показать его здесь?
+%s is not there yet - the mod writes it while the game runs.
+= %s пока нет – мод создаёт этот файл во время игры.
+not seen in VR yet
+= ещё не обнаружен в VR
+Full rate
+= Полная частота
+frame generation
+= генерация кадров
+chosen by learning mode
+= выбрано обучением
+none
+= нет
+The game has ended. This is the last status it sent.
+= Игра закрыта. Это последнее отправленное ею состояние.
+The game is not running. These are your saved settings; the live status shows here while it runs.
+= Игра не запущена. Это ваши сохранённые настройки; текущее состояние отображается здесь во время игры.
+pairs/s
+= пар/с
+3 min ago
+= 3 мин назад
+now
+= сейчас
+No status has arrived yet.
+= Состояние ещё не получено.
+HEADSET
+= ШЛЕМ
+PICTURE
+= ИЗОБРАЖЕНИЕ
+VR & HEADSET
+= VR И ШЛЕМ
+PERFORMANCE
+= ПРОИЗВОДИТЕЛЬНОСТЬ
+VIDEO & OPTICS
+= ВИДЕО И ОПТИКА
+PANELS AND SEAT
+= ПАНЕЛИ И СИДЕНЬЕ
+Runtime
+= Среда VR
+Headset
+= Шлем
+Headset id
+= ID шлема
+Motion comp (OXRMC)
+= Компенсация движения (OXRMC)
+Speed
+= Скорость
+Last minute
+= Последняя минута
+Summary
+= Итог
+Suggested
+= Рекомендуется
+Render
+= Рендер
+Detail distances
+= Дальность детализации
+Picture trim
+= Обрезка изображения
+Stable camera
+= Стабильная камера
+Anti-aliasing
+= Сглаживание
+Foveated rendering
+= Фовеальный рендеринг
+HUD elements
+= Элементы HUD
+Car
+= Машина
+Seat offset
+= Смещение сиденья
+ON
+= ВКЛ
+off
+= выкл.
+loaded
+= загружен
+not loaded
+= не загружен
+for this car
+= для этой машины
+default
+= по умолчанию
+waiting for the game to load (VR starts a few seconds after)
+= Ждём загрузки игры (VR запустится через несколько секунд)
+no headset found - playing on the monitor (VR key to retry)
+= Шлем не найден - игра на мониторе (клавиша VR, чтобы повторить)
+FLAT VIEW (flat view key to return to 3D)
+= ПЛОСКИЙ ВИД (клавиша плоского вида - назад в 3D)
+Picture
+= Изображение
+Options
+= Параметры
+Hotkeys
+= Клавиши
+Status
+= Состояние
+Tools
+= Сервис
+Gamepad
+= Геймпад
+Drone
+= Дрон
+Full
+= Полный
+FSR (AMD, any DirectX 12 card)
+= FSR (AMD, любая карта DirectX 12)
+VR runtime and language
+= VR-среда и язык
+Reset to defaults
+= Сброс по умолчанию
+Restores selected items to default (a backup is saved automatically). **Please close the game before resetting.**
+= Сбрасывает выбранное до значений по умолчанию (резервная копия сохраняется автоматически). **Закройте игру перед сбросом.**
+Settings and hotkeys
+= Настройки и горячие клавиши
+Seat positions
+= Положения сиденья
+HUD layouts
+= Раскладки HUD
+Learned picture size (learning mode starts over)
+= Изученный размер изображения (обучение начнётся заново)
+Open / close
+= Открыть / закрыть
+Up
+= Вверх
+Down
+= Вниз
+Left
+= Влево
+Right
+= Вправо
+Enter
+= Выбор
+Back
+= Назад
+Hotkeys, while the game has focus
+= Горячие клавиши, когда игра в фокусе
+Use wheel to control drone, Forzavista, and photo mode
+= Управлять дроном, Forzavista и фоторежимом с руля
+Gamepad emulation
+= Эмуляция геймпада
+Open the performance summary
+= Открыть сводку производительности
+Learning mode is done: the size and render scale it found are your settings now.
+= Обучение завершено: найденные размер и масштаб рендеринга теперь ваши настройки.
+Stop learning mode? The size it is on now will be under manual control: change it with the slider.
+= Остановить обучение? Текущий размер перейдёт в ручной режим: меняйте его ползунком.
+Learning mode starts at the next game start. Skip it? The size shown will be under manual control: change it with the slider.
+= Обучение начнётся при следующем запуске игры. Пропустить его? Показанный размер перейдёт в ручной режим: меняйте его ползунком.
+Learning mode stopped: the size is now under manual control.
+= Обучение остановлено: размер теперь задаётся вручную.
+Learning mode skipped: the size is now under manual control.
+= Обучение пропущено: размер теперь задаётся вручную.
+Automatic learning mode is an experimental feature. It makes an attempt to dial in your graphics settings for the best quality and performance. It is not perfect but will give you a good starting point. After it's done you can fine tune the settings.\n\nHalf rate learns its own size and render scale, kept separate from full rate. Once full rate has been learned, half rate starts from it and often needs only 2 drives.\n\nA couple of important things:\n\n•  Automatic learning does NOT change anti-aliasing. Ideally, use DLSS for Nvidia, and FSR for all other graphics cards. If you have a powerful GPU/CPU, you can try using TAA. Automatic learning will work with any setting.\n•  This does not change any graphics quality settings in the game itself. If you are unhappy with the results, bump down some of the graphics quality settings and try automatic learning again.\n\nTo use, drive 3 times for a minimum of 3 minutes each time. Ideally, drive in an area that puts more demands on the game, such as in a downtown area where many buildings and cars are present. You will be prompted when you can restart for the next drive. Each time your resolution and render scale (if using DLSS/FSR) will be changed for the next benchmark. On some occasions, a 4th, or even 5th drive may be needed to verify the results.\n\nDon't change the game's graphics quality settings until automatic learning is finished. When it is complete, your best size per eye, and render scale (if using DLSS/FSR) will be set for you. Afterwards, you can make manual adjustments to those if you would like.\n\nStart now?
+= Автоматический режим обучения — экспериментальная функция. Он пытается подобрать графические настройки для лучшего качества и производительности. Он не идеален, но даёт хорошую отправную точку. После него настройки можно подправить вручную.\n\nПоловинная частота изучает свой размер и масштаб рендеринга отдельно от полной. Если полная частота уже изучена, половинная начинает с неё и часто обходится 2 заездами.\n\nПара важных моментов:\n\n•  Обучение НЕ меняет сглаживание. Лучше всего использовать DLSS на Nvidia и FSR на остальных видеокартах. С мощным GPU/CPU можно попробовать TAA. Обучение работает с любой настройкой.\n•  Настройки качества графики в самой игре не меняются. Если результат не устраивает, понизьте некоторые настройки качества графики и запустите обучение снова.\n\nКак пользоваться: проедьте 3 раза, не меньше 3 минут каждый раз. Лучше ездить там, где игре тяжелее, например в центре города с множеством зданий и машин. Вам сообщат, когда можно перезапустить игру для следующего заезда. Каждый раз разрешение и масштаб рендеринга (с DLSS/FSR) меняются для следующего теста. Иногда для проверки результатов нужен 4-й или даже 5-й заезд.\n\nНе меняйте настройки качества графики в игре, пока обучение не закончится. Когда оно завершится, ваш лучший размер для каждого глаза и масштаб рендеринга (с DLSS/FSR) будут установлены. После этого их можно подправить вручную.\n\nНачать сейчас?
+Save the changes first?
+= Сначала сохранить изменения?
+Showing the settings for %s.
+= Показаны настройки для %s.
+an earlier build
+= более ранняя сборка
+GrayHorizon %s is available (this is %s).
+= Доступна GrayHorizon %s (установлена %s).
+GrayHorizon update
+= Обновление GrayHorizon
+What's new:
+= Что нового:
+Install it now? Your settings and HUD layout stay as they are.
+= Установить сейчас? Ваши настройки и раскладка HUD сохранятся.
+GrayHorizon %s is installed. Start %s to use it.
+= GrayHorizon %s установлена. Запустите %s, чтобы ею воспользоваться.
+Installing with administrator rights ...
+= Установка с правами администратора ...
+The update was not installed.
+= Обновление не установлено.
+An update is being installed. Close anyway? (Nothing in the game folder changes until the download is complete.)
+= Устанавливается обновление. Всё равно закрыть? (В папке игры ничего не изменится, пока загрузка не завершится.)
+Some changes could not be saved (the line at the bottom says why). Close anyway?
+= Некоторые изменения не удалось сохранить (причина в строке внизу). Всё равно закрыть?
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini.
+= Рядом с этой программой не найден файл настроек VR-мода.\n\nПоместите её в папку игры, рядом с xinput1_3.dll и gh4vr.ini, gh5vr.ini или gh6vr.ini.
+The game is running: changes apply the next time it starts.
+= Игра запущена: изменения вступят в силу при её следующем запуске.
+Changes apply the next time the game starts.
+= Изменения вступают в силу при следующем запуске игры.
+  Run the game once: it sets itself up for this headset.
+=   Запустите игру один раз: она настроится под этот шлем.
+Learning: %d%%
+= Обучение: %d%%
+After trims the game renders %dx%d.
+= После обрезки игра рендерит %dx%d.
+The game renders %dx%d.
+= Игра рендерит %dx%d.
+After trims %dx%d. %s renders at %d%%: %dx%d.
+= Обрезано до %dx%d. %s рендерит %d%%: %dx%d.
+%s renders at %d%%: %dx%d.
+= %s рендерит на %d%%: %dx%d.
+%s (not installed - system default is used)
+= %s (не установлен – используется системный по умолчанию)
+Learning mode: drive %s of %s. Just drive - pause when it asks.
+= Режим обучения: заезд %s из %s. Просто езжайте - поставьте паузу, когда он попросит.
+Learned in %s drives: %dx%d at %d%%. Render scale mattered %s%%, picture size %s%%.
+= Изучено за %s заезда(ов): %dx%d при %d%%. Влияние: масштаб рендеринга %s%%, размер картинки %s%%.
+Learned in %s drives: %dx%d.
+= Изучено за %s заезда(ов): %dx%d.
+%dx%d per eye.
+= %dx%d на глаз.
+%dx%d per eye, full resolution
+= %dx%d на глаз, полное разрешение
+%dx%d per eye, %d%% of full resolution (supersampled)
+= %dx%d на глаз, %d%% от полного разрешения (суперсэмплинг)
+%dx%d per eye, %d%% of full resolution
+= %dx%d на глаз, %d%% от полного разрешения
+The hotkey for "%s" is not understood:\n\n    %s\n\nWrite it like F6 or Ctrl+Shift+F6, or press a joystick button while the box has the focus. Several are separated by commas; "none" means no key.
+= Горячая клавиша для "%s" не распознана:\n\n    %s\n\nЗапишите её как F6 или Ctrl+Shift+F6, или нажмите кнопку джойстика, когда поле в фокусе. Несколько разделяются запятыми; "none" означает без клавиши.
+Could not write %d setting(s) to %s - %s(error %lu).%s
+= Не удалось записать настроек: %d в %s – %s(ошибка %lu).%s
+Saved %d setting(s) to %s. %s
+= Сохранено настроек: %d в %s. %s
+field of view %s deg
+= поле зрения %s град.
+Launch %s
+= Запустить %s
+Update to %s ...
+= Обновить до %s ...
+Close %s first: the game holds the mod's files while it runs.\n\nThe Update button stays here.
+= Сначала закройте %s: игра удерживает файлы мода, пока запущена.\n\nКнопка обновления останется здесь.
+GrayHorizon %s for %s is available (you have %s).
+= Доступна GrayHorizon %s для %s (у вас %s).
+GrayHorizon %s is installed.\n\nGrayHorizon Settings was updated too: it restarts now.
+= GrayHorizon %s установлена.\n\nGrayHorizon Settings тоже обновлена и сейчас перезапустится.
+Windows did not allow changes in the game folder:\n%s\n\nInstall with administrator rights?
+= Windows не разрешила изменения в папке игры:\n%s\n\nУстановить с правами администратора?
+The update was not installed:\n\n%s
+= Обновление не установлено:\n\n%s
+GrayHorizon VR for %s
+= GrayHorizon VR для %s
+Headset profile
+= Профиль шлема
+Profile name
+= Имя профиля
+Each headset keeps its own size, render scale, foveated rendering and trim.
+= У каждого шлема свои размер, масштаб рендеринга, фовеальный рендеринг и обрезка.
+Size per eye
+= Размер на глаз
+DLSS and FSR render smaller and rebuild the full size: the fastest sharp picture. TAA smooths edges at the full size.
+= DLSS и FSR рендерят меньше и восстанавливают полный размер: самое быстрое чёткое изображение. TAA сглаживает края при полном размере.
+Render scale
+= Масштаб рендеринга
+How much of each eye's size the game renders before DLSS or FSR rebuilds it: lower is faster, higher is sharper. 100% is DLAA (anti-aliasing only).
+= Какую часть размера каждого глаза игра рендерит до восстановления через DLSS или FSR: ниже — быстрее, выше — чётче. 100% — это DLAA (только сглаживание).
+Coarser shading toward the edges of the view.
+= Более грубое затенение ближе к краям обзора.
+Frame rate
+= Частота кадров
+Half rate: renders at half the headset's refresh rate. Frame generation: DLSS or FSR highly recommended. The mod generates its own frames between the game's for smoother performance. Please note that windshield and window effects may be stretched and tags may flicker. Disable damage under difficulty settings for best results.
+= Половинная частота: рендеринг на половине частоты обновления шлема. Генерация кадров: настоятельно рекомендуется DLSS или FSR. Мод создаёт свои кадры между кадрами игры для большей плавности. Учтите, что эффекты на лобовом стекле и окнах могут растягиваться, а таблички с именами — мерцать. Для лучшего результата отключите повреждения в настройках сложности.
+Big performance gain:
+= Большой прирост производительности:
+Trim top / bottom (%)
+= Обрезка сверху / снизу (%)
+Trim inner / outer (%)
+= Обрезка внутр. / внешн. (%)
+Some headsets do not show the whole picture the game draws. Increase until a black bar just appears at the top or bottom of your view, then back off slightly. Inner / outer do the same at the sides of each eye: inner is the side next to the nose, outer the side toward the ear. If using learning mode, restart it after final adjustments.
+= Некоторые шлемы показывают не всё изображение, которое рисует игра. Увеличивайте, пока сверху или снизу обзора не появится чёрная полоса, затем немного уменьшите. Внутри / снаружи делают то же по бокам каждого глаза: внутренняя сторона — у носа, внешняя — к уху. Если пользуетесь обучением, перезапустите его после окончательной настройки.
+Looking for graphics, resolution, or frame rate settings?
+= Ищете настройки графики, разрешения или частоты кадров?
+Open the in-headset menu while playing to adjust them live (saved per headset).
+= Откройте меню в шлеме во время игры и меняйте их на лету (сохраняются для каждого шлема).
+VR runtime
+= VR-среда
+Overrides your Windows active OpenXR runtime for this game only. Leave on **System default** to use your headset software's setting.
+= Заменяет активную среду OpenXR в Windows только для этой игры. Оставьте **Системный по умолчанию**, чтобы использовать настройку программы вашего шлема.
+Language
+= Язык
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\n**Note:** Open / close works anytime. All other controls only activate while the VR menu is open—otherwise, they pass straight through to the game.
+= Нажмите + Add (или существующую привязку), затем нажмите любую клавишу клавиатуры (с Ctrl, Shift или Alt) или кнопку на руле или геймпаде. Нажмите **X**, чтобы отменить или удалить привязку.\n\n**Примечание:** Открыть / закрыть работает всегда. Остальные действуют только при открытом VR-меню, иначе они передаются прямо в игру.
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\nInputs used here are blocked from reaching the game to prevent accidental in-game actions.
+= Нажмите + Add (или существующую привязку), затем нажмите любую клавишу клавиатуры (с Ctrl, Shift или Alt) или кнопку на руле или геймпаде. Нажмите **X**, чтобы отменить или удалить привязку.\n\nИспользуемые здесь кнопки не передаются в игру, чтобы избежать случайных действий в игре.
+Use your steering wheel to control movement. Accel/Brake move forward/reverse and steering controls rotation. Map additional controls below. Any button mapped in this tab will override any other setting while these modes are active.
+= Управляйте движением с руля. Газ/тормоз — вперёд/назад, руль — поворот. Дополнительные действия назначьте ниже. Кнопка, назначенная на этой вкладке, имеет приоритет над любыми другими настройками, пока эти режимы активны.
+Buttons can be mapped to an emulated Xbox 360 controller, replacing their normal input with the chosen Xbox 360 button. While in drone or menu mode, mappings from the Drone or Menu tabs override these bindings.
+= Кнопки можно назначить на эмулируемый контроллер Xbox 360: вместо обычного ввода они будут работать как выбранная кнопка Xbox 360. В режиме дрона или меню назначения с вкладок "Дрон" и "Меню" имеют приоритет над этими.
+Automatic
+= Автоматически
+Manual
+= Вручную
+Use the game's own settings
+= Использовать настройки самой игры
+DLSS (NVIDIA RTX cards)
+= DLSS (карты NVIDIA RTX)
+TAA
+= TAA
+None
+= Нет
+Off
+= Выкл.
+Canted
+= Наклонный
+Automatic (Windows language)
+= Автоматически (язык Windows)
+Set up ReShade...
+= Настроить ReShade...
+Reset to defaults...
+= Сброс по умолчанию...
+Restore a backup...
+= Восстановить из копии...
+This copy of GrayHorizon Settings does not carry the default settings for this game.
+= В этой копии GrayHorizon Settings нет настроек по умолчанию для этой игры.
+Tick what to reset first.
+= Сначала отметьте, что сбросить.
+the settings and hotkeys
+= настройки и горячие клавиши
+the seat positions
+= положения сиденья
+the HUD layouts
+= раскладки HUD
+the learned picture size (learning mode starts over)
+= изученный размер изображения (обучение начнётся заново)
+Put these back to how a new install has them?
+= Вернуть это к состоянию новой установки?
+before the update's setup
+= перед настройкой после обновления
+before a restore
+= перед восстановлением
+before a reset to defaults
+= перед сбросом по умолчанию
+Restore a backup
+= Восстановить из копии
+There are no backups yet. Reset to defaults makes one, and so does running setup again after an update.
+= Резервных копий пока нет. Их создаёт сброс по умолчанию, а также повторная настройка после обновления.
+Could not create the backup folder %s - nothing was changed.
+= Не удалось создать резервную папку %s – ничего не изменено.
+Could not back up %s - nothing was changed.
+= Не удалось сохранить копию %s – ничего не изменено.
+Could not write %s - the backup is in %s
+= Не удалось записать %s – резервная копия в %s
+Close %s first: the mod reads these files when the game starts and writes some of them while it runs.
+= Сначала закройте %s: мод читает эти файлы при запуске игры и записывает некоторые из них во время игры.
+Your current files are copied into "%s" in %s first.
+= Текущие файлы сначала будут скопированы в "%s" в %s.
+Done. The old files are in\n%s\n\nGrayHorizon Settings opens again with the new values.
+= Готово. Старые файлы находятся в\n%s\n\nGrayHorizon Settings откроется снова с новыми значениями.
+Put back the settings saved %s?
+= Вернуть настройки, сохранённые %s?
+Could not write %s - the files from before are in %s
+= Не удалось записать %s – прежние файлы находятся в %s
+Done. The files from before the restore are in\n%s\n\nGrayHorizon Settings opens again with the restored values.
+= Готово. Файлы до восстановления находятся в\n%s\n\nGrayHorizon Settings откроется снова с восстановленными значениями.
+Unpacking ...
+= Распаковка ...
+Installing ...
+= Установка ...
+Downloading the update (%s MB) ...
+= Загрузка обновления (%s МБ) ...
+Downloading %s (%s of %s, %s MB) ...
+= Загрузка %s (%s из %s, %s МБ) ...
+%s is not there yet.
+= %s пока нет.
+The picture of this window could not be made.
+= Не удалось создать снимок этого окна.
+The picture of this window could not be saved.
+= Не удалось сохранить снимок этого окна.
+Picture saved: %s
+= Снимок сохранён: %s
+No status has arrived yet: the game sends it while it runs.
+= Состояние ещё не поступало: игра отправляет его, пока работает.
+The status could not be copied.
+= Не удалось скопировать состояние.
+The live status is copied: paste it into a message or a GitHub issue.
+= Текущее состояние скопировано: вставьте его в сообщение или issue на GitHub.
+Make the package
+= Создать пакет
+Zip up GrayHorizon's settings and logs for a bug report?
+= Упаковать настройки и журналы GrayHorizon в zip для отчёта об ошибке?
+The package holds the settings, the logs of this game session and the three before it, the performance summary, the live status, a picture of this window, and a list of your PC's parts, VR runtime, game folder files and recent game crashes.\n\nYour Windows user folder and PC name are blanked out. Nothing is sent anywhere: the zip goes on your desktop, ready to attach to a GitHub issue.
+= Пакет содержит настройки, журналы этой игровой сессии и трёх предыдущих, сводку производительности, текущее состояние, снимок этого окна и список комплектующих ПК, VR-среды, файлов папки игры и недавних вылетов игры.\n\nВаша папка пользователя Windows и имя ПК скрываются. Ничего никуда не отправляется: zip сохраняется на рабочем столе, готовый к прикреплению к issue на GitHub.
+Making the support package...
+= Создание пакета поддержки...
+The support package could not be saved.
+= Не удалось сохранить пакет поддержки.
+Support package saved (%.1f MB): %s
+= Пакет поддержки сохранён (%.1f МБ): %s
+Files
+= Файлы
+The settings file, the mod's log and its performance summary open in Notepad.
+= Файл настроек, журнал мода и его сводка производительности открываются в Блокноте.
+Open the settings file
+= Открыть файл настроек
+Open the log
+= Открыть журнал
+Folders
+= Папки
+Open the game folder (settings and logs)
+= Открыть папку игры (настройки и журналы)
+Open the folder with the settings and logs
+= Открыть папку с настройками и журналами
+Open the game folder
+= Открыть папку игры
+Open the screenshots folder
+= Открыть папку скриншотов
+Help
+= Помощь
+For a GitHub issue: the support package is one zip on the desktop with the settings, the logs, the live status and a picture of this window. Your Windows user name and PC name are blanked out. Nothing is sent anywhere.
+= Для issue на GitHub: пакет поддержки — это один zip на рабочем столе с настройками, журналами, текущим состоянием и снимком этого окна. Ваше имя пользователя Windows и имя ПК скрываются. Ничего никуда не отправляется.
+Copy the live status
+= Скопировать текущее состояние
+Save a picture of this window
+= Сохранить снимок этого окна
+Make a support package...
+= Создать пакет поддержки...
+Disables custom shaders and extra hooks to troubleshoot crashes
+= Отключает собственные шейдеры и дополнительные хуки для поиска причины вылетов
+GrayHorizon support package, %04u-%02u-%02u %02u:%02u\n\n
+= 
+Game:                %s%s\n
+= 
+GrayHorizon:         %s\n
+= 
+GrayHorizon Settings %s\n
+= 
+Game exe:            %s\n
+= 
+Install:             %s\n
+= 
+Windows:             %s %s, build %s.%s\n
+= 
+Memory:              %.1f GB (%.1f GB free)\n
+= 
+%s, %.1f GB, driver %s
+= 
+\nCrashes of %s in the last 14 days (Windows event log):\n
+= 
+Add the newest headset screenshot (%s, %.1f MB)
+= Добавить последний скриншот из шлема (%s, %.1f МБ)
+
+# --- FH3 Settings
+Start FH3 Data Out with the game
+= Запускать FH3 Data Out вместе с игрой
+Start the game with the Start button: it sets itself up for this headset, and learning mode starts as you drive.
+= Запустите игру кнопкой «Старт»: она настроится под этот шлем, и режим обучения начнётся, пока вы едете.
+Start the game once with the Start button: it sets itself up for this headset.
+= Запустите игру один раз кнопкой "Запустить": она настроится под этот шлем.
+Start the game once with the Start button first: it sets itself up for this headset.
+= Сначала запустите игру один раз кнопкой "Запустить": она настроится под этот шлем.
+Saved - but OpenXR Toolkit's own settings could not be opened to FH3 from here: close the game and save again with GrayHorizon Settings started on its own.
+= Сохранено – но собственные настройки OpenXR Toolkit не удалось открыть для FH3 отсюда: закройте игру и сохраните снова, запустив GrayHorizon Settings отдельно.
+Giving Store apps read access to SteamVR's folder - this takes a little while ...
+= Приложениям Store даётся доступ на чтение к папке SteamVR – это займёт немного времени ...
+FH3 Data Out wasn't started: FH3DataOut.exe isn't beside GrayHorizon Settings (it comes with the GrayHorizon FH3 download).
+= FH3 Data Out не запущен: FH3DataOut.exe нет рядом с GrayHorizon Settings (он входит в загрузку GrayHorizon FH3).
+Forza Horizon 3 now starts from GrayHorizon Settings (the "Start Forza Horizon 3" button), so OpenXR Toolkit and FH3 Data Out can work.\n\nPut a "GrayHorizon FH3" shortcut on the desktop that starts FH3 this way?
+= Forza Horizon 3 теперь запускается из GrayHorizon Settings (кнопка "Запустить Forza Horizon 3"), чтобы работали OpenXR Toolkit и FH3 Data Out.\n\nСоздать на рабочем столе ярлык "GrayHorizon FH3", запускающий FH3 таким способом?
+Starts Forza Horizon 3 with GrayHorizon VR
+= Запускает Forza Horizon 3 с GrayHorizon VR
+The "GrayHorizon FH3" shortcut is on the desktop.
+= Ярлык "GrayHorizon FH3" создан на рабочем столе.
+Couldn't make the desktop shortcut.
+= Не удалось создать ярлык на рабочем столе.
+Not found beside GrayHorizon Settings
+= Не найден рядом с GrayHorizon Settings
+Not saved yet: FH3 Data Out "%s" is not a destination (address:port).
+= Ещё не сохранено: FH3 Data Out "%s" — не адрес назначения (адрес:порт).
+Not saved yet: FH3 Data Out packets per second is 1 to 1000.
+= Ещё не сохранено: FH3 Data Out, пакетов в секунду от 1 до 1000.
+FH3 Data Out: packets per second is 1 to 1000 (60 is the games' own rate).
+= FH3 Data Out: пакетов в секунду от 1 до 1000 (60 — собственная частота игр).
+Data Out
+= Data Out
+FH3 Data Out: telemetry for motion rigs, bass shakers and dashboards
+= FH3 Data Out: телеметрия для подвижных платформ, вибродинамиков и приборных панелей
+Launch Forza Horizon 3
+= Запустить Forza Horizon 3
+Forza Horizon 3 is running already.
+= Forza Horizon 3 уже запущена.
+Couldn't start %s (Windows error %lu).
+= Не удалось запустить %s (ошибка Windows %lu).
+Windows couldn't start Forza Horizon 3 - gh3start.log beside gh3vr.log has the details.
+= Windows не смогла запустить Forza Horizon 3 – подробности в gh3start.log рядом с gh3vr.log.
+Starting Forza Horizon 3 with GrayHorizon ...
+= Запуск Forza Horizon 3 с GrayHorizon ...
+Windows would not open it from here (the game's sandbox). The files are in the folder FH3 keeps them in: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+= Windows не открывает файл отсюда (песочница игры). Файлы лежат в папке, где их хранит FH3: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+FH3 Data Out: FH3DataOut.exe isn't beside GrayHorizon Settings - it comes with the GrayHorizon FH3 download.
+= FH3 Data Out: FH3DataOut.exe нет рядом с GrayHorizon Settings – он входит в загрузку GrayHorizon FH3.
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini\n(Forza Horizon 3: beside forza_x64_release_final.exe with the mod installed, or beside GrayHorizon FH3.exe).
+= Рядом с этой программой не найден файл настроек VR-мода.\n\nПоместите её в папку игры, рядом с xinput1_3.dll и gh4vr.ini, gh5vr.ini или gh6vr.ini\n(Forza Horizon 3: рядом с forza_x64_release_final.exe с установленным модом или рядом с GrayHorizon FH3.exe).
+  Start the game once with the Start button: it sets itself up for this headset.
+=   Запустите игру один раз кнопкой "Запустить": она настроится под этот шлем.
+SteamVR can't read its own files from inside Forza Horizon 3 on this PC, so the headset would show only the HUD panels and no 3D view.\n\nGrayHorizon Settings can fix that by giving Store apps (FH3 is one) read access to the SteamVR folder:\n%s\n\nNothing else is changed. Windows asks for administrator rights. Fix it now?
+= На этом ПК SteamVR не может читать собственные файлы изнутри Forza Horizon 3, поэтому шлем показывал бы только панели HUD без 3D-изображения.\n\nGrayHorizon Settings может это исправить, дав приложениям Store (FH3 — одно из них) доступ на чтение к папке SteamVR:\n%s\n\nБольше ничего не меняется. Windows запросит права администратора. Исправить сейчас?
+The SteamVR folder's permissions could not be changed:\n%s\n\ngh3start.log beside gh3vr.log has the details.
+= Не удалось изменить права доступа к папке SteamVR:\n%s\n\nПодробности в gh3start.log рядом с gh3vr.log.
+FH3 Data Out: "%s" is not a destination.\n\nWrite it as address:port, for example 127.0.0.1:8888 (this PC) or 192.168.1.20:20777.
+= FH3 Data Out: "%s" — не адрес назначения.\n\nЗапишите в виде адрес:порт, например 127.0.0.1:8888 (этот ПК) или 192.168.1.20:20777.
+%s is missing from this folder, so Forza Horizon 3 can't start with the mod. Starting the game from the Windows Start menu runs it without the mod.\n\nWindows Security or another antivirus most likely removed it. That is a false alarm: the file is part of GrayHorizon.\n\nTo get it back, open Windows Security > Virus & threat protection > Protection history, pick the entry for %s and choose Allow or Restore. Or allow it there and unzip GrayHorizon-FH3.zip into this folder again.\n\nOpen Windows Security now?
+= В этой папке нет %s, поэтому Forza Horizon 3 не может запуститься с модом. Запуск игры из меню "Пуск" Windows запускает её без мода.\n\nСкорее всего, его удалила Безопасность Windows или другой антивирус. Это ложное срабатывание: файл входит в GrayHorizon.\n\nЧтобы вернуть его, откройте Безопасность Windows > Защита от вирусов и угроз > Журнал защиты, выберите запись для %s и нажмите "Разрешить" или "Восстановить". Или разрешите его там и снова распакуйте GrayHorizon-FH3.zip в эту папку.\n\nОткрыть Безопасность Windows сейчас?
+%s is missing from this folder - press Start for help.
+= В этой папке нет %s – нажмите "Запустить" для справки.
+Looking for graphics, resolution, or frame rate settings? Open the in-headset menu while playing to adjust them live (saved per headset).
+= Ищете настройки графики, разрешения или частоты кадров? Откройте меню в шлеме во время игры, чтобы настроить их на ходу (сохраняются для каждого шлема).
+Forza Horizon 3 runs in the Microsoft Store app sandbox, where only SteamVR works. GrayHorizon uses SteamVR for this game even when another runtime is the Windows default.
+= Forza Horizon 3 работает в песочнице приложений Microsoft Store, где работает только SteamVR. GrayHorizon использует SteamVR для этой игры, даже если в Windows по умолчанию выбрана другая среда.
+Forza Horizon 3 never got the Data Out option of the later games. FH3 Data Out (included) sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. Ticked, it starts minimized with FH3 when FH3 is started from here, and closes with it.
+= В Forza Horizon 3 так и не появилась опция Data Out из более поздних игр. FH3 Data Out (входит в комплект) отправляет тот же пакет извне игры — для SimHub, FlyPT Mover, DR Sim Manager и подобных. Если отмечено, он запускается свёрнутым вместе с FH3, когда FH3 запускается отсюда, и закрывается вместе с ней.
+Program
+= Программа
+Send to
+= Отправлять на
+Address:port, up to three. 127.0.0.1 is this PC: SimHub listens on 127.0.0.1:8888 unless set otherwise; use the port each program is set to for Forza Horizon. Leave a box empty for none.
+= Адрес:порт, до трёх. 127.0.0.1 — этот ПК: SimHub слушает 127.0.0.1:8888, если не настроено иначе; укажите порт, который каждая программа использует для Forza Horizon. Оставьте поле пустым, если не нужно.
+Packets per second
+= Пакетов в секунду
+These are kept in FH3DataOut.ini beside FH3DataOut.exe: running FH3 Data Out on its own, you can edit that file instead. Changes apply the next time FH3 Data Out starts.
+= Эти настройки хранятся в FH3DataOut.ini рядом с FH3DataOut.exe: если запускаете FH3 Data Out отдельно, можно править этот файл. Изменения вступят в силу при следующем запуске FH3 Data Out.
+SteamVR (always, for Forza Horizon 3)
+= SteamVR (всегда, для Forza Horizon 3)
+SteamVR - NOT INSTALLED: install SteamVR from Steam
+= SteamVR – НЕ УСТАНОВЛЕН: установите SteamVR через Steam
+(60 is the games' own rate)
+= (60 — собственная частота игр)
+Feed OpenXR-MotionCompensation in VR (motion compensation inside FH3's sandbox)
+= Передавать данные OpenXR-MotionCompensation в VR (компенсация движения в песочнице FH3)
+Live readout in its window
+= Показания в реальном времени в его окне
+Precise packet timing (a 1 ms system timer)
+= Точная отправка пакетов (системный таймер 1 мс)
+
+# --- FH6 mod (headset menu and messages)
+Deleted (it is in the Recycle Bin)
+= Удалено (лежит в корзине)
+Could not delete it (see the log)
+= Не удалось удалить (см. журнал)
+%d of %d:  %s  %s\nLeft / right: next  -  Enter twice: delete  -  Back: all screenshots
+= %d из %d:  %s  %s\nВлево / вправо: следующий  -  Выбор дважды: удалить  -  Назад: все скриншоты
+3D screenshot could not be read
+= Не удалось прочитать 3D-скриншот
+3D photos: the headset would not take a picture this size
+= 3D-фото: шлем не принимает картинку такого размера
+3D screenshots
+= 3D-скриншоты
+%d of %d
+= %d из %d
+Looking for 3D screenshots...
+= Поиск 3D-скриншотов...
+No 3D screenshots yet
+= 3D-скриншотов пока нет
+Take one with the screenshot key, or with Take a 3D screenshot on this page.
+= Сделайте снимок клавишей скриншота или пунктом "Сделать 3D-скриншот" на этой странице.
+Arrows: choose
+= Стрелки: выбрать
+Enter: view in 3D
+= Выбор: смотреть в 3D
+Back: close
+= Назад: закрыть
+on
+= вкл.
+ - Update Available
+=  – Доступно обновление
+Enter again to reset
+= Ещё раз Выбор: сбросить
+Enter again to restore
+= Ещё раз Выбор: восстановить
+none saved
+= нет сохранённых
+not available
+= недоступно
+arrows move it
+= стрелки двигают
+<  nearer / farther  >
+= <  ближе / дальше  >
+<  smaller / larger  >
+= <  меньше / больше  >
+always solid
+= всегда непрозрачно
+arrows resize it
+= стрелки меняют размер
+needs DLSS or FSR
+= нужен DLSS или FSR
+applying...
+= применяется...
+not measured yet
+= ещё не измерено
+active  ›
+= активно  ›
+recommended
+= рекомендуется
+in use
+= используется
+Enter: use
+= Выбор: использовать
+no car yet
+= машины пока нет
+Video: Trim
+= Видео: обрезка
+This version can get more out of your PC than the one you set up with, so we suggest running setup again:
+= Эта версия выжимает из вашего ПК больше, чем та, с которой вы проводили настройку, поэтому советуем пройти настройку заново:
+**Trim**, **upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **Обрезка**, **апскейлер**, **фовеальный рендеринг**, затем короткий тестовый заезд, чтобы мод настроился сам.
+**Trim**, **upscaler**, then a short test drive so the mod can tune itself.
+= **Обрезка**, **апскейлер**, затем короткий тестовый заезд, чтобы мод настроился сам.
+**Upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **Апскейлер**, **фовеальный рендеринг**, затем короткий тестовый заезд, чтобы мод настроился сам.
+**Upscaler**, then a short test drive so the mod can tune itself.
+= **Апскейлер**, затем короткий тестовый заезд, чтобы мод настроился сам.
+Your current settings are saved first. If you liked them better, put them back any time under **System > Restore settings from before the update**.
+= Сначала текущие настройки сохраняются. Если они нравились вам больше, верните их в любой момент: **Система > Вернуть настройки до обновления**.
+Welcome to GrayHorizon!
+= Добро пожаловать в GrayHorizon!
+We detected a new headset. Four quick steps will dial in the sharpest picture your PC can smoothly run:
+= Обнаружен новый шлем. Четыре быстрых шага настроят самую чёткую картинку, которую ваш ПК тянет плавно:
+We detected a new headset. Three quick steps will dial in the sharpest picture your PC can smoothly run:
+= Обнаружен новый шлем. Три быстрых шага настроят самую чёткую картинку, которую ваш ПК тянет плавно:
+We detected a new headset. Two quick steps will dial in the sharpest picture your PC can smoothly run:
+= Обнаружен новый шлем. Два быстрых шага настроят самую чёткую картинку, которую ваш ПК тянет плавно:
+**Trim the hidden** edges of the screen
+= **Обрезать скрытые** края экрана
+**Pick an upscaler** for your graphics card
+= **Выбрать апскейлер** для вашей видеокарты
+**Pick foveated rendering**: less detail at the edges, more speed
+= **Выбрать фовеальный рендеринг**: меньше деталей по краям, больше скорости
+Take a short test drive so the mod can tune itself
+= Короткий тестовый заезд, чтобы мод настроился сам
+Your headset lenses hide the very edges of the screen, so there's no reason to render them. Every percent you trim is free performance.
+= Линзы шлема скрывают самые края экрана, так что рендерить их незачем. Каждый обрезанный процент — это бесплатная производительность.
+Look straight ahead—the **yellow border** shows what gets cut. Raise **Top** until the yellow just enters your view, then back it off one step. Repeat for **Bottom**, **Nose side**, and **Outer side**.
+= Смотрите прямо перед собой — **жёлтая рамка** показывает, что обрезается. Увеличивайте **Сверху**, пока жёлтое не появится на краю обзора, затем верните на один шаг назад. Повторите для **Снизу**, **Со стороны носа** и **Снаружи**.
+Rendering at a smaller size and upscaling gives you a sharper image at a smoother frame rate.
+= Рендеринг в меньшем размере с апскейлом даёт более чёткую картинку при более плавной частоте кадров.
+•  **DLSS**: Best quality on NVIDIA RTX cards
+= •  **DLSS**: лучшее качество на картах NVIDIA RTX
+•  **FSR**: Works well on any graphics card
+= •  **FSR**: хорошо работает на любой видеокарте
+•  **Off**: Native resolution (needs a very fast GPU; unlocks TAA anti-aliasing below)
+= •  **Выкл.**: родное разрешение (нужен очень быстрый GPU; открывает сглаживание TAA ниже)
+Changes apply right away, so the view may hitch for a moment.
+= Изменения применяются сразу, поэтому картинка может на миг подтормозить.
+Renders the edges of each eye's view at lower resolution—where lens blur is already strongest—and puts the saved GPU power toward sharper visuals.
+= Рисует края поля зрения каждого глаза в меньшем разрешении — там, где размытие линз и так сильнее всего, — и направляет сэкономленную мощность GPU на более чёткую картинку.
+•  **Off**: Full detail across the whole view
+= •  **Выкл.**: полная детализация во всём поле зрения
+•  **Quality**: Full detail out to 40° from center (recommended)
+= •  **Качество**: полная детализация до 40° от центра (рекомендуется)
+•  **Balanced**: Full detail out to 30° from center
+= •  **Баланс**: полная детализация до 30° от центра
+•  **Performance**: Full detail out to 22° from center; fastest frame rates
+= •  **Производительность**: полная детализация до 22° от центра; самая высокая частота кадров
+Cycle through the options while glancing toward the edges, and pick the lowest setting that still looks sharp. Learning Mode will calibrate the image to match.
+= Переключайте варианты, поглядывая на края, и выберите самую низкую настройку, которая всё ещё выглядит чёткой. Затем режим обучения откалибрует картинку под неё.
+Just drive as you normally would. GrayHorizon will test a few resolutions—plus full frame rate vs. half rate with frame generation—for about 3 minutes each, then keep the best match for your PC.
+= Просто езжайте как обычно. GrayHorizon проверит несколько разрешений — а также полную частоту против половинной с генерацией кадров — примерно по 3 минуты каждое, а затем оставит то, что лучше всего подходит вашему ПК.
+Expect the sharpness to shift between drives while it tests. You can tweak anything later under **Graphics** or **System > Learning mode**.
+= Во время тестов чёткость может меняться от заезда к заезду. Позже всё можно подправить в **Графика** или **Система > Режим обучения**.
+Learning mode is done!
+= Обучение завершено!
+Changes take effect the next time you pause, and you can switch anytime under System > Learning mode.
+= Изменения вступят в силу на следующей паузе, а переключиться можно в любой момент в Система > Режим обучения.
+Your PC can run the game two ways. Both are ready — pick whichever looks and feels better to you:
+= Ваш ПК может запускать игру двумя способами. Оба готовы — выберите тот, что вам больше нравится на вид и по ощущениям:
+**SMOOTH (Full Rate):** The game draws every frame. Motion feels the most natural, though the image is a bit softer.
+= **ПЛАВНО (полная частота):** игра рисует каждый кадр. Движение выглядит естественнее всего, но картинка немного мягче.
+**SHARP (Half Rate + Frame Gen):** The game draws every other frame and GrayHorizon generates the ones in between. You get a much sharper image, though fast-moving objects, road markers, and windshield cracks can shimmer or pulse. (Tip: Turn vehicle damage off in the game's Difficulty settings to prevent windshield cracks.)
+= **ЧЁТКО (половинная + генерация кадров):** игра рисует каждый второй кадр, а GrayHorizon создаёт промежуточные. Картинка намного чётче, но быстро движущиеся объекты, дорожная разметка и трещины на лобовом стекле могут мерцать или пульсировать. (Совет: отключите повреждения машины в настройках сложности игры, чтобы не было трещин на стекле.)
+We picked **Sharp** for you: on your PC, Smooth needs a much softer picture.
+= Мы выбрали для вас **Чётко**: на вашем ПК для плавности нужна гораздо более мягкая картинка.
+We picked **Smooth** for you.
+= Мы выбрали для вас **Плавно**.
+Your PC is set up for the best picture it can run smoothly (half rate + frame generation).
+= Ваш ПК настроен на лучшую картинку, которую он тянет плавно (половинная частота + генерация кадров).
+Your PC is set up for the best picture it can run smoothly.
+= Ваш ПК настроен на лучшую картинку, которую он тянет плавно.
+Setup
+= Настройка
+Reset
+= Сброс
+Displays
+= Индикаторы
+Cockpit
+= Кабина
+Adjust HUD
+= Настроить HUD
+Graphics
+= Графика
+System
+= Система
+Learning mode: set these first, then start
+= Обучение: сначала настройте это, затем запустите
+Arrows: move  -  Enter or Back: done
+= Стрелки: двигать  -  Выбор или Назад: готово
+Up / down: category  -  Enter or right: open  -  Back: close
+= Вверх / вниз: категория  -  Выбор или вправо: открыть  -  Назад: закрыть
+Left / right: change
+= Влево / вправо: изменить
+Enter: select
+= Выбор: выбрать
+Enter: open
+= Выбор: открыть
+Enter or left / right: switch
+= Выбор или влево / вправо: переключить
+Up / down: choose
+= Вверх / вниз: выбрать
+Back: categories
+= Назад: категории
+Back: back
+= Назад: назад
+<  %+.0f cm  >
+= <  %+.0f см  >
+<  %d pixel  >
+= <  %d пикс.  >
+<  %d pixels  >
+= <  %d пикс.  >
+<  %d%%  >  %ux%u
+= <  %d%%  >  %ux%u
+Headset %dx%d  -  render scale %d%%
+= Шлем %dx%d  -  масштаб рендеринга %d%%
+Headset %dx%d
+= Шлем %dx%d
+<  %+.2f stops  >
+= <  %+.2f ступ.  >
+Video: Trim  -  each eye %ux%u
+= Видео: обрезка  -  каждый глаз %ux%u
+GrayHorizon has been updated to %s!
+= GrayHorizon обновлена до %s!
+Step %d of %d: Trim
+= Шаг %d из %d: обрезка
+  -  each eye %ux%u
+=   -  каждый глаз %ux%u
+Step %d of %d: Upscaler
+= Шаг %d из %d: апскейлер
+Step %d of %d: Foveated rendering
+= Шаг %d из %d: фовеальный рендеринг
+Step %d of %d: Learning mode
+= Шаг %d из %d: обучение
+%d%%  %ux%u
+= %d%%  %ux%u
+Car: %s
+= Машина: %s
+Adjust HUD: %s
+= Настройка HUD: %s
+Capture area: %s
+= Область захвата: %s
+Setup is on System > Learning mode,\nwhenever you want it.
+= Настройка доступна в любой момент:\nСистема > Режим обучения.
+No settings from before an update are saved
+= Настройки до обновления не сохранены
+Your settings from before the update are back.\nRestart the game to use all of them.
+= Настройки до обновления возвращены.\nПерезапустите игру, чтобы применить их все.
+Could not restore the settings
+= Не удалось восстановить настройки
+Learning mode is on System > Learning mode,\nwhenever you want it.
+= Обучение доступно в любой момент:\nСистема > Режим обучения.
+Seat: this car uses the default seat again
+= Сиденье: эта машина снова использует сиденье по умолчанию
+Seat: the default seat is back to the built-in position
+= Сиденье: сиденье по умолчанию возвращено в исходное положение
+Exposure back to 0 (global and this car)
+= Экспозиция сброшена на 0 (общая и эта машина)
+HUD: this car uses the default layout again
+= HUD: эта машина снова использует раскладку по умолчанию
+HUD: no car known yet - nothing to reset
+= HUD: машина ещё не известна – нечего сбрасывать
+HUD misaligned or panels missing?\nOpen the menu: %s\nthen Adjust HUD > Capture area.
+= HUD смещён или пропали панели?\nОткройте меню: %s\nзатем «Настроить HUD» > «Область захвата».
+Seat forward / back
+= Сиденье вперёд / назад
+Seat up / down
+= Сиденье вверх / вниз
+Speedometer
+= Спидометр
+Hide HUD
+= Скрыть HUD
+Exposure (saved per car)
+= Экспозиция (для каждой машины)
+Take a 3D screenshot
+= Сделать 3D-скриншот
+View 3D screenshots
+= Смотреть 3D-скриншоты
+Flat view
+= Плоский вид
+Flat screen size
+= Размер плоского экрана
+Menu size
+= Размер меню
+Exposure (global)
+= Экспозиция (общая)
+Frame rate readout
+= Счётчик кадров
+Performance display
+= Индикатор производительности
+Learning mode
+= Режим обучения
+Welcome & setup guide
+= Приветствие и настройка
+Restore settings from before the update
+= Вернуть настройки до обновления
+Reset seat position
+= Сбросить положение сиденья
+Reset exposure (global + this car)
+= Сбросить экспозицию (общую + машины)
+Reset this car's HUD layout
+= Сбросить HUD этой машины
+Upscaler
+= Апскейлер
+DLSS preset
+= Пресет DLSS
+Scale preset
+= Пресет масштаба
+Sharpness
+= Резкость
+Trim
+= Обрезка
+Run at half frame rate
+= Половинная частота кадров
+Element
+= Элемент
+On / off
+= Вкл. / выкл.
+Move it
+= Переместить
+Distance
+= Расстояние
+Size
+= Размер
+Opacity
+= Непрозрачность
+Background
+= Фон
+Capture area
+= Область захвата
+Save as the default for all cars
+= Сохранить по умолчанию для всех машин
+Resize it
+= Изменить размер
+Step
+= Шаг
+Learning
+= Обучение
+Half rate + frame gen
+= Половинная + ген. кадров
+Top
+= Сверху
+Bottom
+= Снизу
+Nose side
+= Со стороны носа
+Outer side
+= Снаружи
+Start
+= Начать
+Skip for now
+= Пока пропустить
+Run setup again
+= Настроить заново
+Keep my settings
+= Оставить мои настройки
+Next
+= Далее
+Later
+= Позже
+Smooth  (full rate)
+= Плавно  (полная частота)
+Sharp  (half rate + frame gen)
+= Чётко  (половинная + генерация кадров)
+Done
+= Готово
+Native
+= Нативный
+Ultra quality
+= Ультра качество
+Custom
+= Свой
+Enter: start
+= Выбор: начать
+Auto
+= Авто
+OFF
+= ВЫКЛ
+Ctrl + / -: opacity  -  Ctrl+PgUp / PgDn: background\n
+= Ctrl + / -: непрозрачность  -  Ctrl+PgUp / PgDn: фон\n
+Pause once to line the HUD up again
+= Поставьте паузу один раз, чтобы выровнять HUD
+Switched to this headset's own settings
+= Включены собственные настройки этого шлема
+Size per eye %ux%u, render scale %.0f%%
+= Размер на глаз %ux%u, масштаб рендеринга %.0f%%
+Size per eye %ux%u
+= Размер на глаз %ux%u
+Learning mode adjusting...
+= Обучение подстраивает...
+Learning mode is running:\nstop it first to change half rate
+= Идёт обучение:\nсначала остановите его, чтобы изменить половинную частоту
+active (half rate)  -  Enter: stop
+= активно (половинная частота)  -  Выбор: остановить
+active  -  Enter: stop
+= активно  -  Выбор: остановить
+Learning mode stopped
+= Обучение остановлено
+Learning mode active.\nJust drive.
+= Обучение активно.\nПросто езжайте.
+%dx%d at %.0f%%  (in use)
+= %dx%d при %.0f%%  (используется)
+%dx%d at %.0f%%  -  Enter: use
+= %dx%d при %.0f%%  -  Выбор: использовать
+%dx%d  (in use)
+= %dx%d  (используется)
+%dx%d  -  Enter: use
+= %dx%d  -  Выбор: использовать
+Learning mode active
+= Обучение активно
+Seat: forward %+.0f cm, up %+.0f cm
+= Сиденье: вперёд %+.0f см, вверх %+.0f см
+  opacity %d%%  background %d%%
+=   непрозрачность %d%%  фон %d%%
+Calibrating: %s (%s)%s\nTab: next element  -  Ctrl+Tab: on / off\nArrows: move it (Shift: fine)  -  PgUp / PgDn: depth  -  + / -: size\nAlt+arrows: capture area (Shift x10)  -  Ctrl+arrows: resize it\n%s%s again: save for this car\n%s: save as the default for all cars
+= Калибровка: %s (%s)%s\nTab: следующий элемент  -  Ctrl+Tab: вкл. / выкл.\nСтрелки: двигать (Shift: точно)  -  PgUp / PgDn: глубина  -  + / -: размер\nAlt+стрелки: область захвата (Shift x10)  -  Ctrl+стрелки: изменить размер\n%s%s ещё раз: сохранить для этой машины\n%s: сохранить по умолчанию для всех машин
+Finish calibrating first
+= Сначала завершите калибровку
+HUD saved %s
+= HUD сохранён %s
+Anti-aliasing is done by the upscaler
+= Сглаживание выполняет апскейлер
+Anti-aliasing: %s
+= Сглаживание: %s
+Upscaler sharpness %.1f
+= Резкость апскейлера %.1f
+Anti-aliasing sharpness %.1f
+= Резкость сглаживания %.1f
+Stable camera: off
+= Стабильная камера: выкл.
+Stable camera: ON
+= Стабильная камера: ВКЛ
+Stable camera: ON (finding the car - drive a bit)
+= Стабильная камера: ВКЛ (поиск машины – немного проедьте)
+Render size stress: stopped
+= Стресс-тест размера рендеринга: остановлен
+Render size stress: 120 changes, 6 minutes
+= Стресс-тест размера рендеринга: 120 изменений, 6 минут
+Render size stress: done
+= Стресс-тест размера рендеринга: завершён
+Headset images %ux%u, render %ux%u
+= Изображения шлема %ux%u, рендеринг %ux%u
+Render size %ux%u
+= Размер рендеринга %ux%u
+Frame generation: needs half rate (Settings)
+= Генерация кадров: нужна половинная частота (Settings)
+Frame generation: %s
+= Генерация кадров: %s
+Frame capture
+= Захват кадра
+Foveated rendering: not available (gh6vr.ini dx_extras=1)
+= Фовеальный рендеринг: недоступен (gh6vr.ini dx_extras=1)
+Foveated rendering: %s
+= Фовеальный рендеринг: %s
+%.0f fps   %.0f pairs/s   %ux%u
+= %.0f к/с   %.0f пар/с   %ux%u
+Per-eye camera not found - picture is wrong. Restart FH6 (or set per_eye=0).
+= Камера для каждого глаза не найдена – изображение неверное. Перезапустите FH6 (или задайте per_eye=0).
+quality
+= качество
+balanced
+= баланс
+performance
+= производительность
+  -  SAFE MODE
+=   -  БЕЗОПАСНЫЙ РЕЖИМ
+  -  frame generation
+=   -  генерация кадров
+  -  half rate
+=   -  половинная частота
+(the default, unchanged)
+= (по умолчанию, без изменений)
+as the default
+= по умолчанию
+not measured at half rate (no CPU reading yet)
+= не измерено на половинной частоте (данных CPU пока нет)
+full rate not held at this size - the CPU (or the game) holds it back
+= полная частота не держится при этом размере - её сдерживает CPU (или сама игра)
+full rate is out of reach for the CPU at any resolution - half rate with frame generation
+= полная частота недостижима для CPU при любом разрешении - половинная частота с генерацией кадров
+full rate borderline at this size - the CPU (or the game) holds it back
+= полная частота на грани при этом размере - её сдерживает CPU (или сама игра)
+full rate is borderline for the CPU - half rate is the safe choice
+= полная частота на грани для CPU - половинная частота надёжнее
+full rate fits the CPU but needs a smaller picture or render scale - a choice: full rate or sharper half rate
+= полная частота по силам CPU, но нужно меньшее изображение или масштаб рендеринга - на выбор: полная частота или более чёткая половинная
+full rate fits this PC
+= полная частота по силам этому ПК
+ (frame generation)
+=  (генерация кадров)
+ (half rate)
+=  (половинная частота)
+  GPU load:          no reading (gpu_monitor=0, or Windows gives none for this card)\n
+=   Загрузка GPU:        нет данных (gpu_monitor=0, или Windows не даёт их для этой карты)\n
+(rewritten every 30 s of VR driving; the performance hotkey turns a live display of the last 30 s on / off in the headset)\n\n
+= (перезаписывается каждые 30 с езды в VR; клавиша производительности включает / выключает в шлеме показ последних 30 с)\n\n
+Setup\n
+= Конфигурация\n
+  Game renders:      the same size (the upscaler as anti-aliasing only: DLAA)\n
+=   Игра рендерит:       тот же размер (апскейлер только как сглаживание: DLAA)\n
+  Game renders:      the same size (no upscaling)\n
+=   Игра рендерит:       тот же размер (без масштабирования)\n
+off (one wide view for both eyes)
+= выкл. (один широкий вид на оба глаза)
+on, canted
+= вкл., наклонный
+on, off-centre
+= вкл., со смещением
+; frame generation
+= ; генерация кадров
+; half rate
+= ; половинная частота
+Whole session
+= Вся сессия
+half rate
+= половинная частота
+full rate
+= полная частота
+smaller: to reach full rate with frame generation and a little GPU in hand
+= меньше: чтобы достичь полной частоты с генерацией кадров и небольшим запасом GPU
+smaller: to reach full rate with a little GPU in hand
+= меньше: чтобы достичь полной частоты с небольшим запасом GPU
+larger: the GPU has room
+= больше: у GPU есть запас
+Suggested size\n  none: the size is about right for this machine, the GPU is not what limits, or there are not yet 5 minutes of driving to go on.\n\n
+= Рекомендуемый размер\n  нет: размер примерно подходит этому ПК, GPU не ограничивает, или ещё нет 5 минут езды для оценки.\n\n
+assumed until a drive at other settings: the upscaler's own time is the output part
+= предположение до езды с другими настройками: собственное время апскейлера считается выходной частью
+frame gen, full
+= генерация кадров, полная
+half rate, full
+= половинная частота, полная
+full
+= полная
+Restarted VR to work around\nan OpenXR Toolkit bug
+= VR перезапущен, чтобы обойти\nошибку OpenXR Toolkit
+VR restarted
+= VR перезапущен
+Another mod found:\n%s\nRemove it if the picture freezes.
+= Найден другой мод:\n%s\nУдалите его, если изображение зависает.
+FH6 VR %s%s
+= FH6 VR %s%s
+Restarting VR to work around\nan OpenXR Toolkit bug
+= Перезапуск VR, чтобы обойти\nошибку OpenXR Toolkit
+GrayHorizon is set up for this headset.\nRestart the game now:\nlearning mode starts then.
+= GrayHorizon настроен под этот шлем.\nПерезапустите игру сейчас:\nтогда начнётся обучение.
+HUD layout saved as the default
+= Раскладка HUD сохранена по умолчанию
+for this car (%ls)
+= для этой машины (%ls)
+Delete this 3D screenshot?\nEnter again to delete it (to the Recycle Bin)  -  anything else: keep it
+= Удалить этот 3D-скриншот?\nЕщё раз Выбор, чтобы удалить (в корзину)  -  что угодно другое: оставить
+CPU %.2f ms per game frame, full rate allows %.2f at %.0f Hz, but at full rate only %.0f%% of the time
+= CPU %.2f мс на кадр игры, полная частота допускает %.2f при %.0f Гц, но на полной частоте лишь %.0f%% времени
+CPU %.2f ms per game frame (busiest tenth %.2f), full rate allows %.2f at %.0f Hz
+= CPU %.2f мс на кадр игры (самая загруженная десятая часть %.2f), полная частота допускает %.2f при %.0f Гц
+at full rate %.0f%% of the time, GPU %.0f%% while below it, at %.0f Hz
+= на полной частоте %.0f%% времени, GPU %.0f%% ниже неё, при %.0f Гц
+; GPU %.2f ms per eye picture, full rate allows %.2f
+= ; GPU %.2f мс на изображение глаза, полная частота допускает %.2f
+  Time measured:     %u min %02u s of VR driving\n
+=   Время замера:        %u мин %02u с езды в VR\n
+  Frame rate:        %.1f stereo pairs/s typical, headset wants %.1f (= %.0f fps in the game)\n
+=   Частота кадров:      %.1f стереопар/с обычно, шлем требует %.1f (= %.0f fps в игре)\n
+  At full rate:      %.0f%% of the time%s\n
+=   На полной частоте:   %.0f%% времени%s\n
+  Slowest 5 seconds: %.1f pairs/s at %02u:%02u:%02u\n
+=   Самые медленные 5 с: %.1f пар/с в %02u:%02u:%02u\n
+  GPU load:          %.0f%% typical, %u%% peak
+=   Загрузка GPU:        %.0f%% обычно, %u%% пик
+, %.0f%% while below full rate
+= , %.0f%% ниже полной частоты
+  GPU temperature:   %.0f C average, %.0f C max\n
+=   Температура GPU:     %.0f °C в среднем, %.0f °C максимум\n
+  Verdict:           %s\n\n
+=   Вывод:               %s\n\n
+Learning mode active.\nJust drive - pause when it asks.
+= Обучение активно.\nПросто езжайте – ставьте паузу, когда попросит.
+Learning mode: next step.\nPause the game to continue.
+= Обучение: следующий шаг.\nПоставьте игру на паузу, чтобы продолжить.
+Learning mode is done!\nPause the game to see the results.
+= Обучение завершено!\nПоставьте игру на паузу, чтобы увидеть результаты.
+Learning mode: drive in VR first\n(the headset is not measured yet)
+= Обучение: сначала проедьте в VR\n(шлем ещё не измерен)
+Learning mode needs the GPU load\n(gpu_monitor is off)
+= Обучению нужна нагрузка GPU\n(gpu_monitor выключен)
+Learning mode stopped.\nNo GPU load is reported,\nso there is nothing to learn from.
+= Обучение остановлено.\nНагрузка GPU не сообщается,\nпоэтому учиться не на чем.
+%s VR mod %s - performance summary, written %04u-%02u-%02u %02u:%02u:%02u\n
+= VR-мод %s %s - сводка производительности, записана %04u-%02u-%02u %02u:%02u:%02u\n
+  Headset image:     %ux%u per eye, headset %ls\n
+=   Изображение шлема:   %ux%u на глаз, шлем %ls\n
+  Trim:              top %.1f%%, bottom %.1f%%, inner (nose side) %.1f%%, outer %.1f%% of a %ux%u picture not drawn\n
+=   Обрезка:             сверху %.1f%%, снизу %.1f%%, внутри (со стороны носа) %.1f%%, снаружи %.1f%% изображения %ux%u не рисуются\n
+  Game renders:      %ux%u (upscaled to the headset image)\n
+=   Игра рендерит:       %ux%u (масштабируется до изображения шлема)\n
+  Graphics card:     %ls\n
+=   Видеокарта:          %ls\n
+  Per-eye rendering: %s%s\n
+=   Рендеринг на глаз:   %s%s\n
+Full rate check (%s now)\n  %s.\n\n
+= Проверка полной частоты (сейчас %s)\n  %s.\n\n
+Suggested size\n  %ux%u per eye at a render scale of %.0f%%, instead of %ux%u at %.0f%%, from the medians of the last 6\n  minutes of driving (the full size first, the render scale down to 50%% before the size comes down).\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= Рекомендуемый размер\n  %ux%u на глаз при масштабе рендеринга %.0f%% вместо %ux%u при %.0f%%, по медианам последних 6\n  минут езды (сначала полный размер, масштаб рендеринга снижается до 50%%, прежде чем уменьшается размер).\n  GrayHorizon Settings: запустите режим обучения, чтобы он настроил всё за вас, или задайте размер ползунком.\n\n
+Suggested size\n  %ux%u per eye instead of %ux%u (%s), from the medians of the last 6 minutes of driving.\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= Рекомендуемый размер\n  %ux%u на глаз вместо %ux%u (%s), по медианам последних 6 минут езды.\n  GrayHorizon Settings: запустите режим обучения, чтобы он настроил всё за вас, или задайте размер ползунком.\n\n
+learned from the last %d drives
+= получено из последних %d поездок
+What the GPU time follows\n  %.2f ms per eye picture: rendered pixels %.0f%%, output size %.0f%% (%s).\n\n
+= От чего зависит время GPU\n  %.2f мс на изображение глаза: отрисованные пиксели %.0f%%, выходной размер %.0f%% (%s).\n\n
+How to read it\n  Smooth VR needs the pairs/s figure at the headset's rate. If it is below that and the GPU load is %.0f%% or\n  more, the GPU is the limit: lower the resolution in GrayHorizon Settings or a graphics setting in the game.\n  (The two eyes are drawn as alternating frames, so frames start to drop a little before it reads 100%%.) If\n  it is below that with the GPU under %.0f%%, it is mostly something else (CPU, the game itself, a\n  headset smoothing mode): a lower resolution will help little.\n
+= Как это читать\n  Для плавной VR число пар/с должно быть на частоте шлема. Если оно ниже, а загрузка GPU %.0f%% или\n  больше, предел — GPU: снизьте разрешение в GrayHorizon Settings или графическую настройку в игре.\n  (Глаза рисуются чередующимися кадрами, поэтому кадры начинают теряться чуть раньше 100%%.) Если\n  оно ниже при GPU меньше %.0f%%, причина обычно в другом (CPU, сама игра, режим\n  сглаживания шлема): снижение разрешения мало поможет.\n
+Performance: nothing measured yet
+= Производительность: пока ничего не измерено
+it appears once you drive in VR
+= появится, когда вы поедете в VR
+%.1f of %.1f pairs/s, %s rate %.0f%%  |  GPU %.0f%%, peak %u%%
+= %.1f из %.1f пар/с, %s частота %.0f%%  |  GPU %.0f%%, пик %u%%
+%.1f of %.1f pairs/s, %s rate %.0f%% of the time
+= %.1f из %.1f пар/с, %s частота %.0f%% времени
+Performance display off
+= Индикатор производительности выкл.
+map
+= карта
+speedo
+= спидометр
+radar
+= радар
+top
+= верх
+cards
+= карточки
+rewards
+= награды
+bottom
+= низ
+drive_mode
+= режим вождения
+no VR driving measured yet
+= езда в VR ещё не измерена
+Full rate with frame generation
+= Полная частота с генерацией кадров
+Full rate at half rate
+= Полная частота на половинной частоте
+GPU has room: resolution or settings can go up
+= У GPU есть запас: можно повысить разрешение или настройки
+Frame generation with a little GPU to spare
+= Генерация кадров с небольшим запасом GPU
+Half rate with a little GPU to spare
+= Половинная частота с небольшим запасом GPU
+Full rate with a little GPU to spare
+= Полная частота с небольшим запасом GPU
+Frame generation, GPU at its limit
+= Генерация кадров, GPU на пределе
+Half rate, GPU at its limit
+= Половинная частота, GPU на пределе
+Full rate, GPU at its limit
+= Полная частота, GPU на пределе
+Below full rate (no GPU reading on this card)
+= Ниже полной частоты (нет данных GPU на этой карте)
+GPU-limited: lower the resolution or a graphics setting
+= Ограничение GPU: понизьте разрешение или одну из настроек графики
+Limited by the CPU: reduce graphics quality settings
+= Ограничение CPU: понизьте настройки качества графики
+3D screenshot saved
+= 3D-скриншот сохранён
+Screenshot saved: Pictures\\GrayHorizon
+= Скриншот сохранён: Изображения\\GrayHorizon
+Screenshot could not be saved (see the log)
+= Не удалось сохранить скриншот (см. журнал)
+Screenshot: only while VR is running
+= Скриншот: только когда работает VR
+NVIDIA Smooth Motion looks to be on.\nIt breaks the 3D picture in this mod.\nTurn it off in the NVIDIA App.
+= Похоже, включён NVIDIA Smooth Motion.\nОн нарушает 3D-изображение мода.\nОтключите его в NVIDIA App.
+
+# --- FH5 mod (headset menu and messages)
+Foveated rendering: not available (gh5vr.ini dx_extras=1)
+= Фовеальный рендеринг: недоступен (gh5vr.ini dx_extras=1)
+FH5 VR %s%s
+= FH5 VR %s%s
+
+# --- FH4 mod (headset menu and messages)
+Culling uses the headset FOV
+= Отсечение использует поле зрения шлема
+Culling follows your head
+= Отсечение следует за головой
+Per-eye rendering
+= Рендеринг для каждого глаза
+VR
+= VR
+Resolution: click into the game window first
+= Разрешение: сначала щёлкните в окне игры
+Unpause to continue learning mode
+= Снимите паузу, чтобы продолжить обучение
+Learning mode: pause the game to continue
+= Обучение: поставьте игру на паузу, чтобы продолжить
+Resolution %ux%u, render scale %.0f%%
+= Разрешение %ux%u, масштаб рендеринга %.0f%%
+Resolution %ux%u
+= Разрешение %ux%u
+New resolution: pause the game to apply
+= Новое разрешение: поставьте игру на паузу, чтобы применить
+HUD snapshot
+= Снимок HUD
+%.0f fps   %.0f pairs/s
+= %.0f к/с   %.0f пар/с
+Foveated rendering: not supported on this GPU
+= Фовеальный рендеринг: не поддерживается этим GPU
+Per-eye ON: turn SSAO off (edges fringe)
+= Для каждого глаза ВКЛ: отключите SSAO (ореолы по краям)
+FH4 VR %s%s
+= FH4 VR %s%s
+Learning mode: one more check.\nPause the game to continue.
+= Обучение: ещё одна проверка.\nПоставьте игру на паузу, чтобы продолжить.
+Learning mode: pause the game\nto continue.
+= Обучение: поставьте игру на паузу,\nчтобы продолжить.
+left
+= слева
+center
+= центр
+
+# --- FH3 mod (headset menu and messages)
+Render size stress: 120 changes - stay in the pause menu
+= Стресс-тест размера рендеринга: 120 изменений – оставайтесь в меню паузы
+FH3 VR %s%s
+= FH3 VR %s%s
+3D screenshot saved: %ls
+= 3D-скриншот сохранён: %ls
+Screenshot saved: %ls
+= Скриншот сохранён: %ls
+
+# --- no longer used (kept in case the string comes back)
+Per-eye rendering on / off
+= Рендеринг для каждого глаза вкл. / выкл.
+sharpness %d%%
+= резкость %d%%
+HUD misaligned or panels missing?\nPress %s, go to Adjust HUD,\nthen Capture area to line them up.
+= HUD смещён или пропали панели?\nНажмите %s, откройте «Настроить HUD»,\nзатем «Область захвата», чтобы выровнять их.
+Run the game once: it sets itself up for this headset. Then restart it, and learning mode starts.
+= Запустите игру один раз: она настроится под этот шлем. Затем перезапустите её — начнётся обучение.
+Learning mode: drive %s of %s. Drive 3 minutes, then restart the game.
+= Обучение: заезд %s из %s. Проедьте 3 минуты, затем перезапустите игру.
+Start the game once with the Start button: it sets itself up for this headset. Then restart it, and learning mode starts.
+= Запустите игру один раз кнопкой "Запустить": она настроится под этот шлем. Затем перезапустите её — начнётся обучение.
+<  %s  >  (next start)
+= <  %s  >  (при следующем запуске)
+Glance toward the edges to test each option. Choose the best option that still looks sharp to you. Learning Mode will fine-tune the image to match.
+= Посмотрите на края, чтобы проверить каждый вариант. Выберите лучший вариант, который всё ещё выглядит для вас чётким. Режим обучения затем точно подстроит картинку под него.
+Try them and glance toward the edges: pick the most speed you can't see. Learning mode then fits the picture to it.
+= Попробуйте их, поглядывая на края: выберите самый быстрый вариант, разницы с которым не видно. Затем режим обучения подстроит картинку под него.
+Foveated rendering draws the outer parts of each eye's view in less detail, where the lenses blur anyway. The GPU time it saves goes into a sharper picture overall.
+= Фовеальный рендеринг рисует внешние части поля зрения каждого глаза с меньшей детализацией — там, где линзы и так размывают. Сэкономленное время GPU идёт на более чёткую картинку в целом.
+•  **Off**: Full detail everywhere
+= •  **Выкл.**: полная детализация везде
+•  **Quality**: Full detail up to 40° from the center (recommended)
+= •  **Качество**: полная детализация до 40° от центра (рекомендуется)
+•  **Balanced**: Full detail up to 30° from the center
+= •  **Баланс**: полная детализация до 30° от центра
+•  **Performance**: Full detail up to 22° from the center, the most speed
+= •  **Производительность**: полная детализация до 22° от центра, быстрее всего
+1. **Trim the hidden** edges of the screen
+= 1. **Обрезать скрытые** края экрана
+2. **Pick an upscaler** for your graphics card
+= 2. **Выбрать апскейлер** для вашей видеокарты
+3. Take a short test drive so the mod can tune itself
+= 3. Короткий тестовый заезд, чтобы мод настроился сам
+1. **Pick an upscaler** for your graphics card
+= 1. **Выбрать апскейлер** для вашей видеокарты
+2. Take a short test drive so the mod can tune itself
+= 2. Короткий тестовый заезд, чтобы мод настроился сам
+Full rate needs a small picture (%ux%u).\nLearning goes on with half rate\nand frame generation.
+= Полной частоте нужна маленькая картинка (%ux%u).\nОбучение продолжается на половинной частоте\nс генерацией кадров.
+Full rate learned: %ux%u.\nLearning goes on with half rate\nand frame generation.
+= Полная частота изучена: %ux%u.\nОбучение продолжается на половинной частоте\nс генерацией кадров.
+Full rate needs a small picture (%ux%u).\nLearning half rate with frame generation\nnext: pause the game to continue.
+= Полной частоте нужна маленькая картинка (%ux%u).\nДалее обучение половинной частоты с генерацией кадров:\nпоставьте игру на паузу, чтобы продолжить.
+Full rate learned: %ux%u.\nNow half rate with frame generation:\npause the game to continue.
+= Полная частота изучена: %ux%u.\nТеперь половинная частота с генерацией кадров:\nпоставьте игру на паузу, чтобы продолжить.
+Learning mode: frame generation\nsuits this CPU better than full rate.\nLearning goes on with it.
+= Обучение: генерация кадров подходит\nэтому CPU лучше, чем полная частота.\nОбучение продолжается с ней.
+Learning mode: this PC can reach\nfull rate. Learning goes on with it.
+= Обучение: этот ПК может достичь\nполной частоты. Обучение продолжается с ней.
+Seat forward / back 1 cm
+= Сиденье вперёд / назад 1 см
+Seat up / down 1 cm
+= Сиденье вверх / вниз 1 см
+Stable camera on / off
+= Стабильная камера вкл. / выкл.
+Sharpening + / - 0.1
+= Резкость + / - 0,1
+Screenshots of both eyes, side by side
+= Скриншоты обоих глаз рядом
+Multi-threaded frame handling (disable if FPS is very slow)
+= Многопоточная обработка кадров (отключите, если FPS очень низкий)
+The game is not running. Its live status shows here while it is.
+= Игра не запущена. Её текущее состояние отображается здесь во время игры.
+Assign keys and wheel/controller buttons for the menu here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= Здесь назначаются клавиши и кнопки руля/контроллера для меню. Можно указать несколько, через запятую. Чтобы назначить клавишу, щёлкните в поле и введите её название (по-английски, например "Ctrl + Shift + A"). Чтобы назначить кнопку, щёлкните в поле и нажмите кнопку: она будет вписана автоматически.
+Assign keys and wheel/controller buttons for the hotkeys here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= Здесь назначаются клавиши и кнопки руля/контроллера для горячих клавиш. Можно указать несколько, через запятую. Чтобы назначить клавишу, щёлкните в поле и введите её название (по-английски, например "Ctrl + Shift + A"). Чтобы назначить кнопку, щёлкните в поле и нажмите кнопку: она будет вписана автоматически.
+The game has set itself up for this headset: its sizes are on the sliders now.
+= Игра настроилась под этот шлем: его размеры теперь на ползунках.
+The game has set itself up for a headset: save or close this window to see its sizes.
+= Игра настроилась под шлем: сохраните или закройте это окно, чтобы увидеть его размеры.
+Save the changes?
+= Сохранить изменения?
+GrayHorizon VR for %s - settings and live status (%s)
+= GrayHorizon VR для %s – настройки и состояние (%s)
+The OpenXR runtime this game uses. System default follows the Windows setting (the "make default" button in SteamVR, Pimax Play, Virtual Desktop...). Pick one here to use it for this game only.
+= Среда OpenXR, которую использует эта игра. Системный по умолчанию следует настройке Windows (кнопка "сделать по умолчанию" в SteamVR, Pimax Play, Virtual Desktop...). Выберите здесь, чтобы использовать среду только для этой игры.
+Reset to defaults: puts the ticked parts back to how a new install has them. Your current files are backed up first. Close the game before you press it.
+= Сброс по умолчанию: возвращает отмеченные части к состоянию новой установки. Текущие файлы сначала копируются в резервную папку. Закройте игру перед нажатием.
+Open / close works at any time. The others only act while the menu is open; while it is closed they reach the game as usual.
+= Открыть / закрыть работает всегда. Остальные действуют только при открытом меню; когда оно закрыто, они передаются игре как обычно.
+Save
+= Сохранить
+Performance summary
+= Сводка производительности
+Close
+= Закрыть
+The zip did not work (%s) - downloading the files one by one ...
+= Zip не сработал (%s) – загрузка файлов по одному ...
+Start Forza Horizon 3
+= Запустить Forza Horizon 3
+Video
+= Видео
+Up / down: choose  -  Left / right: change  -  Back: close
+= Вверх / вниз: выбрать  -  Влево / вправо: изменить  -  Назад: закрыть
+Up / down: choose  -  Left / right: change  -  Back: back
+= Вверх / вниз: выбрать  -  Влево / вправо: изменить  -  Назад: назад
+Screenshot
+= Скриншот
+Learning mode: drive %d of %d done.\nRestart the game when you like.
+= Обучение: заезд %d из %d завершён.\nПерезапустите игру, когда удобно.
+Learning mode done: %ux%u.\nRestart the game to use it.
+= Обучение завершено: %ux%u.\nПерезапустите игру, чтобы применить.
+Learning mode: drive %d of %d.\nDrive 3 minutes, then restart the game.
+= Обучение: заезд %d из %d.\nПроедьте 3 минуты, затем перезапустите игру.
+Learning mode: this start is not\nthe planned drive %d. Restart the game.
+= Обучение: этот запуск — не\nзапланированный заезд %d. Перезапустите игру.
+Learning mode done: %ux%u at %.0f%%.\nRender scale mattered %d%%, picture size %d%%.\nRestart the game to use it.
+= Обучение завершено: %ux%u при %.0f%%.\nВлияние масштаба рендеринга %d%%, размера изображения %d%%.\nПерезапустите игру, чтобы применить.
+Learning mode: drive %d of %d done.\nOne more to confirm.\nRestart the game when you like.
+= Обучение: заезд %d из %d завершён.\nЕщё один для подтверждения.\nПерезапустите игру, когда удобно.
+right
+= справа

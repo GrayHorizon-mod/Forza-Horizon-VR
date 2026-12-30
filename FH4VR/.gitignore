@@ -1,0 +1,24 @@
+# Sources only (whitelist). Build outputs, logs, .bak-* copies, backups and third_party stay out;
+# third_party (DLSS / FSR / MinHook) keeps its own git checkouts beside this repo.
+/*
+!/.gitignore
+!/dll/
+/dll/**
+!/dll/**/
+!/dll/**/*.cpp
+!/dll/**/*.c
+!/dll/**/*.h
+!/dll/**/*.hpp
+!/dll/**/*.inc
+!/dll/**/*.hlsl
+!/dll/**/*.rc
+!/dll/**/*.def
+!/dll/**/*.manifest
+!/dll/**/*.bat
+!/dll/**/*.sh
+!/dll/**/*.cmd
+!/dll/**/*.py
+!/dll/**/*.ini
+!/dll/**/*.png
+!/dll/**/*.ico
+!/dll/**/*.md

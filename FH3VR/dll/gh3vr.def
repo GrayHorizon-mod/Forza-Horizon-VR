@@ -1,0 +1,3 @@
+LIBRARY GFSDK_Aftermath_Lib_UWP.x64
+EXPORTS
+    FhvrProbe

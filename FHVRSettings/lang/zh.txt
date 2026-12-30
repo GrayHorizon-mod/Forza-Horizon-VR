@@ -1,0 +1,1534 @@
+# GrayHorizon - 简体中文 (zh)
+# Each English line is followed by its translation after "= ". Keep the % codes (%s, %d, %.1f ...) the same,
+# in the same order - or number them (%1$s, %2$d) to change the order. \n is a line break. Spaces at either end count.
+# An empty "= " line shows the English. Written in order by lang\extract_strings.py --merge (translations are kept).
+
+# --- Settings
+VR on / off
+= VR 开 / 关
+Recenter
+= 重新居中
+Flat view on / off
+= 平面视图 开 / 关
+Status window show / hide
+= 状态窗口 显示 / 隐藏
+Seat forward 1 cm
+= 座椅 前 1 cm
+Seat back 1 cm
+= 座椅 后 1 cm
+Seat up 1 cm
+= 座椅 上 1 cm
+Seat down 1 cm
+= 座椅 下 1 cm
+Foveated rendering: next level
+= 注视点渲染：下一级
+Temporal anti-aliasing on / off
+= 时间抗锯齿 开 / 关
+Sharpening +0.1
+= 锐化 +0.1
+Sharpening -0.1
+= 锐化 -0.1
+HUD: speedometer on / off
+= HUD：速度表 开 / 关
+HUD: hide all / show again
+= HUD：全部隐藏 / 重新显示
+HUD calibration on / off
+= HUD 校准 开 / 关
+HUD: save this layout as the default
+= HUD：将此布局保存为默认
+Frame rate readout in the headset
+= 头显内帧率显示
+Performance display in the headset
+= 头显内性能显示
+Capture (diagnostics)
+= 捕获（诊断）
+Screenshot (Pictures\\GrayHorizon)
+= 截图（图片\\GrayHorizon）
+Menu in the headset
+= 头显内菜单
+Menu: up / down
+= 菜单：上 / 下
+Menu: down
+= 菜单：下
+Menu: left / right
+= 菜单：左 / 右
+Menu: right
+= 菜单：右
+Menu: enter / back
+= 菜单：确认 / 返回
+Menu: back
+= 菜单：返回
+Look up
+= 向上看
+Look down
+= 向下看
+Move left
+= 向左移动
+Move right
+= 向右移动
+Move up
+= 向上移动
+Move down
+= 向下移动
+Hide user interface
+= 隐藏界面
+Reset cosmetic damage (photo mode)
+= 重置外观损伤（拍照模式）
+Turbo / Stabilize (drone), Quickshot (photo mode)
+= 加速 / 稳定（无人机），快拍（拍照模式）
+Left Bumper
+= 左肩键
+Right Bumper
+= 右肩键
+Left Trigger
+= 左扳机
+Right Trigger
+= 右扳机
+View
+= 视图
+Menu
+= 菜单
+Left Stick
+= 左摇杆
+Right Stick
+= 右摇杆
+D-pad Up
+= 方向键 上
+D-pad Down
+= 方向键 下
+D-pad Left
+= 方向键 左
+D-pad Right
+= 方向键 右
+Enable GrayHorizon
+= 启用 GrayHorizon
+VR enabled on startup
+= 启动时启用 VR
+Half rate
+= 半帧率
+Frame generation
+= 帧生成
+Open this window when the game starts
+= 游戏启动时打开此窗口
+Safe mode
+= 安全模式
+Allow OpenXR Toolkit
+= 允许 OpenXR Toolkit
+ReShade effects in VR
+= VR 中的 ReShade 效果
+Look for updates on GitHub
+= 在 GitHub 上检查更新
+Use the wheel in the drone, photo mode and Forzavista
+= 在无人机、拍照模式和 Forzavista 中使用方向盘
+Added %s - Save to keep it.
+= 已添加 %s – 保存后生效。
+Ultra Performance
+= 超级性能
+Ultra Perf.
+= 超级性能
+Performance
+= 性能
+Perf.
+= 性能
+Balanced
+= 平衡
+Quality
+= 质量
+Ultra Quality
+= 超级质量
+Ultra Q.
+= 超级质量
+native AA
+= 原生 AA
+System default
+= 系统默认
+Start the game: it sets itself up for this headset, and learning mode starts as you drive.
+= 启动游戏：它会为此头显自动设置，并在你驾驶时开始学习模式。
+Learning mode starts by itself at the next game start. Or set the size manually with the slider.
+= 学习模式会在下次启动游戏时自动开始。也可以用滑块手动设置尺寸。
+Learning mode finds the best size and render scale for your PC in 3 drives of 3 minutes.
+= 学习模式通过 3 次各 3 分钟的驾驶，为你的电脑找出最佳尺寸和渲染比例。
+Learning mode finds the best size for your PC in 3 drives of 3 minutes.
+= 学习模式通过 3 次各 3 分钟的驾驶，为你的电脑找出最佳尺寸。
+ At half rate.
+=  （半帧率）
+Stop learning mode
+= 停止学习模式
+Start learning mode
+= 开始学习模式
+The game's own resolution (resolution=off in the ini).\nMove the slider to use a size of your own.
+= 游戏自身的分辨率（ini 中 resolution=off）。\n移动滑块即可使用自定义尺寸。
+Run the game once: it sets itself up for this headset.
+= 请先运行一次游戏：它会为此头显自动设置。
+  (last used)
+=   （上次使用）
+Not seen yet: start the game in VR once
+= 尚未检测到：请在 VR 中运行一次游戏
+Could not start %s (%d).
+= 无法启动 %s（%d）。
+Starting %s...
+= 正在启动 %s...
+FSR (as set in the ini - AMD's files are missing)
+= FSR（ini 中的设置 – 缺少 AMD 文件）
+Run the game once first: it sets itself up for this headset.
+= 请先运行一次游戏：它会为此头显自动设置。
+Not saved yet: the hotkey for "%s" is not understood (%s).
+= 尚未保存：无法识别“%s”的快捷键（%s）。
+ If Windows Security blocked it: Ransomware protection > Controlled folder access > allow GrayHorizon Settings.exe, or check that the file is not read-only.
+=  如果是 Windows 安全中心阻止的：勒索软件防护 > 受控制文件夹的访问 > 允许 GrayHorizon Settings.exe，或检查该文件是否为只读。
+GrayHorizon Settings - not saved
+= GrayHorizon Settings – 未保存
+Nothing was changed.
+= 没有任何更改。
+Saved.
+= 已保存。
+The game is running: they apply the next time it starts.
+= 游戏正在运行：更改将在下次启动时生效。
+They apply the next time the game starts.
+= 更改将在下次启动游戏时生效。
+The language is saved. The game uses it the next time it starts.\n\nRestart GrayHorizon Settings now to show it here?
+= 语言已保存。游戏将在下次启动时使用。\n\n现在重启 GrayHorizon Settings 以在此显示吗？
+%s is not there yet - the mod writes it while the game runs.
+= %s 还不存在 – 模组会在游戏运行时写入它。
+not seen in VR yet
+= 尚未在 VR 中检测到
+Full rate
+= 满帧率
+frame generation
+= 帧生成
+chosen by learning mode
+= 由学习模式选择
+none
+= 无
+The game has ended. This is the last status it sent.
+= 游戏已结束。这是它最后发送的状态。
+The game is not running. These are your saved settings; the live status shows here while it runs.
+= 游戏未运行。这些是你保存的设置；游戏运行时，实时状态会显示在这里。
+pairs/s
+= 对/秒
+3 min ago
+= 3 分钟前
+now
+= 现在
+No status has arrived yet.
+= 尚未收到状态。
+HEADSET
+= 头显
+PICTURE
+= 画面
+VR & HEADSET
+= VR 与头显
+PERFORMANCE
+= 性能
+VIDEO & OPTICS
+= 视频与光学
+PANELS AND SEAT
+= 面板与座椅
+Runtime
+= 运行时
+Headset
+= 头显
+Headset id
+= 头显 ID
+Motion comp (OXRMC)
+= 运动补偿 (OXRMC)
+Speed
+= 速度
+Last minute
+= 最近一分钟
+Summary
+= 摘要
+Suggested
+= 建议
+Render
+= 渲染
+Detail distances
+= 细节距离
+Picture trim
+= 画面裁切
+Stable camera
+= 稳定镜头
+Anti-aliasing
+= 抗锯齿
+Foveated rendering
+= 注视点渲染
+HUD elements
+= HUD 元素
+Car
+= 车辆
+Seat offset
+= 座椅偏移
+ON
+= 开
+off
+= 关
+loaded
+= 已加载
+not loaded
+= 未加载
+for this car
+= 本车专用
+default
+= 默认
+waiting for the game to load (VR starts a few seconds after)
+= 正在等待游戏加载 (VR 会在几秒后启动)
+no headset found - playing on the monitor (VR key to retry)
+= 未找到头显 - 在显示器上游玩 (按 VR 键重试)
+FLAT VIEW (flat view key to return to 3D)
+= 平面视图 (按平面视图键返回 3D)
+Picture
+= 画面
+Options
+= 选项
+Hotkeys
+= 快捷键
+Status
+= 状态
+Tools
+= 工具
+Gamepad
+= 手柄
+Drone
+= 无人机
+Full
+= 全尺寸
+FSR (AMD, any DirectX 12 card)
+= FSR（AMD，任意 DirectX 12 显卡）
+VR runtime and language
+= VR 运行时和语言
+Reset to defaults
+= 恢复默认
+Restores selected items to default (a backup is saved automatically). **Please close the game before resetting.**
+= 将所选项目恢复为默认（会自动保存备份）。**重置前请关闭游戏。**
+Settings and hotkeys
+= 设置和快捷键
+Seat positions
+= 座椅位置
+HUD layouts
+= HUD 布局
+Learned picture size (learning mode starts over)
+= 已学习的画面尺寸（学习模式将重新开始）
+Open / close
+= 打开 / 关闭
+Up
+= 上
+Down
+= 下
+Left
+= 左
+Right
+= 右
+Enter
+= 确认
+Back
+= 返回
+Hotkeys, while the game has focus
+= 快捷键（游戏处于前台时）
+Use wheel to control drone, Forzavista, and photo mode
+= 用方向盘控制无人机、Forzavista 和拍照模式
+Gamepad emulation
+= 手柄模拟
+Open the performance summary
+= 打开性能摘要
+Learning mode is done: the size and render scale it found are your settings now.
+= 学习模式已完成：找到的尺寸和渲染比例现已成为你的设置。
+Stop learning mode? The size it is on now will be under manual control: change it with the slider.
+= 停止学习模式？当前尺寸将改为手动控制：可用滑块调整。
+Learning mode starts at the next game start. Skip it? The size shown will be under manual control: change it with the slider.
+= 学习模式将在下次启动游戏时开始。要跳过吗？显示的尺寸将改为手动控制：可用滑块调整。
+Learning mode stopped: the size is now under manual control.
+= 学习模式已停止：尺寸现在为手动控制。
+Learning mode skipped: the size is now under manual control.
+= 已跳过学习模式：尺寸现在为手动控制。
+Automatic learning mode is an experimental feature. It makes an attempt to dial in your graphics settings for the best quality and performance. It is not perfect but will give you a good starting point. After it's done you can fine tune the settings.\n\nHalf rate learns its own size and render scale, kept separate from full rate. Once full rate has been learned, half rate starts from it and often needs only 2 drives.\n\nA couple of important things:\n\n•  Automatic learning does NOT change anti-aliasing. Ideally, use DLSS for Nvidia, and FSR for all other graphics cards. If you have a powerful GPU/CPU, you can try using TAA. Automatic learning will work with any setting.\n•  This does not change any graphics quality settings in the game itself. If you are unhappy with the results, bump down some of the graphics quality settings and try automatic learning again.\n\nTo use, drive 3 times for a minimum of 3 minutes each time. Ideally, drive in an area that puts more demands on the game, such as in a downtown area where many buildings and cars are present. You will be prompted when you can restart for the next drive. Each time your resolution and render scale (if using DLSS/FSR) will be changed for the next benchmark. On some occasions, a 4th, or even 5th drive may be needed to verify the results.\n\nDon't change the game's graphics quality settings until automatic learning is finished. When it is complete, your best size per eye, and render scale (if using DLSS/FSR) will be set for you. Afterwards, you can make manual adjustments to those if you would like.\n\nStart now?
+= 自动学习模式是一项实验性功能。它会尝试调整你的图形设置，以获得最佳画质和性能。它并不完美，但能提供一个不错的起点。完成后你可以再微调设置。\n\n半帧率会学习自己的尺寸和渲染比例，与全帧率分开保存。全帧率学习完成后，半帧率会以此为起点，通常只需 2 次驾驶。\n\n几点重要说明：\n\n•  自动学习不会更改抗锯齿。理想情况下，Nvidia 显卡使用 DLSS，其他显卡使用 FSR。如果你的 GPU/CPU 性能强劲，可以尝试 TAA。自动学习适用于任何设置。\n•  不会更改游戏本身的任何画质设置。如果对结果不满意，请降低部分游戏画质设置，然后重新进行自动学习。\n\n使用方法：驾驶 3 次，每次至少 3 分钟。最好在游戏负载较高的区域驾驶，例如建筑和车辆很多的市中心。可以重启进行下一次驾驶时会提示你。每次都会为下一轮测试更改分辨率和渲染比例（使用 DLSS/FSR 时）。有时可能需要第 4 次甚至第 5 次驾驶来确认结果。\n\n在自动学习完成之前，请不要更改游戏的画质设置。完成后，会为你设置最佳的单眼尺寸和渲染比例（使用 DLSS/FSR 时）。之后你可以根据需要手动调整。\n\n现在开始吗？
+Save the changes first?
+= 先保存更改吗？
+Showing the settings for %s.
+= 正在显示 %s 的设置。
+an earlier build
+= 较早的版本
+GrayHorizon %s is available (this is %s).
+= GrayHorizon %s 可用（当前为 %s）。
+GrayHorizon update
+= GrayHorizon 更新
+What's new:
+= 更新内容：
+Install it now? Your settings and HUD layout stay as they are.
+= 现在安装吗？你的设置和 HUD 布局将保持不变。
+GrayHorizon %s is installed. Start %s to use it.
+= GrayHorizon %s 已安装。启动 %s 即可使用。
+Installing with administrator rights ...
+= 正在以管理员权限安装 ...
+The update was not installed.
+= 更新未安装。
+An update is being installed. Close anyway? (Nothing in the game folder changes until the download is complete.)
+= 正在安装更新。仍要关闭吗？（下载完成之前，游戏文件夹不会有任何变化。）
+Some changes could not be saved (the line at the bottom says why). Close anyway?
+= 部分更改无法保存（原因见底部一行）。仍要关闭吗？
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini.
+= 在此程序旁边未找到 VR 模组的设置文件。\n\n请将其放入游戏文件夹，与 xinput1_3.dll 以及 gh4vr.ini、gh5vr.ini 或 gh6vr.ini 放在一起。
+The game is running: changes apply the next time it starts.
+= 游戏正在运行：更改将在下次启动时生效。
+Changes apply the next time the game starts.
+= 更改将在下次启动游戏时生效。
+  Run the game once: it sets itself up for this headset.
+=   请先运行一次游戏：它会为此头显自动设置。
+Learning: %d%%
+= 学习中：%d%%
+After trims the game renders %dx%d.
+= 裁切后，游戏以 %dx%d 渲染。
+The game renders %dx%d.
+= 游戏渲染 %dx%d。
+After trims %dx%d. %s renders at %d%%: %dx%d.
+= 裁切后 %dx%d。%s 以 %d%% 渲染：%dx%d。
+%s renders at %d%%: %dx%d.
+= %s 以 %d%% 渲染：%dx%d。
+%s (not installed - system default is used)
+= %s（未安装 – 使用系统默认）
+Learning mode: drive %s of %s. Just drive - pause when it asks.
+= 学习模式：第 %s 次驾驶，共 %s 次。正常驾驶即可——提示时请暂停。
+Learned in %s drives: %dx%d at %d%%. Render scale mattered %s%%, picture size %s%%.
+= 经 %s 次驾驶学习：%dx%d，%d%%。渲染比例影响 %s%%，画面尺寸影响 %s%%。
+Learned in %s drives: %dx%d.
+= 经 %s 次驾驶学习：%dx%d。
+%dx%d per eye.
+= 每眼 %dx%d。
+%dx%d per eye, full resolution
+= 每眼 %dx%d，全分辨率
+%dx%d per eye, %d%% of full resolution (supersampled)
+= 每眼 %dx%d，全分辨率的 %d%%（超采样）
+%dx%d per eye, %d%% of full resolution
+= 每眼 %dx%d，全分辨率的 %d%%
+The hotkey for "%s" is not understood:\n\n    %s\n\nWrite it like F6 or Ctrl+Shift+F6, or press a joystick button while the box has the focus. Several are separated by commas; "none" means no key.
+= 无法识别“%s”的快捷键：\n\n    %s\n\n请写成 F6 或 Ctrl+Shift+F6 这样的形式，或在输入框获得焦点时按下手柄按钮。多个用逗号分隔；"none" 表示不设按键。
+Could not write %d setting(s) to %s - %s(error %lu).%s
+= 无法将 %d 项设置写入 %s – %s（错误 %lu）。%s
+Saved %d setting(s) to %s. %s
+= 已将 %d 项设置保存到 %s。%s
+field of view %s deg
+= 视场角 %s 度
+Launch %s
+= 启动 %s
+Update to %s ...
+= 更新到 %s ...
+Close %s first: the game holds the mod's files while it runs.\n\nThe Update button stays here.
+= 请先关闭 %s：游戏运行时会占用模组文件。\n\n更新按钮会保留在这里。
+GrayHorizon %s for %s is available (you have %s).
+= 适用于 %2$s 的 GrayHorizon %1$s 可用（当前为 %3$s）。
+GrayHorizon %s is installed.\n\nGrayHorizon Settings was updated too: it restarts now.
+= GrayHorizon %s 已安装。\n\nGrayHorizon Settings 也已更新，现在将重新启动。
+Windows did not allow changes in the game folder:\n%s\n\nInstall with administrator rights?
+= Windows 不允许更改游戏文件夹：\n%s\n\n以管理员权限安装吗？
+The update was not installed:\n\n%s
+= 更新未安装：\n\n%s
+GrayHorizon VR for %s
+= GrayHorizon VR（%s）
+Headset profile
+= 头显配置
+Profile name
+= 配置名称
+Each headset keeps its own size, render scale, foveated rendering and trim.
+= 每个头显分别保存自己的尺寸、渲染比例、注视点渲染和裁切。
+Size per eye
+= 单眼尺寸
+DLSS and FSR render smaller and rebuild the full size: the fastest sharp picture. TAA smooths edges at the full size.
+= DLSS 和 FSR 以较小尺寸渲染，再重建为全尺寸：最快的清晰画面。TAA 在全尺寸下平滑边缘。
+Render scale
+= 渲染比例
+How much of each eye's size the game renders before DLSS or FSR rebuilds it: lower is faster, higher is sharper. 100% is DLAA (anti-aliasing only).
+= 在 DLSS 或 FSR 重建之前，游戏渲染单眼尺寸的多少比例：越低越快，越高越清晰。100% 即 DLAA（仅抗锯齿）。
+Coarser shading toward the edges of the view.
+= 视野边缘的着色更粗糙。
+Frame rate
+= 帧率
+Half rate: renders at half the headset's refresh rate. Frame generation: DLSS or FSR highly recommended. The mod generates its own frames between the game's for smoother performance. Please note that windshield and window effects may be stretched and tags may flicker. Disable damage under difficulty settings for best results.
+= 半帧率：以头显刷新率的一半渲染。帧生成：强烈建议使用 DLSS 或 FSR。模组会在游戏帧之间生成自己的帧，使画面更流畅。请注意，挡风玻璃和车窗效果可能被拉伸，名字标签可能闪烁。为获得最佳效果，请在难度设置中关闭损伤。
+Big performance gain:
+= 大幅提升性能：
+Trim top / bottom (%)
+= 裁切 上 / 下 (%)
+Trim inner / outer (%)
+= 裁切 内 / 外 (%)
+Some headsets do not show the whole picture the game draws. Increase until a black bar just appears at the top or bottom of your view, then back off slightly. Inner / outer do the same at the sides of each eye: inner is the side next to the nose, outer the side toward the ear. If using learning mode, restart it after final adjustments.
+= 有些头显无法显示游戏绘制的完整画面。逐步增大，直到视野顶部或底部刚好出现黑边，然后稍微调回。内 / 外在每只眼睛的两侧做同样的事：内侧靠近鼻子，外侧靠近耳朵。如果使用学习模式，请在最终调整后重新开始学习。
+Looking for graphics, resolution, or frame rate settings?
+= 在找图形、分辨率或帧率设置？
+Open the in-headset menu while playing to adjust them live (saved per headset).
+= 游戏时打开头显内菜单即可实时调整（按头显保存）。
+VR runtime
+= VR 运行时
+Overrides your Windows active OpenXR runtime for this game only. Leave on **System default** to use your headset software's setting.
+= 仅为此游戏覆盖 Windows 当前的 OpenXR 运行时。保持 **系统默认** 即可使用头显软件的设置。
+Language
+= 语言
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\n**Note:** Open / close works anytime. All other controls only activate while the VR menu is open—otherwise, they pass straight through to the game.
+= 点击 + Add（或已有的绑定），然后按下键盘上的任意键（可配合 Ctrl、Shift 或 Alt）或方向盘、手柄上的按钮。点击 **X** 可取消或删除绑定。\n\n**注意：** 打开 / 关闭随时可用。其他操作只在 VR 菜单打开时生效；否则会直接传给游戏。
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\nInputs used here are blocked from reaching the game to prevent accidental in-game actions.
+= 点击 + Add（或已有的绑定），然后按下键盘上的任意键（可配合 Ctrl、Shift 或 Alt）或方向盘、手柄上的按钮。点击 **X** 可取消或删除绑定。\n\n此处使用的输入不会传给游戏，以免在游戏中误操作。
+Use your steering wheel to control movement. Accel/Brake move forward/reverse and steering controls rotation. Map additional controls below. Any button mapped in this tab will override any other setting while these modes are active.
+= 用方向盘控制移动。油门/刹车控制前进/后退，转向控制旋转。可在下方映射更多操作。这些模式激活时，此标签页中映射的按钮优先于其他所有设置。
+Buttons can be mapped to an emulated Xbox 360 controller, replacing their normal input with the chosen Xbox 360 button. While in drone or menu mode, mappings from the Drone or Menu tabs override these bindings.
+= 可以将按钮映射到模拟的 Xbox 360 手柄，用所选的 Xbox 360 按钮代替其原本的输入。在无人机或菜单模式下，无人机和菜单标签页中的映射优先于这些绑定。
+Automatic
+= 自动
+Manual
+= 手动
+Use the game's own settings
+= 使用游戏自身的设置
+DLSS (NVIDIA RTX cards)
+= DLSS（NVIDIA RTX 显卡）
+TAA
+= TAA
+None
+= 无
+Off
+= 关
+Canted
+= 倾斜
+Automatic (Windows language)
+= 自动（Windows 语言）
+Set up ReShade...
+= 设置 ReShade...
+Reset to defaults...
+= 恢复默认...
+Restore a backup...
+= 恢复备份...
+This copy of GrayHorizon Settings does not carry the default settings for this game.
+= 此 GrayHorizon Settings 副本不包含此游戏的默认设置。
+Tick what to reset first.
+= 请先勾选要重置的内容。
+the settings and hotkeys
+= 设置和快捷键
+the seat positions
+= 座椅位置
+the HUD layouts
+= HUD 布局
+the learned picture size (learning mode starts over)
+= 已学习的画面尺寸（学习模式将重新开始）
+Put these back to how a new install has them?
+= 将这些恢复为全新安装时的状态吗？
+before the update's setup
+= 更新后重新设置之前
+before a restore
+= 恢复之前
+before a reset to defaults
+= 恢复默认之前
+Restore a backup
+= 恢复备份
+There are no backups yet. Reset to defaults makes one, and so does running setup again after an update.
+= 还没有备份。恢复默认时会创建一个备份，更新后重新运行设置时也会。
+Could not create the backup folder %s - nothing was changed.
+= 无法创建备份文件夹 %s – 未做任何更改。
+Could not back up %s - nothing was changed.
+= 无法备份 %s – 未做任何更改。
+Could not write %s - the backup is in %s
+= 无法写入 %s – 备份位于 %s
+Close %s first: the mod reads these files when the game starts and writes some of them while it runs.
+= 请先关闭 %s：模组在游戏启动时读取这些文件，并在运行时写入其中一部分。
+Your current files are copied into "%s" in %s first.
+= 你当前的文件会先复制到 %2$s 中的“%1$s”。
+Done. The old files are in\n%s\n\nGrayHorizon Settings opens again with the new values.
+= 完成。旧文件位于\n%s\n\nGrayHorizon Settings 将使用新值重新打开。
+Put back the settings saved %s?
+= 恢复 %s 保存的设置？
+Could not write %s - the files from before are in %s
+= 无法写入 %s – 之前的文件位于 %s
+Done. The files from before the restore are in\n%s\n\nGrayHorizon Settings opens again with the restored values.
+= 完成。恢复之前的文件位于\n%s\n\nGrayHorizon Settings 将使用恢复的值重新打开。
+Unpacking ...
+= 正在解压 ...
+Installing ...
+= 正在安装 ...
+Downloading the update (%s MB) ...
+= 正在下载更新（%s MB）...
+Downloading %s (%s of %s, %s MB) ...
+= 正在下载 %s（%s / %s，%s MB）...
+%s is not there yet.
+= %s 还不存在。
+The picture of this window could not be made.
+= 无法生成此窗口的图片。
+The picture of this window could not be saved.
+= 无法保存此窗口的图片。
+Picture saved: %s
+= 图片已保存:%s
+No status has arrived yet: the game sends it while it runs.
+= 尚未收到状态:游戏运行时会发送。
+The status could not be copied.
+= 无法复制状态。
+The live status is copied: paste it into a message or a GitHub issue.
+= 实时状态已复制:可粘贴到消息或 GitHub issue 中。
+Make the package
+= 生成压缩包
+Zip up GrayHorizon's settings and logs for a bug report?
+= 要把 GrayHorizon 的设置和日志打包成 zip 用于错误报告吗?
+The package holds the settings, the logs of this game session and the three before it, the performance summary, the live status, a picture of this window, and a list of your PC's parts, VR runtime, game folder files and recent game crashes.\n\nYour Windows user folder and PC name are blanked out. Nothing is sent anywhere: the zip goes on your desktop, ready to attach to a GitHub issue.
+= 压缩包包含设置、本次及之前三次游戏会话的日志、性能摘要、实时状态、此窗口的图片,以及你的电脑硬件、VR 运行时、游戏文件夹文件和近期游戏崩溃的列表。\n\n你的 Windows 用户文件夹和电脑名称会被隐去。不会发送到任何地方:zip 保存在桌面上,可直接附加到 GitHub issue。
+Making the support package...
+= 正在生成支持包...
+The support package could not be saved.
+= 无法保存支持包。
+Support package saved (%.1f MB): %s
+= 支持包已保存 (%.1f MB):%s
+Files
+= 文件
+The settings file, the mod's log and its performance summary open in Notepad.
+= 设置文件、模组日志及其性能摘要会在记事本中打开。
+Open the settings file
+= 打开设置文件
+Open the log
+= 打开日志
+Folders
+= 文件夹
+Open the game folder (settings and logs)
+= 打开游戏文件夹 (设置和日志)
+Open the folder with the settings and logs
+= 打开设置和日志所在的文件夹
+Open the game folder
+= 打开游戏文件夹
+Open the screenshots folder
+= 打开截图文件夹
+Help
+= 帮助
+For a GitHub issue: the support package is one zip on the desktop with the settings, the logs, the live status and a picture of this window. Your Windows user name and PC name are blanked out. Nothing is sent anywhere.
+= 用于 GitHub issue:支持包是桌面上的一个 zip,包含设置、日志、实时状态和此窗口的图片。你的 Windows 用户名和电脑名称会被隐去。不会发送到任何地方。
+Copy the live status
+= 复制实时状态
+Save a picture of this window
+= 保存此窗口的图片
+Make a support package...
+= 生成支持包...
+Disables custom shaders and extra hooks to troubleshoot crashes
+= 停用自定义着色器和额外钩子,以排查崩溃
+GrayHorizon support package, %04u-%02u-%02u %02u:%02u\n\n
+= 
+Game:                %s%s\n
+= 
+GrayHorizon:         %s\n
+= 
+GrayHorizon Settings %s\n
+= 
+Game exe:            %s\n
+= 
+Install:             %s\n
+= 
+Windows:             %s %s, build %s.%s\n
+= 
+Memory:              %.1f GB (%.1f GB free)\n
+= 
+%s, %.1f GB, driver %s
+= 
+\nCrashes of %s in the last 14 days (Windows event log):\n
+= 
+Add the newest headset screenshot (%s, %.1f MB)
+= 添加最新的头显截图 (%s, %.1f MB)
+
+# --- FH3 Settings
+Start FH3 Data Out with the game
+= 随游戏启动 FH3 Data Out
+Start the game with the Start button: it sets itself up for this headset, and learning mode starts as you drive.
+= 用“开始”按钮启动游戏：它会为此头显自动设置，并在你驾驶时开始学习模式。
+Start the game once with the Start button: it sets itself up for this headset.
+= 请用“启动”按钮运行一次游戏：它会为此头显自动设置。
+Start the game once with the Start button first: it sets itself up for this headset.
+= 请先用“启动”按钮运行一次游戏：它会为此头显自动设置。
+Saved - but OpenXR Toolkit's own settings could not be opened to FH3 from here: close the game and save again with GrayHorizon Settings started on its own.
+= 已保存 – 但无法从这里向 FH3 开放 OpenXR Toolkit 自身的设置：请关闭游戏，单独启动 GrayHorizon Settings 后再次保存。
+Giving Store apps read access to SteamVR's folder - this takes a little while ...
+= 正在为 Store 应用授予 SteamVR 文件夹的读取权限 – 需要一点时间 ...
+FH3 Data Out wasn't started: FH3DataOut.exe isn't beside GrayHorizon Settings (it comes with the GrayHorizon FH3 download).
+= FH3 Data Out 未启动：FH3DataOut.exe 不在 GrayHorizon Settings 旁边（它包含在 GrayHorizon FH3 下载包中）。
+Forza Horizon 3 now starts from GrayHorizon Settings (the "Start Forza Horizon 3" button), so OpenXR Toolkit and FH3 Data Out can work.\n\nPut a "GrayHorizon FH3" shortcut on the desktop that starts FH3 this way?
+= 为了让 OpenXR Toolkit 和 FH3 Data Out 正常工作，Forza Horizon 3 现在从 GrayHorizon Settings 启动（“启动 Forza Horizon 3”按钮）。\n\n要在桌面上创建一个以此方式启动 FH3 的“GrayHorizon FH3”快捷方式吗？
+Starts Forza Horizon 3 with GrayHorizon VR
+= 使用 GrayHorizon VR 启动 Forza Horizon 3
+The "GrayHorizon FH3" shortcut is on the desktop.
+= “GrayHorizon FH3”快捷方式已放到桌面。
+Couldn't make the desktop shortcut.
+= 无法创建桌面快捷方式。
+Not found beside GrayHorizon Settings
+= 在 GrayHorizon Settings 旁边未找到
+Not saved yet: FH3 Data Out "%s" is not a destination (address:port).
+= 尚未保存：FH3 Data Out 的“%s”不是有效的目标（地址:端口）。
+Not saved yet: FH3 Data Out packets per second is 1 to 1000.
+= 尚未保存：FH3 Data Out 每秒数据包数为 1 到 1000。
+FH3 Data Out: packets per second is 1 to 1000 (60 is the games' own rate).
+= FH3 Data Out：每秒数据包数为 1 到 1000（60 是游戏自身的频率）。
+Data Out
+= Data Out
+FH3 Data Out: telemetry for motion rigs, bass shakers and dashboards
+= FH3 Data Out：用于体感平台、低音震动器和仪表盘的遥测数据
+Launch Forza Horizon 3
+= 启动 Forza Horizon 3
+Forza Horizon 3 is running already.
+= Forza Horizon 3 已在运行。
+Couldn't start %s (Windows error %lu).
+= 无法启动 %s（Windows 错误 %lu）。
+Windows couldn't start Forza Horizon 3 - gh3start.log beside gh3vr.log has the details.
+= Windows 无法启动 Forza Horizon 3 – 详情见 gh3vr.log 旁边的 gh3start.log。
+Starting Forza Horizon 3 with GrayHorizon ...
+= 正在使用 GrayHorizon 启动 Forza Horizon 3 ...
+Windows would not open it from here (the game's sandbox). The files are in the folder FH3 keeps them in: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+= Windows 无法从这里（游戏的沙盒）打开它。文件位于 FH3 存放它们的文件夹：%LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+FH3 Data Out: FH3DataOut.exe isn't beside GrayHorizon Settings - it comes with the GrayHorizon FH3 download.
+= FH3 Data Out：FH3DataOut.exe 不在 GrayHorizon Settings 旁边 – 它包含在 GrayHorizon FH3 下载包中。
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini\n(Forza Horizon 3: beside forza_x64_release_final.exe with the mod installed, or beside GrayHorizon FH3.exe).
+= 在此程序旁边未找到 VR 模组的设置文件。\n\n请将其放入游戏文件夹，与 xinput1_3.dll 以及 gh4vr.ini、gh5vr.ini 或 gh6vr.ini 放在一起\n（Forza Horizon 3：放在已安装模组的 forza_x64_release_final.exe 旁边，或 GrayHorizon FH3.exe 旁边）。
+  Start the game once with the Start button: it sets itself up for this headset.
+=   请用“启动”按钮运行一次游戏：它会为此头显自动设置。
+SteamVR can't read its own files from inside Forza Horizon 3 on this PC, so the headset would show only the HUD panels and no 3D view.\n\nGrayHorizon Settings can fix that by giving Store apps (FH3 is one) read access to the SteamVR folder:\n%s\n\nNothing else is changed. Windows asks for administrator rights. Fix it now?
+= 在这台电脑上，SteamVR 无法从 Forza Horizon 3 内部读取它自己的文件，因此头显只会显示 HUD 面板，没有 3D 画面。\n\nGrayHorizon Settings 可以通过授予 Store 应用（FH3 就是其中之一）读取以下 SteamVR 文件夹的权限来解决此问题：\n%s\n\n不会更改其他任何内容。Windows 会请求管理员权限。现在修复吗？
+The SteamVR folder's permissions could not be changed:\n%s\n\ngh3start.log beside gh3vr.log has the details.
+= 无法更改 SteamVR 文件夹的权限：\n%s\n\n详情见 gh3vr.log 旁边的 gh3start.log。
+FH3 Data Out: "%s" is not a destination.\n\nWrite it as address:port, for example 127.0.0.1:8888 (this PC) or 192.168.1.20:20777.
+= FH3 Data Out：“%s”不是有效的目标。\n\n请写成 地址:端口 的形式，例如 127.0.0.1:8888（本机）或 192.168.1.20:20777。
+%s is missing from this folder, so Forza Horizon 3 can't start with the mod. Starting the game from the Windows Start menu runs it without the mod.\n\nWindows Security or another antivirus most likely removed it. That is a false alarm: the file is part of GrayHorizon.\n\nTo get it back, open Windows Security > Virus & threat protection > Protection history, pick the entry for %s and choose Allow or Restore. Or allow it there and unzip GrayHorizon-FH3.zip into this folder again.\n\nOpen Windows Security now?
+= 此文件夹中缺少 %s，因此 Forza Horizon 3 无法带模组启动。从 Windows 开始菜单启动游戏会在没有模组的情况下运行。\n\n很可能是 Windows 安全中心或其他杀毒软件删除了它。这是误报：该文件是 GrayHorizon 的一部分。\n\n要找回它，请打开 Windows 安全中心 > 病毒和威胁防护 > 保护历史记录，选择 %s 的条目，然后选择“允许”或“还原”。或者在那里允许它，然后重新将 GrayHorizon-FH3.zip 解压到此文件夹。\n\n现在打开 Windows 安全中心吗？
+%s is missing from this folder - press Start for help.
+= 此文件夹中缺少 %s – 按“启动”获取帮助。
+Looking for graphics, resolution, or frame rate settings? Open the in-headset menu while playing to adjust them live (saved per headset).
+= 在找图形、分辨率或帧率设置吗？游戏时打开头显内菜单即可实时调整（按头显分别保存）。
+Forza Horizon 3 runs in the Microsoft Store app sandbox, where only SteamVR works. GrayHorizon uses SteamVR for this game even when another runtime is the Windows default.
+= Forza Horizon 3 运行在 Microsoft Store 应用沙盒中，那里只有 SteamVR 可用。即使 Windows 默认是其他运行时，GrayHorizon 也会为此游戏使用 SteamVR。
+Forza Horizon 3 never got the Data Out option of the later games. FH3 Data Out (included) sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. Ticked, it starts minimized with FH3 when FH3 is started from here, and closes with it.
+= Forza Horizon 3 从未加入后续作品中的 Data Out 选项。FH3 Data Out（已包含）从游戏外部发送相同的数据包，供 SimHub、FlyPT Mover、DR Sim Manager 等使用。勾选后，从这里启动 FH3 时它会最小化随之启动，并随 FH3 一起关闭。
+Program
+= 程序
+Send to
+= 发送到
+Address:port, up to three. 127.0.0.1 is this PC: SimHub listens on 127.0.0.1:8888 unless set otherwise; use the port each program is set to for Forza Horizon. Leave a box empty for none.
+= 地址:端口，最多三个。127.0.0.1 是本机：除非另行设置，SimHub 监听 127.0.0.1:8888；请使用各程序为 Forza Horizon 设置的端口。不需要的框留空即可。
+Packets per second
+= 每秒数据包数
+These are kept in FH3DataOut.ini beside FH3DataOut.exe: running FH3 Data Out on its own, you can edit that file instead. Changes apply the next time FH3 Data Out starts.
+= 这些设置保存在 FH3DataOut.exe 旁边的 FH3DataOut.ini 中：单独运行 FH3 Data Out 时，也可以直接编辑该文件。更改将在 FH3 Data Out 下次启动时生效。
+SteamVR (always, for Forza Horizon 3)
+= SteamVR（Forza Horizon 3 始终使用）
+SteamVR - NOT INSTALLED: install SteamVR from Steam
+= SteamVR – 未安装：请从 Steam 安装 SteamVR
+(60 is the games' own rate)
+= （60 是游戏自身的频率）
+Feed OpenXR-MotionCompensation in VR (motion compensation inside FH3's sandbox)
+= 在 VR 中向 OpenXR-MotionCompensation 提供数据（FH3 沙盒内的运动补偿）
+Live readout in its window
+= 在其窗口中实时显示
+Precise packet timing (a 1 ms system timer)
+= 精确的数据包时序（1 ms 系统计时器）
+
+# --- FH6 mod (headset menu and messages)
+Deleted (it is in the Recycle Bin)
+= 已删除（在回收站中）
+Could not delete it (see the log)
+= 无法删除（见日志）
+%d of %d:  %s  %s\nLeft / right: next  -  Enter twice: delete  -  Back: all screenshots
+= 第 %d 张，共 %d 张：  %s  %s\n左 / 右：下一张  -  按两次确认：删除  -  返回：所有截图
+3D screenshot could not be read
+= 无法读取 3D 截图
+3D photos: the headset would not take a picture this size
+= 3D 照片：头显不接受这个尺寸的图像
+3D screenshots
+= 3D 截图
+%d of %d
+= %d / %d
+Looking for 3D screenshots...
+= 正在查找 3D 截图...
+No 3D screenshots yet
+= 还没有 3D 截图
+Take one with the screenshot key, or with Take a 3D screenshot on this page.
+= 用截图键，或用本页的“拍摄 3D 截图”拍一张。
+Arrows: choose
+= 方向键：选择
+Enter: view in 3D
+= 确认：以 3D 查看
+Back: close
+= 返回：关闭
+on
+= 开
+ - Update Available
+=  – 有可用更新
+Enter again to reset
+= 再按确认以重置
+Enter again to restore
+= 再按确认以恢复
+none saved
+= 无保存
+not available
+= 不可用
+arrows move it
+= 方向键移动
+<  nearer / farther  >
+= <  更近 / 更远  >
+<  smaller / larger  >
+= <  更小 / 更大  >
+always solid
+= 始终不透明
+arrows resize it
+= 方向键调整大小
+needs DLSS or FSR
+= 需要 DLSS 或 FSR
+applying...
+= 正在应用...
+not measured yet
+= 尚未测量
+active  ›
+= 运行中  ›
+recommended
+= 推荐
+in use
+= 使用中
+Enter: use
+= 确认：使用
+no car yet
+= 尚无车辆
+Video: Trim
+= 视频：裁切
+This version can get more out of your PC than the one you set up with, so we suggest running setup again:
+= 这个版本比你设置时用的版本更能发挥你电脑的性能，所以建议重新运行一次设置：
+**Trim**, **upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **裁切**、**超分辨率**、**注视点渲染**，然后短暂试驾一下，让模组自动调整。
+**Trim**, **upscaler**, then a short test drive so the mod can tune itself.
+= **裁切**、**超分辨率**，然后短暂试驾一下，让模组自动调整。
+**Upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **超分辨率**、**注视点渲染**，然后短暂试驾一下，让模组自动调整。
+**Upscaler**, then a short test drive so the mod can tune itself.
+= **超分辨率**，然后短暂试驾一下，让模组自动调整。
+Your current settings are saved first. If you liked them better, put them back any time under **System > Restore settings from before the update**.
+= 会先保存你当前的设置。如果你更喜欢原来的设置，随时可以在 **系统 > 恢复更新前的设置** 中恢复。
+Welcome to GrayHorizon!
+= 欢迎使用 GrayHorizon！
+We detected a new headset. Four quick steps will dial in the sharpest picture your PC can smoothly run:
+= 我们检测到了新的头显。只需四个简单步骤，就能调出你的电脑能流畅运行的最清晰画面：
+We detected a new headset. Three quick steps will dial in the sharpest picture your PC can smoothly run:
+= 我们检测到了新的头显。只需三个简单步骤，就能调出你的电脑能流畅运行的最清晰画面：
+We detected a new headset. Two quick steps will dial in the sharpest picture your PC can smoothly run:
+= 我们检测到了新的头显。只需两个简单步骤，就能调出你的电脑能流畅运行的最清晰画面：
+**Trim the hidden** edges of the screen
+= **裁切屏幕上看不见的**边缘
+**Pick an upscaler** for your graphics card
+= 为你的显卡**选择超分辨率**
+**Pick foveated rendering**: less detail at the edges, more speed
+= **选择注视点渲染**：边缘细节少一些，速度快一些
+Take a short test drive so the mod can tune itself
+= 短暂试驾一下，让模组自动调整
+Your headset lenses hide the very edges of the screen, so there's no reason to render them. Every percent you trim is free performance.
+= 头显的镜片会挡住屏幕的最边缘，所以没必要渲染它们。每裁掉一个百分点，就是白赚的性能。
+Look straight ahead—the **yellow border** shows what gets cut. Raise **Top** until the yellow just enters your view, then back it off one step. Repeat for **Bottom**, **Nose side**, and **Outer side**.
+= 请直视前方——**黄色边框**表示会被裁掉的部分。调高 **上**，直到黄色刚好进入视野，然后退回一级。对 **下**、**鼻侧** 和 **外侧** 重复同样的操作。
+Rendering at a smaller size and upscaling gives you a sharper image at a smoother frame rate.
+= 以较小尺寸渲染再放大，可以在更流畅的帧率下得到更清晰的画面。
+•  **DLSS**: Best quality on NVIDIA RTX cards
+= •  **DLSS**：在 NVIDIA RTX 显卡上画质最好
+•  **FSR**: Works well on any graphics card
+= •  **FSR**：在任何显卡上都运行良好
+•  **Off**: Native resolution (needs a very fast GPU; unlocks TAA anti-aliasing below)
+= •  **关**：原生分辨率（需要非常快的 GPU；可启用下方的 TAA 抗锯齿）
+Changes apply right away, so the view may hitch for a moment.
+= 更改会立即生效，所以画面可能会短暂卡顿。
+Renders the edges of each eye's view at lower resolution—where lens blur is already strongest—and puts the saved GPU power toward sharper visuals.
+= 以较低分辨率渲染每只眼睛视野的边缘——那里的镜片模糊本来就最强——并把省下的 GPU 性能用于更清晰的画面。
+•  **Off**: Full detail across the whole view
+= •  **关**：整个视野都是完整细节
+•  **Quality**: Full detail out to 40° from center (recommended)
+= •  **质量**：距中心 40° 以内为完整细节（推荐）
+•  **Balanced**: Full detail out to 30° from center
+= •  **平衡**：距中心 30° 以内为完整细节
+•  **Performance**: Full detail out to 22° from center; fastest frame rates
+= •  **性能**：距中心 22° 以内为完整细节；帧率最高
+Cycle through the options while glancing toward the edges, and pick the lowest setting that still looks sharp. Learning Mode will calibrate the image to match.
+= 一边看向边缘一边切换各个选项，选择仍然看起来清晰的最低设置。学习模式会据此校准画面。
+Just drive as you normally would. GrayHorizon will test a few resolutions—plus full frame rate vs. half rate with frame generation—for about 3 minutes each, then keep the best match for your PC.
+= 像平时一样驾驶就行。GrayHorizon 会测试几种分辨率（以及满帧率与带帧生成的半帧率的对比），每种约 3 分钟，然后保留最适合你电脑的设置。
+Expect the sharpness to shift between drives while it tests. You can tweak anything later under **Graphics** or **System > Learning mode**.
+= 测试期间，每次驾驶的清晰度可能会有变化。之后你可以随时在 **图形** 或 **系统 > 学习模式** 中调整。
+Learning mode is done!
+= 学习模式已完成！
+Changes take effect the next time you pause, and you can switch anytime under System > Learning mode.
+= 更改会在下次暂停时生效，你也可以随时在 系统 > 学习模式 中切换。
+Your PC can run the game two ways. Both are ready — pick whichever looks and feels better to you:
+= 你的电脑可以用两种方式运行游戏。两种都已准备好——选你看着、玩着更舒服的那个：
+**SMOOTH (Full Rate):** The game draws every frame. Motion feels the most natural, though the image is a bit softer.
+= **流畅（满帧率）：** 游戏绘制每一帧。动作最自然，但画面会稍微柔和一些。
+**SHARP (Half Rate + Frame Gen):** The game draws every other frame and GrayHorizon generates the ones in between. You get a much sharper image, though fast-moving objects, road markers, and windshield cracks can shimmer or pulse. (Tip: Turn vehicle damage off in the game's Difficulty settings to prevent windshield cracks.)
+= **清晰（半帧率 + 帧生成）：** 游戏每隔一帧绘制一次，中间的帧由 GrayHorizon 生成。画面会清晰很多，但快速移动的物体、路面标线和挡风玻璃裂纹可能会闪烁或跳动。（提示：在游戏的难度设置中关闭车辆损坏，就不会出现挡风玻璃裂纹。）
+We picked **Sharp** for you: on your PC, Smooth needs a much softer picture.
+= 我们为你选择了 **清晰**：在你的电脑上，流畅需要柔和得多的画面。
+We picked **Smooth** for you.
+= 我们为你选择了 **流畅**。
+Your PC is set up for the best picture it can run smoothly (half rate + frame generation).
+= 你的电脑已设置为它能流畅运行的最佳画面（半帧率 + 帧生成）。
+Your PC is set up for the best picture it can run smoothly.
+= 你的电脑已设置为它能流畅运行的最佳画面。
+Setup
+= 设置
+Reset
+= 重置
+Displays
+= 显示
+Cockpit
+= 驾驶舱
+Adjust HUD
+= 调整 HUD
+Graphics
+= 图形
+System
+= 系统
+Learning mode: set these first, then start
+= 学习模式：先设置这些，再开始
+Arrows: move  -  Enter or Back: done
+= 方向键：移动  -  确认或返回：完成
+Up / down: category  -  Enter or right: open  -  Back: close
+= 上 / 下：类别  -  确认或右：打开  -  返回：关闭
+Left / right: change
+= 左 / 右：更改
+Enter: select
+= 确认：选择
+Enter: open
+= 确认：打开
+Enter or left / right: switch
+= 确认或左 / 右：切换
+Up / down: choose
+= 上 / 下：选择
+Back: categories
+= 返回：类别
+Back: back
+= 返回：返回
+<  %+.0f cm  >
+= <  %+.0f cm  >
+<  %d pixel  >
+= <  %d 像素  >
+<  %d pixels  >
+= <  %d 像素  >
+<  %d%%  >  %ux%u
+= <  %d%%  >  %ux%u
+Headset %dx%d  -  render scale %d%%
+= 头显 %dx%d  -  渲染比例 %d%%
+Headset %dx%d
+= 头显 %dx%d
+<  %+.2f stops  >
+= <  %+.2f 档  >
+Video: Trim  -  each eye %ux%u
+= 视频：裁切  -  每眼 %ux%u
+GrayHorizon has been updated to %s!
+= GrayHorizon 已更新到 %s！
+Step %d of %d: Trim
+= 第 %d 步（共 %d 步）：裁切
+  -  each eye %ux%u
+=   -  每眼 %ux%u
+Step %d of %d: Upscaler
+= 第 %d 步（共 %d 步）：超分辨率
+Step %d of %d: Foveated rendering
+= 第 %d 步（共 %d 步）：注视点渲染
+Step %d of %d: Learning mode
+= 第 %d 步（共 %d 步）：学习模式
+%d%%  %ux%u
+= %d%%  %ux%u
+Car: %s
+= 车辆：%s
+Adjust HUD: %s
+= 调整 HUD：%s
+Capture area: %s
+= 捕获区域：%s
+Setup is on System > Learning mode,\nwhenever you want it.
+= 设置随时可在\n系统 > 学习模式 中进行。
+No settings from before an update are saved
+= 没有保存更新前的设置
+Your settings from before the update are back.\nRestart the game to use all of them.
+= 更新前的设置已恢复。\n重启游戏以全部生效。
+Could not restore the settings
+= 无法恢复设置
+Learning mode is on System > Learning mode,\nwhenever you want it.
+= 学习模式随时可在\n系统 > 学习模式 中使用。
+Seat: this car uses the default seat again
+= 座椅：此车重新使用默认座椅
+Seat: the default seat is back to the built-in position
+= 座椅：默认座椅已恢复到内置位置
+Exposure back to 0 (global and this car)
+= 曝光已恢复为 0（全局和此车）
+HUD: this car uses the default layout again
+= HUD：此车重新使用默认布局
+HUD: no car known yet - nothing to reset
+= HUD：尚无已知车辆 – 无需重置
+HUD misaligned or panels missing?\nOpen the menu: %s\nthen Adjust HUD > Capture area.
+= HUD 错位或缺少面板？\n打开菜单：%s\n然后“调整 HUD”>“捕获区域”
+Seat forward / back
+= 座椅 前 / 后
+Seat up / down
+= 座椅 上 / 下
+Speedometer
+= 速度表
+Hide HUD
+= 隐藏 HUD
+Exposure (saved per car)
+= 曝光（按车辆保存）
+Take a 3D screenshot
+= 拍摄 3D 截图
+View 3D screenshots
+= 查看 3D 截图
+Flat view
+= 平面视图
+Flat screen size
+= 平面屏幕尺寸
+Menu size
+= 菜单大小
+Exposure (global)
+= 曝光（全局）
+Frame rate readout
+= 帧率显示
+Performance display
+= 性能显示
+Learning mode
+= 学习模式
+Welcome & setup guide
+= 欢迎与设置向导
+Restore settings from before the update
+= 恢复更新前的设置
+Reset seat position
+= 重置座椅位置
+Reset exposure (global + this car)
+= 重置曝光（全局 + 此车）
+Reset this car's HUD layout
+= 重置此车的 HUD 布局
+Upscaler
+= 超分辨率
+DLSS preset
+= DLSS 预设
+Scale preset
+= 缩放预设
+Sharpness
+= 锐度
+Trim
+= 裁切
+Run at half frame rate
+= 以半帧率运行
+Element
+= 元素
+On / off
+= 开 / 关
+Move it
+= 移动
+Distance
+= 距离
+Size
+= 大小
+Opacity
+= 不透明度
+Background
+= 背景
+Capture area
+= 捕获区域
+Save as the default for all cars
+= 保存为所有车辆的默认
+Resize it
+= 调整大小
+Step
+= 步长
+Learning
+= 学习
+Half rate + frame gen
+= 半帧率 + 帧生成
+Top
+= 上
+Bottom
+= 下
+Nose side
+= 鼻侧
+Outer side
+= 外侧
+Start
+= 开始
+Skip for now
+= 暂时跳过
+Run setup again
+= 重新设置
+Keep my settings
+= 保留我的设置
+Next
+= 下一步
+Later
+= 稍后
+Smooth  (full rate)
+= 流畅（满帧率）
+Sharp  (half rate + frame gen)
+= 清晰（半帧率 + 帧生成）
+Done
+= 完成
+Native
+= 原生
+Ultra quality
+= 超级质量
+Custom
+= 自定义
+Enter: start
+= 确认：开始
+Auto
+= 自动
+OFF
+= 关
+Ctrl + / -: opacity  -  Ctrl+PgUp / PgDn: background\n
+= Ctrl + / -：不透明度  -  Ctrl+PgUp / PgDn：背景\n
+Pause once to line the HUD up again
+= 暂停一次以重新对齐 HUD
+Switched to this headset's own settings
+= 已切换到此头显自己的设置
+Size per eye %ux%u, render scale %.0f%%
+= 单眼尺寸 %ux%u，渲染比例 %.0f%%
+Size per eye %ux%u
+= 单眼尺寸 %ux%u
+Learning mode adjusting...
+= 学习模式调整中...
+Learning mode is running:\nstop it first to change half rate
+= 学习模式正在运行：\n要更改半帧率请先停止
+active (half rate)  -  Enter: stop
+= 运行中（半帧率）  -  确认：停止
+active  -  Enter: stop
+= 运行中  -  确认：停止
+Learning mode stopped
+= 学习模式已停止
+Learning mode active.\nJust drive.
+= 学习模式运行中。\n尽管驾驶即可。
+%dx%d at %.0f%%  (in use)
+= %dx%d，%.0f%%（使用中）
+%dx%d at %.0f%%  -  Enter: use
+= %dx%d，%.0f%%  -  确认：使用
+%dx%d  (in use)
+= %dx%d（使用中）
+%dx%d  -  Enter: use
+= %dx%d  -  确认：使用
+Learning mode active
+= 学习模式运行中
+Seat: forward %+.0f cm, up %+.0f cm
+= 座椅：前 %+.0f cm，上 %+.0f cm
+  opacity %d%%  background %d%%
+=   不透明度 %d%%  背景 %d%%
+Calibrating: %s (%s)%s\nTab: next element  -  Ctrl+Tab: on / off\nArrows: move it (Shift: fine)  -  PgUp / PgDn: depth  -  + / -: size\nAlt+arrows: capture area (Shift x10)  -  Ctrl+arrows: resize it\n%s%s again: save for this car\n%s: save as the default for all cars
+= 校准中：%s（%s）%s\nTab：下一个元素  -  Ctrl+Tab：开 / 关\n方向键：移动（Shift：微调）  -  PgUp / PgDn：深度  -  + / -：大小\nAlt+方向键：捕获区域（Shift x10）  -  Ctrl+方向键：调整大小\n再按 %s%s：为此车保存\n%s：保存为所有车辆的默认
+Finish calibrating first
+= 请先完成校准
+HUD saved %s
+= HUD 已保存：%s
+Anti-aliasing is done by the upscaler
+= 抗锯齿由超分辨率处理
+Anti-aliasing: %s
+= 抗锯齿：%s
+Upscaler sharpness %.1f
+= 超分辨率锐度 %.1f
+Anti-aliasing sharpness %.1f
+= 抗锯齿锐度 %.1f
+Stable camera: off
+= 稳定镜头：关
+Stable camera: ON
+= 稳定镜头：开
+Stable camera: ON (finding the car - drive a bit)
+= 稳定镜头：开（正在寻找车辆 – 请开一会儿）
+Render size stress: stopped
+= 渲染尺寸压力测试：已停止
+Render size stress: 120 changes, 6 minutes
+= 渲染尺寸压力测试：120 次变更，6 分钟
+Render size stress: done
+= 渲染尺寸压力测试：完成
+Headset images %ux%u, render %ux%u
+= 头显图像 %ux%u，渲染 %ux%u
+Render size %ux%u
+= 渲染尺寸 %ux%u
+Frame generation: needs half rate (Settings)
+= 帧生成：需要半帧率（Settings）
+Frame generation: %s
+= 帧生成：%s
+Frame capture
+= 帧捕获
+Foveated rendering: not available (gh6vr.ini dx_extras=1)
+= 注视点渲染：不可用（gh6vr.ini dx_extras=1）
+Foveated rendering: %s
+= 注视点渲染：%s
+%.0f fps   %.0f pairs/s   %ux%u
+= %.0f fps   %.0f 对/秒   %ux%u
+Per-eye camera not found - picture is wrong. Restart FH6 (or set per_eye=0).
+= 未找到分眼镜头 – 画面不正确。请重启 FH6（或设置 per_eye=0）。
+quality
+= 质量
+balanced
+= 平衡
+performance
+= 性能
+  -  SAFE MODE
+=   -  安全模式
+  -  frame generation
+=   -  帧生成
+  -  half rate
+=   -  半帧率
+(the default, unchanged)
+= （默认，未更改）
+as the default
+= 为默认
+not measured at half rate (no CPU reading yet)
+= 半帧率下未测量 (尚无 CPU 数据)
+full rate not held at this size - the CPU (or the game) holds it back
+= 此尺寸下无法保持满帧率 - CPU (或游戏本身) 拖慢了它
+full rate is out of reach for the CPU at any resolution - half rate with frame generation
+= 任何分辨率下 CPU 都达不到满帧率 - 使用带帧生成的半帧率
+full rate borderline at this size - the CPU (or the game) holds it back
+= 此尺寸下满帧率勉强 - CPU (或游戏本身) 拖慢了它
+full rate is borderline for the CPU - half rate is the safe choice
+= 满帧率对 CPU 来说很勉强 - 半帧率是稳妥的选择
+full rate fits the CPU but needs a smaller picture or render scale - a choice: full rate or sharper half rate
+= CPU 能跑满帧率,但需要更小的画面或渲染比例 - 可选:满帧率,或更清晰的半帧率
+full rate fits this PC
+= 这台电脑能跑满帧率
+ (frame generation)
+=  (帧生成)
+ (half rate)
+=  (半帧率)
+  GPU load:          no reading (gpu_monitor=0, or Windows gives none for this card)\n
+=   GPU 负载:   无数据 (gpu_monitor=0,或 Windows 未提供此显卡的数据)\n
+(rewritten every 30 s of VR driving; the performance hotkey turns a live display of the last 30 s on / off in the headset)\n\n
+= (每 30 秒 VR 驾驶重写一次;性能热键可在头显中开 / 关最近 30 秒的实时显示)\n\n
+Setup\n
+= 设置\n
+  Game renders:      the same size (the upscaler as anti-aliasing only: DLAA)\n
+=   游戏渲染:     相同尺寸 (超分辨率仅用作抗锯齿:DLAA)\n
+  Game renders:      the same size (no upscaling)\n
+=   游戏渲染:     相同尺寸 (无放大)\n
+off (one wide view for both eyes)
+= 关 (双眼共用一个宽视图)
+on, canted
+= 开,倾斜
+on, off-centre
+= 开,偏心
+; frame generation
+= ;帧生成
+; half rate
+= ;半帧率
+Whole session
+= 整个会话
+half rate
+= 半帧率
+full rate
+= 满帧率
+smaller: to reach full rate with frame generation and a little GPU in hand
+= 更小:以便在帧生成下达到满帧率,并给 GPU 留一点余量
+smaller: to reach full rate with a little GPU in hand
+= 更小:以便达到满帧率,并给 GPU 留一点余量
+larger: the GPU has room
+= 更大:GPU 还有余量
+Suggested size\n  none: the size is about right for this machine, the GPU is not what limits, or there are not yet 5 minutes of driving to go on.\n\n
+= 建议尺寸\n  无:尺寸大致适合这台电脑,GPU 不是瓶颈,或者还没有 5 分钟的驾驶数据可供参考。\n\n
+assumed until a drive at other settings: the upscaler's own time is the output part
+= 在以其他设置驾驶之前的假设:超分辨率自身的时间算作输出部分
+frame gen, full
+= 帧生成下满
+half rate, full
+= 半帧率下满
+full
+= 满
+Restarted VR to work around\nan OpenXR Toolkit bug
+= 已重启 VR，以规避\nOpenXR Toolkit 的一个错误
+VR restarted
+= VR 已重启
+Another mod found:\n%s\nRemove it if the picture freezes.
+= 发现其他模组：\n%s\n如果画面冻结，请将其移除。
+FH6 VR %s%s
+= FH6 VR %s%s
+Restarting VR to work around\nan OpenXR Toolkit bug
+= 正在重启 VR，以规避\nOpenXR Toolkit 的一个错误
+GrayHorizon is set up for this headset.\nRestart the game now:\nlearning mode starts then.
+= GrayHorizon 已为此头显完成设置。\n请现在重启游戏：\n届时将开始学习模式。
+HUD layout saved as the default
+= HUD 布局已保存为默认
+for this car (%ls)
+= 为此车（%ls）
+Delete this 3D screenshot?\nEnter again to delete it (to the Recycle Bin)  -  anything else: keep it
+= 删除这张 3D 截图？\n再按确认即删除（移到回收站）  -  其他任意操作：保留
+CPU %.2f ms per game frame, full rate allows %.2f at %.0f Hz, but at full rate only %.0f%% of the time
+= CPU 每游戏帧 %.2f ms,满帧率允许 %.2f (%.0f Hz),但仅 %.0f%% 的时间处于满帧率
+CPU %.2f ms per game frame (busiest tenth %.2f), full rate allows %.2f at %.0f Hz
+= CPU 每游戏帧 %.2f ms (最繁忙的十分之一 %.2f),满帧率允许 %.2f (%.0f Hz)
+at full rate %.0f%% of the time, GPU %.0f%% while below it, at %.0f Hz
+= %.0f%% 的时间处于满帧率,低于时 GPU %.0f%%,%.0f Hz
+; GPU %.2f ms per eye picture, full rate allows %.2f
+= ;GPU 每眼画面 %.2f ms,满帧率允许 %.2f
+  Time measured:     %u min %02u s of VR driving\n
+=   测量时间:     VR 驾驶 %u 分 %02u 秒\n
+  Frame rate:        %.1f stereo pairs/s typical, headset wants %.1f (= %.0f fps in the game)\n
+=   帧率:       典型 %.1f 立体对/秒,头显需要 %.1f (= 游戏内 %.0f fps)\n
+  At full rate:      %.0f%% of the time%s\n
+=   满帧率占比:    %.0f%% 的时间%s\n
+  Slowest 5 seconds: %.1f pairs/s at %02u:%02u:%02u\n
+=   最慢的 5 秒:  %.1f 对/秒,于 %02u:%02u:%02u\n
+  GPU load:          %.0f%% typical, %u%% peak
+=   GPU 负载:   典型 %.0f%%,峰值 %u%%
+, %.0f%% while below full rate
+= ,低于满帧率时 %.0f%%
+  GPU temperature:   %.0f C average, %.0f C max\n
+=   GPU 温度:   平均 %.0f °C,最高 %.0f °C\n
+  Verdict:           %s\n\n
+=   结论:       %s\n\n
+Learning mode active.\nJust drive - pause when it asks.
+= 学习模式运行中。\n尽管驾驶，提示时暂停即可。
+Learning mode: next step.\nPause the game to continue.
+= 学习模式：下一步。\n暂停游戏以继续。
+Learning mode is done!\nPause the game to see the results.
+= 学习模式已完成！\n暂停游戏即可查看结果。
+Learning mode: drive in VR first\n(the headset is not measured yet)
+= 学习模式：请先在 VR 中驾驶\n（尚未测量头显）
+Learning mode needs the GPU load\n(gpu_monitor is off)
+= 学习模式需要 GPU 负载\n（gpu_monitor 已关闭）
+Learning mode stopped.\nNo GPU load is reported,\nso there is nothing to learn from.
+= 学习模式已停止。\n没有报告 GPU 负载，\n因此无法学习。
+%s VR mod %s - performance summary, written %04u-%02u-%02u %02u:%02u:%02u\n
+= %s VR 模组 %s - 性能摘要,写于 %04u-%02u-%02u %02u:%02u:%02u\n
+  Headset image:     %ux%u per eye, headset %ls\n
+=   头显画面:     单眼 %ux%u,头显 %ls\n
+  Trim:              top %.1f%%, bottom %.1f%%, inner (nose side) %.1f%%, outer %.1f%% of a %ux%u picture not drawn\n
+=   裁切:       上 %.1f%%,下 %.1f%%,内侧 (鼻侧) %.1f%%,外侧 %.1f%% (%ux%u 画面中不绘制的部分)\n
+  Game renders:      %ux%u (upscaled to the headset image)\n
+=   游戏渲染:     %ux%u (放大到头显画面)\n
+  Graphics card:     %ls\n
+=   显卡:       %ls\n
+  Per-eye rendering: %s%s\n
+=   逐眼渲染:     %s%s\n
+Full rate check (%s now)\n  %s.\n\n
+= 满帧率检查 (当前为%s)\n  %s。\n\n
+Suggested size\n  %ux%u per eye at a render scale of %.0f%%, instead of %ux%u at %.0f%%, from the medians of the last 6\n  minutes of driving (the full size first, the render scale down to 50%% before the size comes down).\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= 建议尺寸\n  单眼 %ux%u,渲染比例 %.0f%%,而不是 %ux%u、%.0f%%,依据最近 6\n  分钟驾驶的中位数 (先用完整尺寸,渲染比例降到 50%% 后才缩小尺寸)。\n  GrayHorizon Settings:启动学习模式让它替你设置,或用尺寸滑块设置。\n\n
+Suggested size\n  %ux%u per eye instead of %ux%u (%s), from the medians of the last 6 minutes of driving.\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= 建议尺寸\n  单眼 %ux%u,而不是 %ux%u (%s),依据最近 6 分钟驾驶的中位数。\n  GrayHorizon Settings:启动学习模式让它替你设置,或用尺寸滑块设置。\n\n
+learned from the last %d drives
+= 从最近 %d 次驾驶中学得
+What the GPU time follows\n  %.2f ms per eye picture: rendered pixels %.0f%%, output size %.0f%% (%s).\n\n
+= GPU 时间取决于什么\n  每眼画面 %.2f ms:渲染像素 %.0f%%,输出尺寸 %.0f%% (%s)。\n\n
+How to read it\n  Smooth VR needs the pairs/s figure at the headset's rate. If it is below that and the GPU load is %.0f%% or\n  more, the GPU is the limit: lower the resolution in GrayHorizon Settings or a graphics setting in the game.\n  (The two eyes are drawn as alternating frames, so frames start to drop a little before it reads 100%%.) If\n  it is below that with the GPU under %.0f%%, it is mostly something else (CPU, the game itself, a\n  headset smoothing mode): a lower resolution will help little.\n
+= 如何解读\n  流畅的 VR 需要每秒对数达到头显的刷新率。如果低于它且 GPU 负载在 %.0f%% 或\n  以上,瓶颈是 GPU:在 GrayHorizon Settings 中降低分辨率,或降低游戏中的画质设置。\n  (双眼以交替帧绘制,所以在读数到 100%% 之前就会开始掉帧。)\n  如果低于它且 GPU 低于 %.0f%%,多半是其他原因 (CPU、游戏本身、头显的\n  平滑模式):降低分辨率帮助不大。\n
+Performance: nothing measured yet
+= 性能：尚未测量
+it appears once you drive in VR
+= 在 VR 中驾驶后显示
+%.1f of %.1f pairs/s, %s rate %.0f%%  |  GPU %.0f%%, peak %u%%
+= %.1f / %.1f 对/秒，%s帧率 %.0f%%  |  GPU %.0f%%，峰值 %u%%
+%.1f of %.1f pairs/s, %s rate %.0f%% of the time
+= %.1f / %.1f 对/秒，%s帧率时间占 %.0f%%
+Performance display off
+= 性能显示 关
+map
+= 地图
+speedo
+= 速度表
+radar
+= 雷达
+top
+= 顶部
+cards
+= 卡片
+rewards
+= 奖励
+bottom
+= 底部
+drive_mode
+= 驾驶模式
+no VR driving measured yet
+= 尚未测量 VR 驾驶
+Full rate with frame generation
+= 帧生成下满帧率
+Full rate at half rate
+= 半帧率下满帧率
+GPU has room: resolution or settings can go up
+= GPU 有余量：可以提高分辨率或设置
+Frame generation with a little GPU to spare
+= 帧生成，GPU 略有余量
+Half rate with a little GPU to spare
+= 半帧率，GPU 略有余量
+Full rate with a little GPU to spare
+= 满帧率，GPU 略有余量
+Frame generation, GPU at its limit
+= 帧生成，GPU 已到极限
+Half rate, GPU at its limit
+= 半帧率，GPU 已到极限
+Full rate, GPU at its limit
+= 满帧率，GPU 已到极限
+Below full rate (no GPU reading on this card)
+= 低于满帧率（此显卡无 GPU 读数）
+GPU-limited: lower the resolution or a graphics setting
+= 受 GPU 限制：请降低分辨率或某项图形设置
+Limited by the CPU: reduce graphics quality settings
+= 受 CPU 限制：请降低画质设置
+3D screenshot saved
+= 3D 截图已保存
+Screenshot saved: Pictures\\GrayHorizon
+= 截图已保存：图片\\GrayHorizon
+Screenshot could not be saved (see the log)
+= 无法保存截图（见日志）
+Screenshot: only while VR is running
+= 截图：仅在 VR 运行时可用
+NVIDIA Smooth Motion looks to be on.\nIt breaks the 3D picture in this mod.\nTurn it off in the NVIDIA App.
+= NVIDIA Smooth Motion 似乎已开启。\n它会破坏本模组的 3D 画面。\n请在 NVIDIA App 中将其关闭。
+
+# --- FH5 mod (headset menu and messages)
+Foveated rendering: not available (gh5vr.ini dx_extras=1)
+= 注视点渲染：不可用（gh5vr.ini dx_extras=1）
+FH5 VR %s%s
+= FH5 VR %s%s
+
+# --- FH4 mod (headset menu and messages)
+Culling uses the headset FOV
+= 剔除使用头显视场角
+Culling follows your head
+= 剔除跟随头部
+Per-eye rendering
+= 分眼渲染
+VR
+= VR
+Resolution: click into the game window first
+= 分辨率：请先点击游戏窗口
+Unpause to continue learning mode
+= 取消暂停以继续学习模式
+Learning mode: pause the game to continue
+= 学习模式：暂停游戏以继续
+Resolution %ux%u, render scale %.0f%%
+= 分辨率 %ux%u，渲染比例 %.0f%%
+Resolution %ux%u
+= 分辨率 %ux%u
+New resolution: pause the game to apply
+= 新分辨率：暂停游戏以应用
+HUD snapshot
+= HUD 快照
+%.0f fps   %.0f pairs/s
+= %.0f fps   %.0f 对/秒
+Foveated rendering: not supported on this GPU
+= 注视点渲染：此 GPU 不支持
+Per-eye ON: turn SSAO off (edges fringe)
+= 分眼渲染已开：请关闭 SSAO（边缘会出现镶边）
+FH4 VR %s%s
+= FH4 VR %s%s
+Learning mode: one more check.\nPause the game to continue.
+= 学习模式：再检查一次。\n暂停游戏以继续。
+Learning mode: pause the game\nto continue.
+= 学习模式：暂停游戏\n以继续。
+left
+= 左
+center
+= 中
+
+# --- FH3 mod (headset menu and messages)
+Render size stress: 120 changes - stay in the pause menu
+= 渲染尺寸压力测试：120 次变更 – 请停留在暂停菜单
+FH3 VR %s%s
+= FH3 VR %s%s
+3D screenshot saved: %ls
+= 3D 截图已保存：%ls
+Screenshot saved: %ls
+= 截图已保存：%ls
+
+# --- no longer used (kept in case the string comes back)
+Per-eye rendering on / off
+= 分眼渲染 开 / 关
+sharpness %d%%
+= 锐度 %d%%
+HUD misaligned or panels missing?\nPress %s, go to Adjust HUD,\nthen Capture area to line them up.
+= HUD 错位或缺少面板？\n按 %s，进入“调整 HUD”，\n然后用“捕获区域”把它们对齐。
+Run the game once: it sets itself up for this headset. Then restart it, and learning mode starts.
+= 请先运行一次游戏：它会为此头显自动设置。然后重启游戏，学习模式就会开始。
+Learning mode: drive %s of %s. Drive 3 minutes, then restart the game.
+= 学习模式：第 %s 次驾驶，共 %s 次。驾驶 3 分钟后重启游戏。
+Start the game once with the Start button: it sets itself up for this headset. Then restart it, and learning mode starts.
+= 请用“启动”按钮运行一次游戏：它会为此头显自动设置。然后重启游戏，学习模式就会开始。
+<  %s  >  (next start)
+= <  %s  >（下次启动）
+Glance toward the edges to test each option. Choose the best option that still looks sharp to you. Learning Mode will fine-tune the image to match.
+= 看向边缘来测试每个选项。选择在你看来仍然清晰的最佳选项。学习模式会据此微调画面。
+Try them and glance toward the edges: pick the most speed you can't see. Learning mode then fits the picture to it.
+= 逐个试一试，同时看向边缘：选你看不出差别的最快一档。之后学习模式会根据它来调整画面。
+Foveated rendering draws the outer parts of each eye's view in less detail, where the lenses blur anyway. The GPU time it saves goes into a sharper picture overall.
+= 注视点渲染会以较少的细节绘制每只眼睛视野的外围部分，那里本来就会被镜片模糊。省下的 GPU 时间会用来让整体画面更清晰。
+•  **Off**: Full detail everywhere
+= •  **关**：所有地方都是完整细节
+•  **Quality**: Full detail up to 40° from the center (recommended)
+= •  **质量**：距中心 40° 以内为完整细节（推荐）
+•  **Balanced**: Full detail up to 30° from the center
+= •  **平衡**：距中心 30° 以内为完整细节
+•  **Performance**: Full detail up to 22° from the center, the most speed
+= •  **性能**：距中心 22° 以内为完整细节，速度最快
+1. **Trim the hidden** edges of the screen
+= 1. **裁切屏幕上看不见的**边缘
+2. **Pick an upscaler** for your graphics card
+= 2. 为你的显卡**选择超分辨率**
+3. Take a short test drive so the mod can tune itself
+= 3. 短暂试驾一下，让模组自动调整
+1. **Pick an upscaler** for your graphics card
+= 1. 为你的显卡**选择超分辨率**
+2. Take a short test drive so the mod can tune itself
+= 2. 短暂试驾一下，让模组自动调整
+Full rate needs a small picture (%ux%u).\nLearning goes on with half rate\nand frame generation.
+= 满帧率需要很小的画面（%ux%u）。\n继续以带帧生成的半帧率\n进行学习。
+Full rate learned: %ux%u.\nLearning goes on with half rate\nand frame generation.
+= 满帧率已学习：%ux%u。\n继续以带帧生成的半帧率\n进行学习。
+Full rate needs a small picture (%ux%u).\nLearning half rate with frame generation\nnext: pause the game to continue.
+= 满帧率需要很小的画面（%ux%u）。\n接下来学习带帧生成的半帧率：\n暂停游戏以继续。
+Full rate learned: %ux%u.\nNow half rate with frame generation:\npause the game to continue.
+= 满帧率已学习：%ux%u。\n接下来是带帧生成的半帧率：\n暂停游戏以继续。
+Learning mode: frame generation\nsuits this CPU better than full rate.\nLearning goes on with it.
+= 学习模式：对此 CPU 来说，帧生成\n比满帧率更合适。\n学习将以此继续。
+Learning mode: this PC can reach\nfull rate. Learning goes on with it.
+= 学习模式：这台电脑能达到\n满帧率。学习将以此继续。
+Seat forward / back 1 cm
+= 座椅 前 / 后 1 cm
+Seat up / down 1 cm
+= 座椅 上 / 下 1 cm
+Stable camera on / off
+= 稳定镜头 开 / 关
+Sharpening + / - 0.1
+= 锐化 + / - 0.1
+Screenshots of both eyes, side by side
+= 双眼截图并排保存
+Multi-threaded frame handling (disable if FPS is very slow)
+= 多线程帧处理（若帧率很低请关闭）
+The game is not running. Its live status shows here while it is.
+= 游戏未运行。游戏运行时，实时状态会显示在这里。
+Assign keys and wheel/controller buttons for the menu here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= 在此为菜单分配键盘按键和方向盘/手柄按钮。可以分配多个，用逗号分隔。分配按键时，点击输入框并输入按键名称（英文，例如 "Ctrl + Shift + A"）。分配按钮时，点击输入框后按下按钮，会自动填入。
+Assign keys and wheel/controller buttons for the hotkeys here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= 在此为快捷键分配键盘按键和方向盘/手柄按钮。可以分配多个，用逗号分隔。分配按键时，点击输入框并输入按键名称（英文，例如 "Ctrl + Shift + A"）。分配按钮时，点击输入框后按下按钮，会自动填入。
+The game has set itself up for this headset: its sizes are on the sliders now.
+= 游戏已为此头显完成设置：滑块上现在是它的尺寸。
+The game has set itself up for a headset: save or close this window to see its sizes.
+= 游戏已为某个头显完成设置：保存或关闭此窗口即可看到它的尺寸。
+Save the changes?
+= 保存更改吗？
+GrayHorizon VR for %s - settings and live status (%s)
+= GrayHorizon VR（%s）– 设置和实时状态（%s）
+The OpenXR runtime this game uses. System default follows the Windows setting (the "make default" button in SteamVR, Pimax Play, Virtual Desktop...). Pick one here to use it for this game only.
+= 此游戏使用的 OpenXR 运行时。系统默认遵循 Windows 设置（SteamVR、Pimax Play、Virtual Desktop 等中的“设为默认”按钮）。在此选择一个，仅用于此游戏。
+Reset to defaults: puts the ticked parts back to how a new install has them. Your current files are backed up first. Close the game before you press it.
+= 恢复默认：将勾选的部分恢复为全新安装时的状态。会先备份你当前的文件。点击前请关闭游戏。
+Open / close works at any time. The others only act while the menu is open; while it is closed they reach the game as usual.
+= 打开 / 关闭随时可用。其他按键只在菜单打开时生效；菜单关闭时照常传给游戏。
+Save
+= 保存
+Performance summary
+= 性能摘要
+Close
+= 关闭
+The zip did not work (%s) - downloading the files one by one ...
+= zip 不可用（%s）– 正在逐个下载文件 ...
+Start Forza Horizon 3
+= 启动 Forza Horizon 3
+Video
+= 视频
+Up / down: choose  -  Left / right: change  -  Back: close
+= 上 / 下：选择  -  左 / 右：更改  -  返回：关闭
+Up / down: choose  -  Left / right: change  -  Back: back
+= 上 / 下：选择  -  左 / 右：更改  -  返回：返回
+Screenshot
+= 截图
+Learning mode: drive %d of %d done.\nRestart the game when you like.
+= 学习模式：第 %d 次驾驶完成（共 %d 次）。\n可随时重启游戏。
+Learning mode done: %ux%u.\nRestart the game to use it.
+= 学习模式完成：%ux%u。\n重启游戏后生效。
+Learning mode: drive %d of %d.\nDrive 3 minutes, then restart the game.
+= 学习模式：第 %d 次驾驶（共 %d 次）。\n驾驶 3 分钟后重启游戏。
+Learning mode: this start is not\nthe planned drive %d. Restart the game.
+= 学习模式：本次启动不是\n计划中的第 %d 次驾驶。请重启游戏。
+Learning mode done: %ux%u at %.0f%%.\nRender scale mattered %d%%, picture size %d%%.\nRestart the game to use it.
+= 学习模式完成：%ux%u，%.0f%%。\n渲染比例影响 %d%%，画面尺寸影响 %d%%。\n重启游戏后生效。
+Learning mode: drive %d of %d done.\nOne more to confirm.\nRestart the game when you like.
+= 学习模式：第 %d 次驾驶完成（共 %d 次）。\n还需一次确认。\n可随时重启游戏。
+right
+= 右

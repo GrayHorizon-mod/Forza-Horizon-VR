@@ -115,9 +115,10 @@ GrayHorizon can render [ReShade](https://reshade.me) effects (sharpening, color 
 
 1. Close the game. In **GrayHorizon Settings → Options**, press **Set up ReShade...** next to **ReShade effects in VR**, and confirm.
 2. Settings downloads ReShade and its default shaders, configures them for the game, and ticks **ReShade effects in VR** (`reshade=1`). This takes about a minute; the status line shows progress.
-3. 3. Start the game, press Home on your keyboard to open the ReShade overlay on your monitor, and tick the effects you want. They appear in the headset immediately.
-[!TIP]
-Press Set up ReShade... once per game you want ReShade in. Pressing it again later updates ReShade to the newest version while preserving your presets and active effects. To turn ReShade off, untick ReShade effects in VR.
+3. Start the game, press Home on your keyboard to open the ReShade overlay, and tick the effects you want with the mouse. The overlay appears in the headset as well as on your monitor, and the effects change live around it.
+
+> [!TIP]
+> Press Set up ReShade... once per game you want ReShade in. Pressing it again later updates ReShade to the newest version while preserving your presets and active effects. To turn ReShade off, untick ReShade effects in VR.
 
 ## How ReShade Works in GrayHorizon
 
@@ -125,6 +126,7 @@ Press Set up ReShade... once per game you want ReShade in. Pressing it again lat
 - **Where files go:** Inside the active mod folder where GrayHorizon's .ini lives (the game folder on Steam, Documents\GrayHorizon\FH5 or FH6 on Game Pass, or FH3's mod/data folders). The DLL is placed in a ReShade subfolder, shaders in reshade-shaders, and configs in ReShade.ini and ReShadePreset.ini. Nothing is written to C:\Program Files\WindowsApps.
 - **FH3 behavior:** Always start FH3 from GrayHorizon Settings. With ReShade effects in VR ticked, Settings copies ReShade into the FH3 folder as d3d12.dll on launch, and renames it to d3d12.dll.off when unticked.
 - **Automatic monitor-to-headset sync:** ReShade maintains separate effect states for the monitor and headset (ReShadeVR.ini). GrayHorizon automatically mirrors your preset, active effects, order, and settings from the monitor overlay to the headset. It disables ReShade's built-in Effect Runtime Sync add-on to prevent double-reloading frame rate drops (reshade_builtin_sync=1 in the .ini reverts to ReShade's built-in sync).
+- **The overlay in the headset:** ReShade itself only draws its overlay on the monitor. While it is open and VR is running, GrayHorizon shows the monitor's picture, overlay and mouse pointer included, on a panel about a metre in front of the seat, a little below eye level. Only ReShade's own window is shown, not the game picture beside it, so more of the road stays in view; the panel follows when you resize ReShade's window (reshade_vr_crop=N shows a fixed N% of the width instead). Use it with the mouse just like on the monitor; the effects you change show live in the view around the panel. The panel's size follows **Menu size** in the headset menu, and it disappears when you close the overlay (reshade_vr_menu=0 keeps the overlay on the monitor only).
 - **Zero-cost monitor preview while driving:** Running ReShade on the desktop monitor costs nearly as much GPU time as running it in the headset. While VR is active, GrayHorizon automatically turns off ReShade effects on the monitor whenever the Home overlay is closed, and turns them back on when you open the overlay to adjust settings (reshade_monitor=1 keeps monitor effects on at all times, including for desktop screenshots). This is handled by the GrayHorizon ReShade add-on.
 - **No global OpenXR conflicts:** If you previously disabled ReShade's OpenXR layer in the Windows Registry because of issues in other VR games, leave it off—GrayHorizon activates the layer solely for Forza without double-loading, and works alongside OpenXR Toolkit and motion compensation.
 - **Depth effects disabled by default:** ReShade's Generic Depth add-on checks every draw call (causing heavy FPS loss) and only aligns with one eye in VR, breaking depth effects like MXAO and Depth of Field. Color and sharpening shaders do not need it, so GrayHorizon disables it automatically (reshade_depth=1 re-enables it).

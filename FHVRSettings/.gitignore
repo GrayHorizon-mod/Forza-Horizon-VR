@@ -1,0 +1,12 @@
+# Sources only (whitelist). Build outputs, logs, .bak-* copies and backup folders stay out.
+/*
+!/.gitignore
+!/*.cpp
+!/*.h
+!/*.inc
+!/*.rc
+!/*.bat
+!/*.py
+!/lang/
+!/res/
+*.bak*

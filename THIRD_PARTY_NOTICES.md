@@ -1,6 +1,6 @@
 # Third-party notices
 
-GrayHorizon's own code (the mods' `xinput1_3.dll` and `GrayHorizon Settings.exe`) is licensed under PolyForm Noncommercial 1.0.0 (see `LICENSE.md`). The following third-party parts keep their own licenses.
+GrayHorizon's own code (the mods' DLLs, `GrayHorizon FH3.exe`, `GrayHorizon Settings.exe` and `FH3DataOut.exe`) is licensed under the GNU General Public License version 3 (see `LICENSE`, and `README.md` for the DLSS / FSR linking exception). The following third-party parts keep their own licenses.
 
 ## OpenXR Loader (`openxr_loader.dll`, version 1.0.22, all four games)
 
@@ -11,7 +11,7 @@ Source: https://github.com/KhronosGroup/OpenXR-SDK-Source
 
 You may replace this file with any newer official OpenXR loader build.
 
-## OpenXR headers (built into `xinput1_3.dll`, OpenXR SDK 1.1.63)
+## OpenXR headers (`openxr/` in each mod, built into its DLL, OpenXR SDK 1.1.63)
 
 Copyright 2017-2026 The Khronos Group Inc.
 SPDX-License-Identifier: Apache-2.0 OR MIT
@@ -65,6 +65,12 @@ CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE) EXCEED THE AMOUNT OF
 US$10.
 
 SDK: https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK
+
+## ReShade add-on API headers (`reshade_sdk/` in each mod)
+
+Copyright (C) 2021 Patrick Mours. SPDX-License-Identifier: BSD-3-Clause OR MIT.
+
+Source: https://github.com/crosire/reshade
 
 ## AMD FidelityFX RCAS (the sharpening pass in all four mods)
 

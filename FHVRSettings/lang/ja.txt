@@ -1,0 +1,1534 @@
+# GrayHorizon - 日本語 (ja)
+# Each English line is followed by its translation after "= ". Keep the % codes (%s, %d, %.1f ...) the same,
+# in the same order - or number them (%1$s, %2$d) to change the order. \n is a line break. Spaces at either end count.
+# An empty "= " line shows the English. Written in order by lang\extract_strings.py --merge (translations are kept).
+
+# --- Settings
+VR on / off
+= VR オン / オフ
+Recenter
+= 視点リセット
+Flat view on / off
+= フラット表示 オン / オフ
+Status window show / hide
+= ステータスウィンドウ 表示 / 非表示
+Seat forward 1 cm
+= シート 前 1 cm
+Seat back 1 cm
+= シート 後 1 cm
+Seat up 1 cm
+= シート 上 1 cm
+Seat down 1 cm
+= シート 下 1 cm
+Foveated rendering: next level
+= フォービエイテッドレンダリング：次のレベル
+Temporal anti-aliasing on / off
+= テンポラルアンチエイリアス オン / オフ
+Sharpening +0.1
+= シャープネス +0.1
+Sharpening -0.1
+= シャープネス -0.1
+HUD: speedometer on / off
+= HUD：スピードメーター オン / オフ
+HUD: hide all / show again
+= HUD：すべて隠す / 再表示
+HUD calibration on / off
+= HUD キャリブレーション オン / オフ
+HUD: save this layout as the default
+= HUD：このレイアウトをデフォルトとして保存
+Frame rate readout in the headset
+= ヘッドセット内のフレームレート表示
+Performance display in the headset
+= ヘッドセット内のパフォーマンス表示
+Capture (diagnostics)
+= キャプチャ（診断用）
+Screenshot (Pictures\\GrayHorizon)
+= スクリーンショット（ピクチャ\\GrayHorizon）
+Menu in the headset
+= ヘッドセット内メニュー
+Menu: up / down
+= メニュー：上 / 下
+Menu: down
+= メニュー：下
+Menu: left / right
+= メニュー：左 / 右
+Menu: right
+= メニュー：右
+Menu: enter / back
+= メニュー：決定 / 戻る
+Menu: back
+= メニュー：戻る
+Look up
+= 上を見る
+Look down
+= 下を見る
+Move left
+= 左へ移動
+Move right
+= 右へ移動
+Move up
+= 上へ移動
+Move down
+= 下へ移動
+Hide user interface
+= UI を隠す
+Reset cosmetic damage (photo mode)
+= 外観のダメージをリセット（フォトモード）
+Turbo / Stabilize (drone), Quickshot (photo mode)
+= ターボ / 安定化（ドローン）、クイックショット（フォトモード）
+Left Bumper
+= 左バンパー
+Right Bumper
+= 右バンパー
+Left Trigger
+= 左トリガー
+Right Trigger
+= 右トリガー
+View
+= ビュー
+Menu
+= メニュー
+Left Stick
+= 左スティック
+Right Stick
+= 右スティック
+D-pad Up
+= 方向パッド 上
+D-pad Down
+= 方向パッド 下
+D-pad Left
+= 方向パッド 左
+D-pad Right
+= 方向パッド 右
+Enable GrayHorizon
+= GrayHorizon を有効にする
+VR enabled on startup
+= 起動時に VR を有効にする
+Half rate
+= ハーフレート
+Frame generation
+= フレーム生成
+Open this window when the game starts
+= ゲーム起動時にこのウィンドウを開く
+Safe mode
+= セーフモード
+Allow OpenXR Toolkit
+= OpenXR Toolkit を許可
+ReShade effects in VR
+= VR での ReShade エフェクト
+Look for updates on GitHub
+= GitHub でアップデートを確認
+Use the wheel in the drone, photo mode and Forzavista
+= ドローン、フォトモード、Forzavista でハンドルを使う
+Added %s - Save to keep it.
+= %s を追加しました – 保存すると反映されます。
+Ultra Performance
+= ウルトラパフォーマンス
+Ultra Perf.
+= ウルトラパフォ.
+Performance
+= パフォーマンス
+Perf.
+= パフォ.
+Balanced
+= バランス
+Quality
+= クオリティ
+Ultra Quality
+= ウルトラクオリティ
+Ultra Q.
+= ウルトラQ
+native AA
+= ネイティブ AA
+System default
+= システムのデフォルト
+Start the game: it sets itself up for this headset, and learning mode starts as you drive.
+= ゲームを起動してください。このヘッドセット用に自動で設定され、走行中に学習モードが始まります。
+Learning mode starts by itself at the next game start. Or set the size manually with the slider.
+= 学習モードは次回のゲーム起動時に自動で始まります。またはスライダーでサイズを手動で設定してください。
+Learning mode finds the best size and render scale for your PC in 3 drives of 3 minutes.
+= 学習モードは 3 分間の走行を 3 回行い、PC に最適なサイズとレンダースケールを見つけます。
+Learning mode finds the best size for your PC in 3 drives of 3 minutes.
+= 学習モードは 3 分間の走行を 3 回行い、PC に最適なサイズを見つけます。
+ At half rate.
+=  （ハーフレート）
+Stop learning mode
+= 学習モードを停止
+Start learning mode
+= 学習モードを開始
+The game's own resolution (resolution=off in the ini).\nMove the slider to use a size of your own.
+= ゲーム本来の解像度（ini の resolution=off）。\nスライダーを動かすと独自のサイズを使用します。
+Run the game once: it sets itself up for this headset.
+= 一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+  (last used)
+=   （前回使用）
+Not seen yet: start the game in VR once
+= 未検出：一度 VR でゲームを起動してください
+Could not start %s (%d).
+= %s を起動できませんでした（%d）。
+Starting %s...
+= %s を起動中...
+FSR (as set in the ini - AMD's files are missing)
+= FSR（ini の設定 – AMD のファイルがありません）
+Run the game once first: it sets itself up for this headset.
+= まず一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+Not saved yet: the hotkey for "%s" is not understood (%s).
+= まだ保存されていません：「%s」のホットキーを認識できません（%s）。
+ If Windows Security blocked it: Ransomware protection > Controlled folder access > allow GrayHorizon Settings.exe, or check that the file is not read-only.
+=  Windows セキュリティがブロックした場合：ランサムウェア防止 > コントロールされたフォルダー アクセス > GrayHorizon Settings.exe を許可するか、ファイルが読み取り専用でないか確認してください。
+GrayHorizon Settings - not saved
+= GrayHorizon Settings – 保存されていません
+Nothing was changed.
+= 変更はありません。
+Saved.
+= 保存しました。
+The game is running: they apply the next time it starts.
+= ゲームが実行中です：変更は次回の起動時に反映されます。
+They apply the next time the game starts.
+= 変更は次回のゲーム起動時に反映されます。
+The language is saved. The game uses it the next time it starts.\n\nRestart GrayHorizon Settings now to show it here?
+= 言語を保存しました。ゲームでは次回の起動時から使われます。\n\nここに表示するため、今すぐ GrayHorizon Settings を再起動しますか？
+%s is not there yet - the mod writes it while the game runs.
+= %s はまだありません – ゲームの実行中に MOD が作成します。
+not seen in VR yet
+= VR でまだ検出されていません
+Full rate
+= フルレート
+frame generation
+= フレーム生成
+chosen by learning mode
+= 学習モードが選択
+none
+= なし
+The game has ended. This is the last status it sent.
+= ゲームは終了しました。これは最後に送信されたステータスです。
+The game is not running. These are your saved settings; the live status shows here while it runs.
+= ゲームは実行されていません。これは保存済みの設定です。実行中はここにライブステータスが表示されます。
+pairs/s
+= ペア/秒
+3 min ago
+= 3 分前
+now
+= 現在
+No status has arrived yet.
+= ステータスはまだ届いていません。
+HEADSET
+= ヘッドセット
+PICTURE
+= 映像
+VR & HEADSET
+= VRとヘッドセット
+PERFORMANCE
+= パフォーマンス
+VIDEO & OPTICS
+= ビデオと光学
+PANELS AND SEAT
+= パネルとシート
+Runtime
+= ランタイム
+Headset
+= ヘッドセット
+Headset id
+= ヘッドセットID
+Motion comp (OXRMC)
+= モーション補正 (OXRMC)
+Speed
+= 速度
+Last minute
+= 直近1分
+Summary
+= 概要
+Suggested
+= おすすめ
+Render
+= レンダー
+Detail distances
+= 詳細距離
+Picture trim
+= 画像トリミング
+Stable camera
+= 安定カメラ
+Anti-aliasing
+= アンチエイリアス
+Foveated rendering
+= フォービエイテッドレンダリング
+HUD elements
+= HUD要素
+Car
+= 車
+Seat offset
+= シートオフセット
+ON
+= オン
+off
+= オフ
+loaded
+= 読み込み済み
+not loaded
+= 未読み込み
+for this car
+= この車用
+default
+= デフォルト
+waiting for the game to load (VR starts a few seconds after)
+= ゲームの読み込みを待っています (VRは数秒後に開始)
+no headset found - playing on the monitor (VR key to retry)
+= ヘッドセットが見つかりません - モニターでプレイ中 (VRキーで再試行)
+FLAT VIEW (flat view key to return to 3D)
+= フラットビュー (フラットビューキーで3Dに戻る)
+Picture
+= 画質
+Options
+= オプション
+Hotkeys
+= ホットキー
+Status
+= ステータス
+Tools
+= ツール
+Gamepad
+= ゲームパッド
+Drone
+= ドローン
+Full
+= フル
+FSR (AMD, any DirectX 12 card)
+= FSR（AMD、DirectX 12 対応の全カード）
+VR runtime and language
+= VR ランタイムと言語
+Reset to defaults
+= デフォルトに戻す
+Restores selected items to default (a backup is saved automatically). **Please close the game before resetting.**
+= 選択した項目をデフォルトに戻します（バックアップは自動で保存されます）。**リセットする前にゲームを終了してください。**
+Settings and hotkeys
+= 設定とホットキー
+Seat positions
+= シート位置
+HUD layouts
+= HUD レイアウト
+Learned picture size (learning mode starts over)
+= 学習した画像サイズ（学習モードをやり直します）
+Open / close
+= 開く / 閉じる
+Up
+= 上
+Down
+= 下
+Left
+= 左
+Right
+= 右
+Enter
+= 決定
+Back
+= 戻る
+Hotkeys, while the game has focus
+= ホットキー（ゲームがアクティブなとき）
+Use wheel to control drone, Forzavista, and photo mode
+= ハンドルでドローン、Forzavista、フォトモードを操作する
+Gamepad emulation
+= ゲームパッドエミュレーション
+Open the performance summary
+= パフォーマンス概要を開く
+Learning mode is done: the size and render scale it found are your settings now.
+= 学習モードが完了しました：見つかったサイズとレンダースケールが現在の設定になりました。
+Stop learning mode? The size it is on now will be under manual control: change it with the slider.
+= 学習モードを停止しますか？現在のサイズは手動設定になります：スライダーで変更してください。
+Learning mode starts at the next game start. Skip it? The size shown will be under manual control: change it with the slider.
+= 学習モードは次回のゲーム起動時に始まります。スキップしますか？表示中のサイズは手動設定になります：スライダーで変更してください。
+Learning mode stopped: the size is now under manual control.
+= 学習モードを停止しました：サイズは手動設定になりました。
+Learning mode skipped: the size is now under manual control.
+= 学習モードをスキップしました：サイズは手動設定になりました。
+Automatic learning mode is an experimental feature. It makes an attempt to dial in your graphics settings for the best quality and performance. It is not perfect but will give you a good starting point. After it's done you can fine tune the settings.\n\nHalf rate learns its own size and render scale, kept separate from full rate. Once full rate has been learned, half rate starts from it and often needs only 2 drives.\n\nA couple of important things:\n\n•  Automatic learning does NOT change anti-aliasing. Ideally, use DLSS for Nvidia, and FSR for all other graphics cards. If you have a powerful GPU/CPU, you can try using TAA. Automatic learning will work with any setting.\n•  This does not change any graphics quality settings in the game itself. If you are unhappy with the results, bump down some of the graphics quality settings and try automatic learning again.\n\nTo use, drive 3 times for a minimum of 3 minutes each time. Ideally, drive in an area that puts more demands on the game, such as in a downtown area where many buildings and cars are present. You will be prompted when you can restart for the next drive. Each time your resolution and render scale (if using DLSS/FSR) will be changed for the next benchmark. On some occasions, a 4th, or even 5th drive may be needed to verify the results.\n\nDon't change the game's graphics quality settings until automatic learning is finished. When it is complete, your best size per eye, and render scale (if using DLSS/FSR) will be set for you. Afterwards, you can make manual adjustments to those if you would like.\n\nStart now?
+= 自動学習モードは試験的な機能です。画質とパフォーマンスが最適になるようにグラフィック設定を調整します。完璧ではありませんが、良い出発点になります。完了後に設定を微調整できます。\n\nハーフレートはフルレートとは別に、独自のサイズとレンダースケールを学習します。フルレートの学習が済んでいれば、ハーフレートはそこから始まり、多くの場合 2 回の走行で済みます。\n\n重要な点：\n\n•  自動学習はアンチエイリアスを変更しません。Nvidia では DLSS、それ以外のグラフィックカードでは FSR がおすすめです。高性能な GPU/CPU なら TAA も試せます。自動学習はどの設定でも動作します。\n•  ゲーム本体の画質設定は変更しません。結果に満足できない場合は、ゲームの画質設定をいくつか下げて、もう一度自動学習を行ってください。\n\n使い方：毎回 3 分以上、3 回走行してください。建物や車が多い市街地など、ゲームの負荷が高い場所を走るのが理想です。次の走行のために再起動できるタイミングはお知らせします。毎回、次の計測のために解像度とレンダースケール（DLSS/FSR 使用時）が変更されます。結果を確認するため、4 回目や 5 回目の走行が必要になることもあります。\n\n自動学習が終わるまで、ゲームの画質設定は変更しないでください。完了すると、片目あたりの最適なサイズとレンダースケール（DLSS/FSR 使用時）が設定されます。その後、必要に応じて手動で調整できます。\n\n今すぐ開始しますか？
+Save the changes first?
+= 先に変更を保存しますか？
+Showing the settings for %s.
+= %s の設定を表示しています。
+an earlier build
+= 以前のビルド
+GrayHorizon %s is available (this is %s).
+= GrayHorizon %s が利用できます（現在 %s）。
+GrayHorizon update
+= GrayHorizon アップデート
+What's new:
+= 新機能：
+Install it now? Your settings and HUD layout stay as they are.
+= 今すぐインストールしますか？設定と HUD レイアウトはそのまま残ります。
+GrayHorizon %s is installed. Start %s to use it.
+= GrayHorizon %s をインストールしました。%s を起動して使用してください。
+Installing with administrator rights ...
+= 管理者権限でインストール中 ...
+The update was not installed.
+= アップデートはインストールされませんでした。
+An update is being installed. Close anyway? (Nothing in the game folder changes until the download is complete.)
+= アップデートをインストール中です。それでも閉じますか？（ダウンロードが完了するまで、ゲームフォルダーは変更されません。）
+Some changes could not be saved (the line at the bottom says why). Close anyway?
+= 一部の変更を保存できませんでした（理由は下の行に表示されています）。それでも閉じますか？
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini.
+= このプログラムと同じ場所に VR MOD の設定ファイルが見つかりません。\n\nゲームのフォルダーの、xinput1_3.dll と gh4vr.ini、gh5vr.ini または gh6vr.ini と同じ場所に置いてください。
+The game is running: changes apply the next time it starts.
+= ゲームが実行中です：変更は次回の起動時に反映されます。
+Changes apply the next time the game starts.
+= 変更は次回のゲーム起動時に反映されます。
+  Run the game once: it sets itself up for this headset.
+=   一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+Learning: %d%%
+= 学習中：%d%%
+After trims the game renders %dx%d.
+= トリミング後、ゲームは %dx%d でレンダリングします。
+The game renders %dx%d.
+= ゲームは %dx%d でレンダリングします。
+After trims %dx%d. %s renders at %d%%: %dx%d.
+= トリミング後 %dx%d。%s は %d%% でレンダリング: %dx%d。
+%s renders at %d%%: %dx%d.
+= %s は %d%% でレンダリング：%dx%d。
+%s (not installed - system default is used)
+= %s（未インストール – システムのデフォルトを使用）
+Learning mode: drive %s of %s. Just drive - pause when it asks.
+= 学習モード：走行 %s / %s。そのまま走行し、指示が出たらポーズしてください。
+Learned in %s drives: %dx%d at %d%%. Render scale mattered %s%%, picture size %s%%.
+= %s 回の走行で学習：%dx%d、%d%%。レンダースケールの影響 %s%%、画像サイズの影響 %s%%。
+Learned in %s drives: %dx%d.
+= %s 回の走行で学習：%dx%d。
+%dx%d per eye.
+= 片目あたり %dx%d。
+%dx%d per eye, full resolution
+= 片目あたり %dx%d、フル解像度
+%dx%d per eye, %d%% of full resolution (supersampled)
+= 片目あたり %dx%d、フル解像度の %d%%（スーパーサンプリング）
+%dx%d per eye, %d%% of full resolution
+= 片目あたり %dx%d、フル解像度の %d%%
+The hotkey for "%s" is not understood:\n\n    %s\n\nWrite it like F6 or Ctrl+Shift+F6, or press a joystick button while the box has the focus. Several are separated by commas; "none" means no key.
+= 「%s」のホットキーを認識できません：\n\n    %s\n\nF6 や Ctrl+Shift+F6 のように書くか、欄を選択した状態でジョイスティックのボタンを押してください。複数の場合はカンマで区切ります。"none" はキーなしを意味します。
+Could not write %d setting(s) to %s - %s(error %lu).%s
+= %d 件の設定を %s に書き込めませんでした – %s（エラー %lu）。%s
+Saved %d setting(s) to %s. %s
+= %d 件の設定を %s に保存しました。%s
+field of view %s deg
+= 視野角 %s 度
+Launch %s
+= %s を起動
+Update to %s ...
+= %s にアップデート ...
+Close %s first: the game holds the mod's files while it runs.\n\nThe Update button stays here.
+= 先に %s を終了してください：ゲームの実行中は MOD のファイルが使用中です。\n\nアップデートボタンはここに残ります。
+GrayHorizon %s for %s is available (you have %s).
+= %2$s 用の GrayHorizon %1$s が利用できます（現在 %3$s）。
+GrayHorizon %s is installed.\n\nGrayHorizon Settings was updated too: it restarts now.
+= GrayHorizon %s をインストールしました。\n\nGrayHorizon Settings も更新されたため、今から再起動します。
+Windows did not allow changes in the game folder:\n%s\n\nInstall with administrator rights?
+= Windows によりゲームフォルダーの変更が許可されませんでした：\n%s\n\n管理者権限でインストールしますか？
+The update was not installed:\n\n%s
+= アップデートはインストールされませんでした：\n\n%s
+GrayHorizon VR for %s
+= GrayHorizon VR（%s）
+Headset profile
+= ヘッドセットプロファイル
+Profile name
+= プロファイル名
+Each headset keeps its own size, render scale, foveated rendering and trim.
+= ヘッドセットごとに、サイズ、レンダースケール、フォービエイテッドレンダリング、トリミングが保存されます。
+Size per eye
+= 片目あたりのサイズ
+DLSS and FSR render smaller and rebuild the full size: the fastest sharp picture. TAA smooths edges at the full size.
+= DLSS と FSR は小さくレンダリングしてフルサイズに再構成します：最速でシャープな画像です。TAA はフルサイズのままエッジを滑らかにします。
+Render scale
+= レンダースケール
+How much of each eye's size the game renders before DLSS or FSR rebuilds it: lower is faster, higher is sharper. 100% is DLAA (anti-aliasing only).
+= DLSS または FSR が再構成する前に、ゲームが片目のサイズのどれだけをレンダリングするか：低いほど速く、高いほどシャープです。100% は DLAA（アンチエイリアスのみ）です。
+Coarser shading toward the edges of the view.
+= 視野の端に向かってシェーディングを粗くします。
+Frame rate
+= フレームレート
+Half rate: renders at half the headset's refresh rate. Frame generation: DLSS or FSR highly recommended. The mod generates its own frames between the game's for smoother performance. Please note that windshield and window effects may be stretched and tags may flicker. Disable damage under difficulty settings for best results.
+= ハーフレート：ヘッドセットのリフレッシュレートの半分でレンダリングします。フレーム生成：DLSS または FSR を強くおすすめします。MOD がゲームのフレームの間に独自のフレームを生成し、動きを滑らかにします。フロントガラスや窓の効果が引き伸ばされたり、ネームタグがちらついたりすることがあります。最良の結果を得るには、難易度設定でダメージをオフにしてください。
+Big performance gain:
+= パフォーマンスが大きく向上：
+Trim top / bottom (%)
+= トリミング 上 / 下 (%)
+Trim inner / outer (%)
+= トリミング 内側 / 外側 (%)
+Some headsets do not show the whole picture the game draws. Increase until a black bar just appears at the top or bottom of your view, then back off slightly. Inner / outer do the same at the sides of each eye: inner is the side next to the nose, outer the side toward the ear. If using learning mode, restart it after final adjustments.
+= ヘッドセットによっては、ゲームが描画する画像の全体が見えません。視界の上下に黒い帯がちょうど見え始めるまで値を上げ、少し戻してください。内側 / 外側は、各目の左右で同じことを行います：内側は鼻側、外側は耳側です。学習モードを使う場合は、最終調整の後でやり直してください。
+Looking for graphics, resolution, or frame rate settings?
+= グラフィック、解像度、フレームレートの設定をお探しですか？
+Open the in-headset menu while playing to adjust them live (saved per headset).
+= プレイ中にヘッドセット内メニューを開くと、その場で調整できます（ヘッドセットごとに保存）。
+VR runtime
+= VR ランタイム
+Overrides your Windows active OpenXR runtime for this game only. Leave on **System default** to use your headset software's setting.
+= このゲームに限り、Windows で有効な OpenXR ランタイムを上書きします。ヘッドセットのソフトウェアの設定を使うには **システムのデフォルト** のままにしてください。
+Language
+= 言語
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\n**Note:** Open / close works anytime. All other controls only activate while the VR menu is open—otherwise, they pass straight through to the game.
+= + Add（または既存の割り当て）をクリックしてから、キーボードのキー（Ctrl、Shift、Alt との組み合わせも可）か、ハンドルやゲームパッドのボタンを押してください。**X** をクリックすると、キャンセルまたは割り当ての削除ができます。\n\n**注意：** 開く / 閉じるはいつでも使えます。それ以外の操作は VR メニューを開いている間だけ動作し、閉じている間はそのままゲームに送られます。
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\nInputs used here are blocked from reaching the game to prevent accidental in-game actions.
+= + Add（または既存の割り当て）をクリックしてから、キーボードのキー（Ctrl、Shift、Alt との組み合わせも可）か、ハンドルやゲームパッドのボタンを押してください。**X** をクリックすると、キャンセルまたは割り当ての削除ができます。\n\nゲーム内での誤操作を防ぐため、ここで使う入力はゲームには送られません。
+Use your steering wheel to control movement. Accel/Brake move forward/reverse and steering controls rotation. Map additional controls below. Any button mapped in this tab will override any other setting while these modes are active.
+= ハンドルで移動を操作します。アクセル/ブレーキで前進/後退、ステアリングで回転します。追加の操作は下で割り当ててください。これらのモードが有効な間は、このタブで割り当てたボタンが他のすべての設定より優先されます。
+Buttons can be mapped to an emulated Xbox 360 controller, replacing their normal input with the chosen Xbox 360 button. While in drone or menu mode, mappings from the Drone or Menu tabs override these bindings.
+= ボタンをエミュレートされた Xbox 360 コントローラーに割り当てると、通常の入力の代わりに選んだ Xbox 360 のボタンとして扱われます。ドローンモードやメニューモードでは、ドローンタブとメニュータブの割り当てがこれより優先されます。
+Automatic
+= 自動
+Manual
+= 手動
+Use the game's own settings
+= ゲーム本体の設定を使用
+DLSS (NVIDIA RTX cards)
+= DLSS（NVIDIA RTX カード）
+TAA
+= TAA
+None
+= なし
+Off
+= オフ
+Canted
+= 傾斜
+Automatic (Windows language)
+= 自動（Windows の言語）
+Set up ReShade...
+= ReShade を設定...
+Reset to defaults...
+= デフォルトに戻す...
+Restore a backup...
+= バックアップを復元...
+This copy of GrayHorizon Settings does not carry the default settings for this game.
+= この GrayHorizon Settings には、このゲームのデフォルト設定が含まれていません。
+Tick what to reset first.
+= 先にリセットする項目にチェックを入れてください。
+the settings and hotkeys
+= 設定とホットキー
+the seat positions
+= シート位置
+the HUD layouts
+= HUD レイアウト
+the learned picture size (learning mode starts over)
+= 学習した画像サイズ（学習モードをやり直します）
+Put these back to how a new install has them?
+= これらを新規インストール時の状態に戻しますか？
+before the update's setup
+= アップデート後のセットアップ前
+before a restore
+= 復元前
+before a reset to defaults
+= デフォルトに戻す前
+Restore a backup
+= バックアップを復元
+There are no backups yet. Reset to defaults makes one, and so does running setup again after an update.
+= バックアップはまだありません。デフォルトに戻すとバックアップが作られます。アップデート後にセットアップをやり直したときも同様です。
+Could not create the backup folder %s - nothing was changed.
+= バックアップフォルダー %s を作成できませんでした – 何も変更されていません。
+Could not back up %s - nothing was changed.
+= %s をバックアップできませんでした – 何も変更されていません。
+Could not write %s - the backup is in %s
+= %s を書き込めませんでした – バックアップは %s にあります
+Close %s first: the mod reads these files when the game starts and writes some of them while it runs.
+= 先に %s を終了してください：MOD はゲーム起動時にこれらのファイルを読み込み、実行中に一部を書き込みます。
+Your current files are copied into "%s" in %s first.
+= 現在のファイルは先に「%s」（%s 内）へコピーされます。
+Done. The old files are in\n%s\n\nGrayHorizon Settings opens again with the new values.
+= 完了しました。古いファイルは次の場所にあります：\n%s\n\nGrayHorizon Settings を新しい値で開き直します。
+Put back the settings saved %s?
+= %s に保存した設定に戻しますか？
+Could not write %s - the files from before are in %s
+= %s を書き込めませんでした – 以前のファイルは %s にあります
+Done. The files from before the restore are in\n%s\n\nGrayHorizon Settings opens again with the restored values.
+= 完了しました。復元前のファイルは次の場所にあります：\n%s\n\nGrayHorizon Settings を復元した値で開き直します。
+Unpacking ...
+= 展開中 ...
+Installing ...
+= インストール中 ...
+Downloading the update (%s MB) ...
+= アップデートをダウンロード中（%s MB）...
+Downloading %s (%s of %s, %s MB) ...
+= %s をダウンロード中（%s / %s、%s MB）...
+%s is not there yet.
+= %s はまだありません。
+The picture of this window could not be made.
+= このウィンドウの画像を作成できませんでした。
+The picture of this window could not be saved.
+= このウィンドウの画像を保存できませんでした。
+Picture saved: %s
+= 画像を保存しました: %s
+No status has arrived yet: the game sends it while it runs.
+= まだステータスが届いていません。ゲームの実行中に送られます。
+The status could not be copied.
+= ステータスをコピーできませんでした。
+The live status is copied: paste it into a message or a GitHub issue.
+= ライブステータスをコピーしました。メッセージや GitHub の Issue に貼り付けてください。
+Make the package
+= パッケージを作成
+Zip up GrayHorizon's settings and logs for a bug report?
+= バグ報告用に GrayHorizon の設定とログを zip にまとめますか?
+The package holds the settings, the logs of this game session and the three before it, the performance summary, the live status, a picture of this window, and a list of your PC's parts, VR runtime, game folder files and recent game crashes.\n\nYour Windows user folder and PC name are blanked out. Nothing is sent anywhere: the zip goes on your desktop, ready to attach to a GitHub issue.
+= パッケージには、設定、今回と直前 3 回のゲームセッションのログ、パフォーマンス概要、ライブステータス、このウィンドウの画像、そして PC のパーツ、VR ランタイム、ゲームフォルダのファイル、最近のゲームのクラッシュの一覧が含まれます。\n\nWindows のユーザーフォルダと PC 名は伏せられます。どこにも送信されません。zip はデスクトップに保存され、そのまま GitHub の Issue に添付できます。
+Making the support package...
+= サポートパッケージを作成中...
+The support package could not be saved.
+= サポートパッケージを保存できませんでした。
+Support package saved (%.1f MB): %s
+= サポートパッケージを保存しました (%.1f MB): %s
+Files
+= ファイル
+The settings file, the mod's log and its performance summary open in Notepad.
+= 設定ファイル、Mod のログ、パフォーマンス概要をメモ帳で開きます。
+Open the settings file
+= 設定ファイルを開く
+Open the log
+= ログを開く
+Folders
+= フォルダ
+Open the game folder (settings and logs)
+= ゲームフォルダを開く (設定とログ)
+Open the folder with the settings and logs
+= 設定とログのフォルダを開く
+Open the game folder
+= ゲームフォルダを開く
+Open the screenshots folder
+= スクリーンショットフォルダを開く
+Help
+= ヘルプ
+For a GitHub issue: the support package is one zip on the desktop with the settings, the logs, the live status and a picture of this window. Your Windows user name and PC name are blanked out. Nothing is sent anywhere.
+= GitHub の Issue 用: サポートパッケージは、設定、ログ、ライブステータス、このウィンドウの画像をまとめたデスクトップ上の zip です。Windows のユーザー名と PC 名は伏せられます。どこにも送信されません。
+Copy the live status
+= ライブステータスをコピー
+Save a picture of this window
+= このウィンドウの画像を保存
+Make a support package...
+= サポートパッケージを作成...
+Disables custom shaders and extra hooks to troubleshoot crashes
+= クラッシュの切り分けのため、独自シェーダーと追加フックを無効にします
+GrayHorizon support package, %04u-%02u-%02u %02u:%02u\n\n
+= 
+Game:                %s%s\n
+= 
+GrayHorizon:         %s\n
+= 
+GrayHorizon Settings %s\n
+= 
+Game exe:            %s\n
+= 
+Install:             %s\n
+= 
+Windows:             %s %s, build %s.%s\n
+= 
+Memory:              %.1f GB (%.1f GB free)\n
+= 
+%s, %.1f GB, driver %s
+= 
+\nCrashes of %s in the last 14 days (Windows event log):\n
+= 
+Add the newest headset screenshot (%s, %.1f MB)
+= 最新のヘッドセットのスクリーンショットを追加 (%s, %.1f MB)
+
+# --- FH3 Settings
+Start FH3 Data Out with the game
+= ゲームと一緒に FH3 Data Out を起動
+Start the game with the Start button: it sets itself up for this headset, and learning mode starts as you drive.
+= 「開始」ボタンでゲームを起動してください。このヘッドセット用に自動で設定され、走行中に学習モードが始まります。
+Start the game once with the Start button: it sets itself up for this headset.
+= 「起動」ボタンで一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+Start the game once with the Start button first: it sets itself up for this headset.
+= まず「起動」ボタンで一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+Saved - but OpenXR Toolkit's own settings could not be opened to FH3 from here: close the game and save again with GrayHorizon Settings started on its own.
+= 保存しました – ただし OpenXR Toolkit の設定をここから FH3 に開放できませんでした：ゲームを終了し、GrayHorizon Settings を単独で起動してもう一度保存してください。
+Giving Store apps read access to SteamVR's folder - this takes a little while ...
+= Store アプリに SteamVR フォルダーの読み取りアクセスを付与しています – 少し時間がかかります ...
+FH3 Data Out wasn't started: FH3DataOut.exe isn't beside GrayHorizon Settings (it comes with the GrayHorizon FH3 download).
+= FH3 Data Out は起動しませんでした：FH3DataOut.exe が GrayHorizon Settings と同じ場所にありません（GrayHorizon FH3 のダウンロードに含まれています）。
+Forza Horizon 3 now starts from GrayHorizon Settings (the "Start Forza Horizon 3" button), so OpenXR Toolkit and FH3 Data Out can work.\n\nPut a "GrayHorizon FH3" shortcut on the desktop that starts FH3 this way?
+= OpenXR Toolkit と FH3 Data Out が動作するよう、Forza Horizon 3 は GrayHorizon Settings（「Forza Horizon 3 を起動」ボタン）から起動するようになりました。\n\nこの方法で FH3 を起動する「GrayHorizon FH3」ショートカットをデスクトップに作成しますか？
+Starts Forza Horizon 3 with GrayHorizon VR
+= GrayHorizon VR で Forza Horizon 3 を起動します
+The "GrayHorizon FH3" shortcut is on the desktop.
+= 「GrayHorizon FH3」ショートカットをデスクトップに作成しました。
+Couldn't make the desktop shortcut.
+= デスクトップのショートカットを作成できませんでした。
+Not found beside GrayHorizon Settings
+= GrayHorizon Settings と同じ場所に見つかりません
+Not saved yet: FH3 Data Out "%s" is not a destination (address:port).
+= まだ保存されていません：FH3 Data Out の「%s」は送信先（アドレス:ポート）ではありません。
+Not saved yet: FH3 Data Out packets per second is 1 to 1000.
+= まだ保存されていません：FH3 Data Out の毎秒パケット数は 1～1000 です。
+FH3 Data Out: packets per second is 1 to 1000 (60 is the games' own rate).
+= FH3 Data Out：毎秒のパケット数は 1～1000 です（60 がゲーム本来のレートです）。
+Data Out
+= Data Out
+FH3 Data Out: telemetry for motion rigs, bass shakers and dashboards
+= FH3 Data Out：モーションリグ、バスシェイカー、ダッシュボード用のテレメトリ
+Launch Forza Horizon 3
+= Forza Horizon 3 を起動
+Forza Horizon 3 is running already.
+= Forza Horizon 3 はすでに実行中です。
+Couldn't start %s (Windows error %lu).
+= %s を起動できませんでした（Windows エラー %lu）。
+Windows couldn't start Forza Horizon 3 - gh3start.log beside gh3vr.log has the details.
+= Windows が Forza Horizon 3 を起動できませんでした – 詳細は gh3vr.log と同じ場所の gh3start.log を参照してください。
+Starting Forza Horizon 3 with GrayHorizon ...
+= GrayHorizon で Forza Horizon 3 を起動中 ...
+Windows would not open it from here (the game's sandbox). The files are in the folder FH3 keeps them in: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+= ここ（ゲームのサンドボックス内）からは Windows が開けませんでした。ファイルは FH3 の保存フォルダーにあります：%LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+FH3 Data Out: FH3DataOut.exe isn't beside GrayHorizon Settings - it comes with the GrayHorizon FH3 download.
+= FH3 Data Out：FH3DataOut.exe が GrayHorizon Settings と同じ場所にありません – GrayHorizon FH3 のダウンロードに含まれています。
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini\n(Forza Horizon 3: beside forza_x64_release_final.exe with the mod installed, or beside GrayHorizon FH3.exe).
+= このプログラムと同じ場所に VR MOD の設定ファイルが見つかりません。\n\nゲームのフォルダーの、xinput1_3.dll と gh4vr.ini、gh5vr.ini または gh6vr.ini と同じ場所に置いてください\n（Forza Horizon 3：MOD をインストールした forza_x64_release_final.exe、または GrayHorizon FH3.exe と同じ場所）。
+  Start the game once with the Start button: it sets itself up for this headset.
+=   「起動」ボタンで一度ゲームを起動してください：このヘッドセット用に自動で設定されます。
+SteamVR can't read its own files from inside Forza Horizon 3 on this PC, so the headset would show only the HUD panels and no 3D view.\n\nGrayHorizon Settings can fix that by giving Store apps (FH3 is one) read access to the SteamVR folder:\n%s\n\nNothing else is changed. Windows asks for administrator rights. Fix it now?
+= この PC では SteamVR が Forza Horizon 3 の中から自身のファイルを読み取れないため、ヘッドセットには HUD パネルだけが表示され、3D 映像は表示されません。\n\nGrayHorizon Settings は、Store アプリ（FH3 もその一つ）に次の SteamVR フォルダーの読み取りアクセスを付与して、これを解決できます：\n%s\n\nほかには何も変更しません。Windows が管理者権限を求めます。今すぐ解決しますか？
+The SteamVR folder's permissions could not be changed:\n%s\n\ngh3start.log beside gh3vr.log has the details.
+= SteamVR フォルダーのアクセス許可を変更できませんでした：\n%s\n\n詳細は gh3vr.log と同じ場所の gh3start.log を参照してください。
+FH3 Data Out: "%s" is not a destination.\n\nWrite it as address:port, for example 127.0.0.1:8888 (this PC) or 192.168.1.20:20777.
+= FH3 Data Out：「%s」は送信先として認識できません。\n\nアドレス:ポートの形式で書いてください。例：127.0.0.1:8888（この PC）または 192.168.1.20:20777。
+%s is missing from this folder, so Forza Horizon 3 can't start with the mod. Starting the game from the Windows Start menu runs it without the mod.\n\nWindows Security or another antivirus most likely removed it. That is a false alarm: the file is part of GrayHorizon.\n\nTo get it back, open Windows Security > Virus & threat protection > Protection history, pick the entry for %s and choose Allow or Restore. Or allow it there and unzip GrayHorizon-FH3.zip into this folder again.\n\nOpen Windows Security now?
+= このフォルダーに %s がないため、Forza Horizon 3 を MOD 付きで起動できません。Windows のスタートメニューからゲームを起動すると、MOD なしで実行されます。\n\nWindows セキュリティまたは他のウイルス対策ソフトが削除した可能性が高いです。これは誤検知です：このファイルは GrayHorizon の一部です。\n\n元に戻すには、Windows セキュリティ > ウイルスと脅威の防止 > 保護の履歴 を開き、%s の項目を選んで「許可」または「復元」を選んでください。または、そこで許可してから GrayHorizon-FH3.zip をもう一度このフォルダーに展開してください。\n\n今すぐ Windows セキュリティを開きますか？
+%s is missing from this folder - press Start for help.
+= このフォルダーに %s がありません – ヘルプは「起動」を押してください。
+Looking for graphics, resolution, or frame rate settings? Open the in-headset menu while playing to adjust them live (saved per headset).
+= グラフィック、解像度、フレームレートの設定をお探しですか？ プレイ中にヘッドセット内メニューを開くと、その場で調整できます（ヘッドセットごとに保存）。
+Forza Horizon 3 runs in the Microsoft Store app sandbox, where only SteamVR works. GrayHorizon uses SteamVR for this game even when another runtime is the Windows default.
+= Forza Horizon 3 は Microsoft Store アプリのサンドボックス内で動作し、そこでは SteamVR しか使えません。Windows のデフォルトが別のランタイムでも、このゲームでは GrayHorizon は SteamVR を使用します。
+Forza Horizon 3 never got the Data Out option of the later games. FH3 Data Out (included) sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. Ticked, it starts minimized with FH3 when FH3 is started from here, and closes with it.
+= Forza Horizon 3 には、後のシリーズにある Data Out オプションがありません。FH3 Data Out（同梱）は、SimHub、FlyPT Mover、DR Sim Manager などのために、ゲームの外から同じパケットを送信します。チェックすると、ここから FH3 を起動したときに最小化して一緒に起動し、FH3 と一緒に終了します。
+Program
+= プログラム
+Send to
+= 送信先
+Address:port, up to three. 127.0.0.1 is this PC: SimHub listens on 127.0.0.1:8888 unless set otherwise; use the port each program is set to for Forza Horizon. Leave a box empty for none.
+= アドレス:ポート（3 つまで）。127.0.0.1 はこの PC です：SimHub は特に設定しなければ 127.0.0.1:8888 で待ち受けます。各プログラムで Forza Horizon 用に設定したポートを使ってください。不要な欄は空のままにします。
+Packets per second
+= 毎秒のパケット数
+These are kept in FH3DataOut.ini beside FH3DataOut.exe: running FH3 Data Out on its own, you can edit that file instead. Changes apply the next time FH3 Data Out starts.
+= これらは FH3DataOut.exe と同じ場所の FH3DataOut.ini に保存されます：FH3 Data Out を単独で使う場合は、代わりにそのファイルを編集できます。変更は次回 FH3 Data Out の起動時に反映されます。
+SteamVR (always, for Forza Horizon 3)
+= SteamVR（Forza Horizon 3 では常に）
+SteamVR - NOT INSTALLED: install SteamVR from Steam
+= SteamVR – 未インストール：Steam から SteamVR をインストールしてください
+(60 is the games' own rate)
+= （60 がゲーム本来のレート）
+Feed OpenXR-MotionCompensation in VR (motion compensation inside FH3's sandbox)
+= VR で OpenXR-MotionCompensation にデータを送る（FH3 のサンドボックス内でのモーション補正）
+Live readout in its window
+= ウィンドウにライブ表示
+Precise packet timing (a 1 ms system timer)
+= 正確なパケットタイミング（1 ms のシステムタイマー）
+
+# --- FH6 mod (headset menu and messages)
+Deleted (it is in the Recycle Bin)
+= 削除しました（ごみ箱にあります）
+Could not delete it (see the log)
+= 削除できませんでした（ログを参照）
+%d of %d:  %s  %s\nLeft / right: next  -  Enter twice: delete  -  Back: all screenshots
+= %d / %d：  %s  %s\n左 / 右：次へ  -  決定を 2 回：削除  -  戻る：すべてのスクリーンショット
+3D screenshot could not be read
+= 3D スクリーンショットを読み込めませんでした
+3D photos: the headset would not take a picture this size
+= 3D 写真：ヘッドセットがこのサイズの画像を受け付けません
+3D screenshots
+= 3D スクリーンショット
+%d of %d
+= %d / %d
+Looking for 3D screenshots...
+= 3D スクリーンショットを探しています...
+No 3D screenshots yet
+= 3D スクリーンショットはまだありません
+Take one with the screenshot key, or with Take a 3D screenshot on this page.
+= スクリーンショットキーか、このページの「3D スクリーンショットを撮る」で撮影できます。
+Arrows: choose
+= 矢印：選択
+Enter: view in 3D
+= 決定：3D で見る
+Back: close
+= 戻る：閉じる
+on
+= オン
+ - Update Available
+=  – アップデートあり
+Enter again to reset
+= もう一度決定でリセット
+Enter again to restore
+= もう一度決定で復元
+none saved
+= 保存なし
+not available
+= 利用不可
+arrows move it
+= 矢印で移動
+<  nearer / farther  >
+= <  近く / 遠く  >
+<  smaller / larger  >
+= <  小さく / 大きく  >
+always solid
+= 常に不透明
+arrows resize it
+= 矢印でサイズ変更
+needs DLSS or FSR
+= DLSS か FSR が必要
+applying...
+= 適用中...
+not measured yet
+= 未計測
+active  ›
+= 実行中  ›
+recommended
+= おすすめ
+in use
+= 使用中
+Enter: use
+= 決定：使用
+no car yet
+= 車がまだありません
+Video: Trim
+= ビデオ：トリミング
+This version can get more out of your PC than the one you set up with, so we suggest running setup again:
+= このバージョンは、セットアップしたときのバージョンより PC の性能を引き出せます。もう一度セットアップすることをおすすめします：
+**Trim**, **upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **トリミング**、**アップスケーラー**、**フォービエイテッドレンダリング**、そして MOD が自動調整するための短いテスト走行。
+**Trim**, **upscaler**, then a short test drive so the mod can tune itself.
+= **トリミング**、**アップスケーラー**、そして MOD が自動調整するための短いテスト走行。
+**Upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **アップスケーラー**、**フォービエイテッドレンダリング**、そして MOD が自動調整するための短いテスト走行。
+**Upscaler**, then a short test drive so the mod can tune itself.
+= **アップスケーラー**、そして MOD が自動調整するための短いテスト走行。
+Your current settings are saved first. If you liked them better, put them back any time under **System > Restore settings from before the update**.
+= 今の設定は先に保存されます。前の方がよければ、いつでも **システム > アップデート前の設定に戻す** で戻せます。
+Welcome to GrayHorizon!
+= GrayHorizon へようこそ！
+We detected a new headset. Four quick steps will dial in the sharpest picture your PC can smoothly run:
+= 新しいヘッドセットを検出しました。4 つの簡単なステップで、PC がなめらかに動かせる一番くっきりした映像に合わせます：
+We detected a new headset. Three quick steps will dial in the sharpest picture your PC can smoothly run:
+= 新しいヘッドセットを検出しました。3 つの簡単なステップで、PC がなめらかに動かせる一番くっきりした映像に合わせます：
+We detected a new headset. Two quick steps will dial in the sharpest picture your PC can smoothly run:
+= 新しいヘッドセットを検出しました。2 つの簡単なステップで、PC がなめらかに動かせる一番くっきりした映像に合わせます：
+**Trim the hidden** edges of the screen
+= 画面の **見えない端をトリミング**
+**Pick an upscaler** for your graphics card
+= グラフィックカードに合った **アップスケーラーを選ぶ**
+**Pick foveated rendering**: less detail at the edges, more speed
+= **フォービエイテッドレンダリングを選ぶ**：周辺の描写を抑えて速く
+Take a short test drive so the mod can tune itself
+= MOD が自動調整するために短いテスト走行をする
+Your headset lenses hide the very edges of the screen, so there's no reason to render them. Every percent you trim is free performance.
+= ヘッドセットのレンズで画面のいちばん端は見えないので、そこを描画する必要はありません。トリミングした分だけ、そのままパフォーマンスが上がります。
+Look straight ahead—the **yellow border** shows what gets cut. Raise **Top** until the yellow just enters your view, then back it off one step. Repeat for **Bottom**, **Nose side**, and **Outer side**.
+= まっすぐ前を見てください。**黄色い枠** がカットされる部分です。黄色がちょうど視界に入るまで **上** を上げ、そこから 1 段階戻します。**下**、**鼻側**、**外側** も同じようにします。
+Rendering at a smaller size and upscaling gives you a sharper image at a smoother frame rate.
+= 小さいサイズで描画してアップスケールすると、よりなめらかなフレームレートで、よりくっきりした映像になります。
+•  **DLSS**: Best quality on NVIDIA RTX cards
+= •  **DLSS**：NVIDIA RTX カードで最高の画質
+•  **FSR**: Works well on any graphics card
+= •  **FSR**：どのグラフィックカードでもよく動きます
+•  **Off**: Native resolution (needs a very fast GPU; unlocks TAA anti-aliasing below)
+= •  **オフ**：ネイティブ解像度（とても速い GPU が必要。下の TAA アンチエイリアスが使えるようになります）
+Changes apply right away, so the view may hitch for a moment.
+= 変更はすぐに反映されるので、映像が一瞬カクつくことがあります。
+Renders the edges of each eye's view at lower resolution—where lens blur is already strongest—and puts the saved GPU power toward sharper visuals.
+= 各目の視界の周辺部を低い解像度で描画します（もともとレンズのぼやけがいちばん強い部分です）。浮いた GPU パワーは、よりくっきりした映像に回されます。
+•  **Off**: Full detail across the whole view
+= •  **オフ**：視界全体をフル描写
+•  **Quality**: Full detail out to 40° from center (recommended)
+= •  **クオリティ**：中心から 40° までフル描写（おすすめ）
+•  **Balanced**: Full detail out to 30° from center
+= •  **バランス**：中心から 30° までフル描写
+•  **Performance**: Full detail out to 22° from center; fastest frame rates
+= •  **パフォーマンス**：中心から 22° までフル描写、フレームレートがいちばん高い
+Cycle through the options while glancing toward the edges, and pick the lowest setting that still looks sharp. Learning Mode will calibrate the image to match.
+= 周辺に目を向けながらオプションを切り替えて、まだシャープに見えるいちばん低い設定を選んでください。学習モードがそれに合わせて映像を調整します。
+Just drive as you normally would. GrayHorizon will test a few resolutions—plus full frame rate vs. half rate with frame generation—for about 3 minutes each, then keep the best match for your PC.
+= いつもどおりに走るだけです。GrayHorizon がいくつかの解像度を（フルレートと、フレーム生成付きハーフレートの比較も）それぞれ約 3 分ずつテストし、PC に一番合うものを残します。
+Expect the sharpness to shift between drives while it tests. You can tweak anything later under **Graphics** or **System > Learning mode**.
+= テスト中は走行ごとにシャープさが変わることがあります。あとで **グラフィック** や **システム > 学習モード** からいつでも調整できます。
+Learning mode is done!
+= 学習モードが完了しました！
+Changes take effect the next time you pause, and you can switch anytime under System > Learning mode.
+= 変更は次にポーズしたときに反映されます。システム > 学習モード でいつでも切り替えられます。
+Your PC can run the game two ways. Both are ready — pick whichever looks and feels better to you:
+= この PC では 2 つの方法でゲームを動かせます。どちらも準備できています。見た目と感覚が好きな方を選んでください：
+**SMOOTH (Full Rate):** The game draws every frame. Motion feels the most natural, though the image is a bit softer.
+= **なめらか（フルレート）：** ゲームがすべてのフレームを描画します。動きが一番自然ですが、映像は少しやわらかくなります。
+**SHARP (Half Rate + Frame Gen):** The game draws every other frame and GrayHorizon generates the ones in between. You get a much sharper image, though fast-moving objects, road markers, and windshield cracks can shimmer or pulse. (Tip: Turn vehicle damage off in the game's Difficulty settings to prevent windshield cracks.)
+= **くっきり（ハーフレート + フレーム生成）：** ゲームは 1 フレームおきに描画し、その間のフレームを GrayHorizon が作ります。映像はずっとくっきりしますが、速く動く物、路面の標示、フロントガラスのひびがちらついたり脈打ったりすることがあります。（ヒント：ゲームの難易度設定で車両ダメージをオフにすると、フロントガラスのひびが出なくなります。）
+We picked **Sharp** for you: on your PC, Smooth needs a much softer picture.
+= **くっきり** を選びました：この PC では、なめらかにするには映像をかなりやわらかくする必要があります。
+We picked **Smooth** for you.
+= **なめらか** を選びました。
+Your PC is set up for the best picture it can run smoothly (half rate + frame generation).
+= この PC は、なめらかに動かせる一番の映像に設定されました（ハーフレート + フレーム生成）。
+Your PC is set up for the best picture it can run smoothly.
+= この PC は、なめらかに動かせる一番の映像に設定されました。
+Setup
+= セットアップ
+Reset
+= リセット
+Displays
+= 表示
+Cockpit
+= コックピット
+Adjust HUD
+= HUD を調整
+Graphics
+= グラフィック
+System
+= システム
+Learning mode: set these first, then start
+= 学習モード：先にこれらを設定してから開始
+Arrows: move  -  Enter or Back: done
+= 矢印：移動  -  決定 / 戻る：完了
+Up / down: category  -  Enter or right: open  -  Back: close
+= 上 / 下：カテゴリー  -  決定 / 右：開く  -  戻る：閉じる
+Left / right: change
+= 左 / 右：変更
+Enter: select
+= 決定：選択
+Enter: open
+= 決定：開く
+Enter or left / right: switch
+= 決定 / 左 / 右：切り替え
+Up / down: choose
+= 上 / 下：選択
+Back: categories
+= 戻る：カテゴリー
+Back: back
+= 戻る：戻る
+<  %+.0f cm  >
+= <  %+.0f cm  >
+<  %d pixel  >
+= <  %d ピクセル  >
+<  %d pixels  >
+= <  %d ピクセル  >
+<  %d%%  >  %ux%u
+= <  %d%%  >  %ux%u
+Headset %dx%d  -  render scale %d%%
+= ヘッドセット %dx%d  -  レンダースケール %d%%
+Headset %dx%d
+= ヘッドセット %dx%d
+<  %+.2f stops  >
+= <  %+.2f 段  >
+Video: Trim  -  each eye %ux%u
+= ビデオ：トリミング  -  片目 %ux%u
+GrayHorizon has been updated to %s!
+= GrayHorizon が %s にアップデートされました！
+Step %d of %d: Trim
+= ステップ %d / %d：トリミング
+  -  each eye %ux%u
+=   -  片目 %ux%u
+Step %d of %d: Upscaler
+= ステップ %d / %d：アップスケーラー
+Step %d of %d: Foveated rendering
+= ステップ %d / %d：フォービエイテッドレンダリング
+Step %d of %d: Learning mode
+= ステップ %d / %d：学習モード
+%d%%  %ux%u
+= %d%%  %ux%u
+Car: %s
+= 車：%s
+Adjust HUD: %s
+= HUD 調整：%s
+Capture area: %s
+= キャプチャ範囲：%s
+Setup is on System > Learning mode,\nwhenever you want it.
+= セットアップはいつでも\nシステム > 学習モード から行えます。
+No settings from before an update are saved
+= アップデート前の設定は保存されていません
+Your settings from before the update are back.\nRestart the game to use all of them.
+= アップデート前の設定に戻しました。\nすべてを反映するにはゲームを再起動してください。
+Could not restore the settings
+= 設定を復元できませんでした
+Learning mode is on System > Learning mode,\nwhenever you want it.
+= 学習モードはいつでも\nシステム > 学習モード から使えます。
+Seat: this car uses the default seat again
+= シート：この車は再びデフォルトのシートを使います
+Seat: the default seat is back to the built-in position
+= シート：デフォルトのシートを初期位置に戻しました
+Exposure back to 0 (global and this car)
+= 露出を 0 に戻しました（全体とこの車）
+HUD: this car uses the default layout again
+= HUD：この車は再びデフォルトのレイアウトを使います
+HUD: no car known yet - nothing to reset
+= HUD：まだ車が不明です – リセットするものがありません
+HUD misaligned or panels missing?\nOpen the menu: %s\nthen Adjust HUD > Capture area.
+= HUD がずれている、または表示されない場合は\nメニューを開く: %s\n「HUD を調整」>「キャプチャ範囲」
+Seat forward / back
+= シート 前 / 後
+Seat up / down
+= シート 上 / 下
+Speedometer
+= スピードメーター
+Hide HUD
+= HUD を隠す
+Exposure (saved per car)
+= 露出（車ごとに保存）
+Take a 3D screenshot
+= 3D スクリーンショットを撮る
+View 3D screenshots
+= 3D スクリーンショットを見る
+Flat view
+= フラット表示
+Flat screen size
+= フラット画面のサイズ
+Menu size
+= メニューのサイズ
+Exposure (global)
+= 露出（全体）
+Frame rate readout
+= フレームレート表示
+Performance display
+= パフォーマンス表示
+Learning mode
+= 学習モード
+Welcome & setup guide
+= ようこそ＆セットアップガイド
+Restore settings from before the update
+= アップデート前の設定に戻す
+Reset seat position
+= シート位置をリセット
+Reset exposure (global + this car)
+= 露出をリセット（全体 + この車）
+Reset this car's HUD layout
+= この車の HUD レイアウトをリセット
+Upscaler
+= アップスケーラー
+DLSS preset
+= DLSS プリセット
+Scale preset
+= スケールプリセット
+Sharpness
+= シャープネス
+Trim
+= トリミング
+Run at half frame rate
+= ハーフレートで実行
+Element
+= 要素
+On / off
+= オン / オフ
+Move it
+= 移動
+Distance
+= 距離
+Size
+= サイズ
+Opacity
+= 不透明度
+Background
+= 背景
+Capture area
+= キャプチャ範囲
+Save as the default for all cars
+= 全車のデフォルトとして保存
+Resize it
+= サイズ変更
+Step
+= 刻み
+Learning
+= 学習
+Half rate + frame gen
+= ハーフレート + フレーム生成
+Top
+= 上
+Bottom
+= 下
+Nose side
+= 鼻側
+Outer side
+= 外側
+Start
+= 開始
+Skip for now
+= 今はスキップ
+Run setup again
+= セットアップをやり直す
+Keep my settings
+= 今の設定を使う
+Next
+= 次へ
+Later
+= 後で
+Smooth  (full rate)
+= なめらか（フルレート）
+Sharp  (half rate + frame gen)
+= くっきり（ハーフレート + フレーム生成）
+Done
+= 完了
+Native
+= ネイティブ
+Ultra quality
+= ウルトラクオリティ
+Custom
+= カスタム
+Enter: start
+= 決定：開始
+Auto
+= 自動
+OFF
+= オフ
+Ctrl + / -: opacity  -  Ctrl+PgUp / PgDn: background\n
+= Ctrl + / -：不透明度  -  Ctrl+PgUp / PgDn：背景\n
+Pause once to line the HUD up again
+= 一度ポーズして HUD を合わせ直してください
+Switched to this headset's own settings
+= このヘッドセット専用の設定に切り替えました
+Size per eye %ux%u, render scale %.0f%%
+= 片目あたりのサイズ %ux%u、レンダースケール %.0f%%
+Size per eye %ux%u
+= 片目あたりのサイズ %ux%u
+Learning mode adjusting...
+= 学習モードで調整中...
+Learning mode is running:\nstop it first to change half rate
+= 学習モードの実行中です：\nハーフレートを変更するには先に停止してください
+active (half rate)  -  Enter: stop
+= 実行中（ハーフレート）  -  決定：停止
+active  -  Enter: stop
+= 実行中  -  決定：停止
+Learning mode stopped
+= 学習モードを停止しました
+Learning mode active.\nJust drive.
+= 学習モード実行中。\nそのまま走ってください。
+%dx%d at %.0f%%  (in use)
+= %dx%d、%.0f%%（使用中）
+%dx%d at %.0f%%  -  Enter: use
+= %dx%d、%.0f%%  -  決定：使用
+%dx%d  (in use)
+= %dx%d（使用中）
+%dx%d  -  Enter: use
+= %dx%d  -  決定：使用
+Learning mode active
+= 学習モード実行中
+Seat: forward %+.0f cm, up %+.0f cm
+= シート：前 %+.0f cm、上 %+.0f cm
+  opacity %d%%  background %d%%
+=   不透明度 %d%%  背景 %d%%
+Calibrating: %s (%s)%s\nTab: next element  -  Ctrl+Tab: on / off\nArrows: move it (Shift: fine)  -  PgUp / PgDn: depth  -  + / -: size\nAlt+arrows: capture area (Shift x10)  -  Ctrl+arrows: resize it\n%s%s again: save for this car\n%s: save as the default for all cars
+= キャリブレーション中：%s（%s）%s\nTab：次の要素  -  Ctrl+Tab：オン / オフ\n矢印：移動（Shift：微調整）  -  PgUp / PgDn：奥行き  -  + / -：サイズ\nAlt+矢印：キャプチャ範囲（Shift で x10）  -  Ctrl+矢印：サイズ変更\n%s%s をもう一度：この車用に保存\n%s：全車のデフォルトとして保存
+Finish calibrating first
+= 先にキャリブレーションを終了してください
+HUD saved %s
+= HUD を保存しました：%s
+Anti-aliasing is done by the upscaler
+= アンチエイリアスはアップスケーラーが行います
+Anti-aliasing: %s
+= アンチエイリアス：%s
+Upscaler sharpness %.1f
+= アップスケーラーのシャープネス %.1f
+Anti-aliasing sharpness %.1f
+= アンチエイリアスのシャープネス %.1f
+Stable camera: off
+= 安定カメラ：オフ
+Stable camera: ON
+= 安定カメラ：オン
+Stable camera: ON (finding the car - drive a bit)
+= 安定カメラ：オン（車を検出中 – 少し走ってください）
+Render size stress: stopped
+= レンダーサイズ負荷テスト：停止
+Render size stress: 120 changes, 6 minutes
+= レンダーサイズ負荷テスト：120 回変更、6 分
+Render size stress: done
+= レンダーサイズ負荷テスト：完了
+Headset images %ux%u, render %ux%u
+= ヘッドセット画像 %ux%u、レンダー %ux%u
+Render size %ux%u
+= レンダーサイズ %ux%u
+Frame generation: needs half rate (Settings)
+= フレーム生成：ハーフレートが必要です（Settings）
+Frame generation: %s
+= フレーム生成：%s
+Frame capture
+= フレームキャプチャ
+Foveated rendering: not available (gh6vr.ini dx_extras=1)
+= フォービエイテッドレンダリング：利用不可（gh6vr.ini dx_extras=1）
+Foveated rendering: %s
+= フォービエイテッドレンダリング：%s
+%.0f fps   %.0f pairs/s   %ux%u
+= %.0f fps   %.0f ペア/秒   %ux%u
+Per-eye camera not found - picture is wrong. Restart FH6 (or set per_eye=0).
+= 目ごとのカメラが見つかりません – 映像が正しくありません。FH6 を再起動してください（または per_eye=0 に設定）。
+quality
+= クオリティ
+balanced
+= バランス
+performance
+= パフォーマンス
+  -  SAFE MODE
+=   -  セーフモード
+  -  frame generation
+=   -  フレーム生成
+  -  half rate
+=   -  ハーフレート
+(the default, unchanged)
+= （デフォルト、変更なし）
+as the default
+= デフォルトとして
+not measured at half rate (no CPU reading yet)
+= ハーフレートでは未計測 (CPU の値がまだありません)
+full rate not held at this size - the CPU (or the game) holds it back
+= このサイズではフルレートを維持できません - CPU (またはゲーム) が足を引っ張っています
+full rate is out of reach for the CPU at any resolution - half rate with frame generation
+= どの解像度でも CPU がフルレートに届きません - フレーム生成付きのハーフレート
+full rate borderline at this size - the CPU (or the game) holds it back
+= このサイズではフルレートがぎりぎりです - CPU (またはゲーム) が足を引っ張っています
+full rate is borderline for the CPU - half rate is the safe choice
+= CPU にとってフルレートはぎりぎりです - ハーフレートが安全な選択です
+full rate fits the CPU but needs a smaller picture or render scale - a choice: full rate or sharper half rate
+= フルレートは CPU に収まりますが、より小さい画像かレンダースケールが必要です - 選択: フルレートか、よりシャープなハーフレート
+full rate fits this PC
+= この PC でフルレートに収まります
+ (frame generation)
+=  (フレーム生成)
+ (half rate)
+=  (ハーフレート)
+  GPU load:          no reading (gpu_monitor=0, or Windows gives none for this card)\n
+=   GPU 負荷:     値なし (gpu_monitor=0、または Windows がこのカードの値を出しません)\n
+(rewritten every 30 s of VR driving; the performance hotkey turns a live display of the last 30 s on / off in the headset)\n\n
+= (VR 走行 30 秒ごとに書き直されます。パフォーマンスのホットキーで、直近 30 秒のライブ表示をヘッドセット内でオン / オフできます)\n\n
+Setup\n
+= 設定\n
+  Game renders:      the same size (the upscaler as anti-aliasing only: DLAA)\n
+=   ゲームの描画:     同じサイズ (アップスケーラーはアンチエイリアスのみ: DLAA)\n
+  Game renders:      the same size (no upscaling)\n
+=   ゲームの描画:     同じサイズ (アップスケールなし)\n
+off (one wide view for both eyes)
+= オフ (両目で 1 つの広いビュー)
+on, canted
+= オン、傾斜
+on, off-centre
+= オン、オフセンター
+; frame generation
+= ; フレーム生成
+; half rate
+= ; ハーフレート
+Whole session
+= セッション全体
+half rate
+= ハーフレート
+full rate
+= フルレート
+smaller: to reach full rate with frame generation and a little GPU in hand
+= 小さく: フレーム生成付きでフルレートに届き、GPU に少し余裕を残すため
+smaller: to reach full rate with a little GPU in hand
+= 小さく: フルレートに届き、GPU に少し余裕を残すため
+larger: the GPU has room
+= 大きく: GPU に余裕があります
+Suggested size\n  none: the size is about right for this machine, the GPU is not what limits, or there are not yet 5 minutes of driving to go on.\n\n
+= 推奨サイズ\n  なし: サイズはこのマシンにほぼ合っている、GPU が制限ではない、またはまだ 5 分間の走行データがありません。\n\n
+assumed until a drive at other settings: the upscaler's own time is the output part
+= 別の設定で走行するまでの仮定: アップスケーラー自体の時間を出力側とします
+frame gen, full
+= フレーム生成でフル
+half rate, full
+= ハーフレートでフル
+full
+= フル
+Restarted VR to work around\nan OpenXR Toolkit bug
+= OpenXR Toolkit の不具合を回避するため\nVR を再起動しました
+VR restarted
+= VR を再起動しました
+Another mod found:\n%s\nRemove it if the picture freezes.
+= 別の MOD が見つかりました：\n%s\n映像が止まる場合は削除してください。
+FH6 VR %s%s
+= FH6 VR %s%s
+Restarting VR to work around\nan OpenXR Toolkit bug
+= OpenXR Toolkit の不具合を回避するため\nVR を再起動します
+GrayHorizon is set up for this headset.\nRestart the game now:\nlearning mode starts then.
+= GrayHorizon はこのヘッドセット用に設定されました。\n今すぐゲームを再起動してください：\n学習モードが始まります。
+HUD layout saved as the default
+= HUD レイアウトをデフォルトとして保存しました
+for this car (%ls)
+= この車用（%ls）
+Delete this 3D screenshot?\nEnter again to delete it (to the Recycle Bin)  -  anything else: keep it
+= この 3D スクリーンショットを削除しますか？\nもう一度決定で削除（ごみ箱へ）  -  それ以外：残す
+CPU %.2f ms per game frame, full rate allows %.2f at %.0f Hz, but at full rate only %.0f%% of the time
+= CPU %.2f ms / ゲームフレーム、フルレートの許容は %.2f (%.0f Hz)、ただしフルレートは %.0f%% の時間のみ
+CPU %.2f ms per game frame (busiest tenth %.2f), full rate allows %.2f at %.0f Hz
+= CPU %.2f ms / ゲームフレーム (最も重い 1 割 %.2f)、フルレートの許容は %.2f (%.0f Hz)
+at full rate %.0f%% of the time, GPU %.0f%% while below it, at %.0f Hz
+= フルレート %.0f%% の時間、それ未満で GPU %.0f%%、%.0f Hz
+; GPU %.2f ms per eye picture, full rate allows %.2f
+= ; GPU %.2f ms / 片目の画像、フルレートの許容は %.2f
+  Time measured:     %u min %02u s of VR driving\n
+=   計測時間:       VR 走行 %u 分 %02u 秒\n
+  Frame rate:        %.1f stereo pairs/s typical, headset wants %.1f (= %.0f fps in the game)\n
+=   フレームレート:    標準 %.1f ステレオペア/秒、ヘッドセットの要求 %.1f (= ゲーム内 %.0f fps)\n
+  At full rate:      %.0f%% of the time%s\n
+=   フルレートの割合:   %.0f%% の時間%s\n
+  Slowest 5 seconds: %.1f pairs/s at %02u:%02u:%02u\n
+=   最も遅い5秒:     %.1f ペア/秒 (%02u:%02u:%02u)\n
+  GPU load:          %.0f%% typical, %u%% peak
+=   GPU 負荷:     標準 %.0f%%、ピーク %u%%
+, %.0f%% while below full rate
+= 、フルレート未満のとき %.0f%%
+  GPU temperature:   %.0f C average, %.0f C max\n
+=   GPU 温度:     平均 %.0f °C、最高 %.0f °C\n
+  Verdict:           %s\n\n
+=   判定:         %s\n\n
+Learning mode active.\nJust drive - pause when it asks.
+= 学習モード実行中。\nそのまま走り、求められたらポーズしてください。
+Learning mode: next step.\nPause the game to continue.
+= 学習モード：次のステップ。\n続けるにはゲームをポーズしてください。
+Learning mode is done!\nPause the game to see the results.
+= 学習モードが完了しました！\nゲームをポーズすると結果が表示されます。
+Learning mode: drive in VR first\n(the headset is not measured yet)
+= 学習モード：先に VR で走行してください\n（ヘッドセットがまだ計測されていません）
+Learning mode needs the GPU load\n(gpu_monitor is off)
+= 学習モードには GPU 負荷が必要です\n（gpu_monitor がオフです）
+Learning mode stopped.\nNo GPU load is reported,\nso there is nothing to learn from.
+= 学習モードを停止しました。\nGPU 負荷が報告されないため、\n学習できるデータがありません。
+%s VR mod %s - performance summary, written %04u-%02u-%02u %02u:%02u:%02u\n
+= %s VR Mod %s - パフォーマンス概要、作成 %04u-%02u-%02u %02u:%02u:%02u\n
+  Headset image:     %ux%u per eye, headset %ls\n
+=   ヘッドセット画像:   片目 %ux%u、ヘッドセット %ls\n
+  Trim:              top %.1f%%, bottom %.1f%%, inner (nose side) %.1f%%, outer %.1f%% of a %ux%u picture not drawn\n
+=   トリミング:      上 %.1f%%、下 %.1f%%、内側 (鼻側) %.1f%%、外側 %.1f%% (%ux%u の画像のうち描画しない部分)\n
+  Game renders:      %ux%u (upscaled to the headset image)\n
+=   ゲームの描画:     %ux%u (ヘッドセット画像へアップスケール)\n
+  Graphics card:     %ls\n
+=   グラフィックカード:  %ls\n
+  Per-eye rendering: %s%s\n
+=   片目ごとの描画:    %s%s\n
+Full rate check (%s now)\n  %s.\n\n
+= フルレートの確認 (現在 %s)\n  %s。\n\n
+Suggested size\n  %ux%u per eye at a render scale of %.0f%%, instead of %ux%u at %.0f%%, from the medians of the last 6\n  minutes of driving (the full size first, the render scale down to 50%% before the size comes down).\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= 推奨サイズ\n  片目 %ux%u、レンダースケール %.0f%% (現在は %ux%u、%.0f%%)。直近 6 分間の走行の中央値より\n  (まずフルサイズ、サイズを下げる前にレンダースケールを 50%% まで下げます)。\n  GrayHorizon Settings: 学習モードを開始して自動で設定するか、サイズのスライダーで設定してください。\n\n
+Suggested size\n  %ux%u per eye instead of %ux%u (%s), from the medians of the last 6 minutes of driving.\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= 推奨サイズ\n  片目 %ux%u (現在は %ux%u、%s)。直近 6 分間の走行の中央値より。\n  GrayHorizon Settings: 学習モードを開始して自動で設定するか、サイズのスライダーで設定してください。\n\n
+learned from the last %d drives
+= 直近 %d 回の走行から学習
+What the GPU time follows\n  %.2f ms per eye picture: rendered pixels %.0f%%, output size %.0f%% (%s).\n\n
+= GPU 時間の内訳\n  片目の画像あたり %.2f ms: 描画ピクセル %.0f%%、出力サイズ %.0f%% (%s)。\n\n
+How to read it\n  Smooth VR needs the pairs/s figure at the headset's rate. If it is below that and the GPU load is %.0f%% or\n  more, the GPU is the limit: lower the resolution in GrayHorizon Settings or a graphics setting in the game.\n  (The two eyes are drawn as alternating frames, so frames start to drop a little before it reads 100%%.) If\n  it is below that with the GPU under %.0f%%, it is mostly something else (CPU, the game itself, a\n  headset smoothing mode): a lower resolution will help little.\n
+= 読み方\n  滑らかな VR には、ペア/秒がヘッドセットのレートに達している必要があります。それを下回り、GPU 負荷が %.0f%%\n  以上なら GPU が限界です: GrayHorizon Settings で解像度を下げるか、ゲームのグラフィック設定を下げてください。\n  (両目は交互のフレームで描画されるため、100%% の少し手前からフレームが落ち始めます。)\n  下回っていて GPU が %.0f%% 未満なら、主に別の原因です (CPU、ゲーム自体、ヘッドセットの\n  スムージングモード): 解像度を下げてもあまり効果はありません。\n
+Performance: nothing measured yet
+= パフォーマンス：まだ計測されていません
+it appears once you drive in VR
+= VR で走行すると表示されます
+%.1f of %.1f pairs/s, %s rate %.0f%%  |  GPU %.0f%%, peak %u%%
+= %.1f / %.1f ペア/秒、%sレート %.0f%%  |  GPU %.0f%%、ピーク %u%%
+%.1f of %.1f pairs/s, %s rate %.0f%% of the time
+= %.1f / %.1f ペア/秒、%sレートの時間 %.0f%%
+Performance display off
+= パフォーマンス表示 オフ
+map
+= マップ
+speedo
+= スピードメーター
+radar
+= レーダー
+top
+= 上部
+cards
+= カード
+rewards
+= 報酬
+bottom
+= 下部
+drive_mode
+= ドライブモード
+no VR driving measured yet
+= VR 走行はまだ計測されていません
+Full rate with frame generation
+= フレーム生成でフルレート
+Full rate at half rate
+= ハーフレートでフルレート
+GPU has room: resolution or settings can go up
+= GPU に余裕あり：解像度や設定を上げられます
+Frame generation with a little GPU to spare
+= フレーム生成、GPU に少し余裕あり
+Half rate with a little GPU to spare
+= ハーフレート、GPU に少し余裕あり
+Full rate with a little GPU to spare
+= フルレート、GPU に少し余裕あり
+Frame generation, GPU at its limit
+= フレーム生成、GPU は限界
+Half rate, GPU at its limit
+= ハーフレート、GPU は限界
+Full rate, GPU at its limit
+= フルレート、GPU は限界
+Below full rate (no GPU reading on this card)
+= フルレート未満（このカードでは GPU 値を取得できません）
+GPU-limited: lower the resolution or a graphics setting
+= GPU がボトルネック：解像度かグラフィック設定を下げてください
+Limited by the CPU: reduce graphics quality settings
+= CPU がボトルネック：画質設定を下げてください
+3D screenshot saved
+= 3D スクリーンショットを保存しました
+Screenshot saved: Pictures\\GrayHorizon
+= スクリーンショットを保存しました：ピクチャ\\GrayHorizon
+Screenshot could not be saved (see the log)
+= スクリーンショットを保存できませんでした（ログを参照）
+Screenshot: only while VR is running
+= スクリーンショット：VR 実行中のみ
+NVIDIA Smooth Motion looks to be on.\nIt breaks the 3D picture in this mod.\nTurn it off in the NVIDIA App.
+= NVIDIA Smooth Motion がオンのようです。\nこの MOD の 3D 映像が乱れます。\nNVIDIA App でオフにしてください。
+
+# --- FH5 mod (headset menu and messages)
+Foveated rendering: not available (gh5vr.ini dx_extras=1)
+= フォービエイテッドレンダリング：利用不可（gh5vr.ini dx_extras=1）
+FH5 VR %s%s
+= FH5 VR %s%s
+
+# --- FH4 mod (headset menu and messages)
+Culling uses the headset FOV
+= カリングにヘッドセットの FOV を使用
+Culling follows your head
+= カリングが頭の動きに追従
+Per-eye rendering
+= 目ごとのレンダリング
+VR
+= VR
+Resolution: click into the game window first
+= 解像度：先にゲームウィンドウをクリックしてください
+Unpause to continue learning mode
+= ポーズを解除すると学習モードが続きます
+Learning mode: pause the game to continue
+= 学習モード：続けるにはゲームをポーズしてください
+Resolution %ux%u, render scale %.0f%%
+= 解像度 %ux%u、レンダースケール %.0f%%
+Resolution %ux%u
+= 解像度 %ux%u
+New resolution: pause the game to apply
+= 新しい解像度：適用するにはゲームをポーズしてください
+HUD snapshot
+= HUD スナップショット
+%.0f fps   %.0f pairs/s
+= %.0f fps   %.0f ペア/秒
+Foveated rendering: not supported on this GPU
+= フォービエイテッドレンダリング：この GPU は非対応
+Per-eye ON: turn SSAO off (edges fringe)
+= 目ごとのレンダリング オン：SSAO をオフにしてください（エッジに縁取りが出ます）
+FH4 VR %s%s
+= FH4 VR %s%s
+Learning mode: one more check.\nPause the game to continue.
+= 学習モード：もう 1 回確認します。\n続けるにはゲームをポーズしてください。
+Learning mode: pause the game\nto continue.
+= 学習モード：続けるには\nゲームをポーズしてください。
+left
+= 左
+center
+= 中央
+
+# --- FH3 mod (headset menu and messages)
+Render size stress: 120 changes - stay in the pause menu
+= レンダーサイズ負荷テスト：120 回変更 – ポーズメニューのままにしてください
+FH3 VR %s%s
+= FH3 VR %s%s
+3D screenshot saved: %ls
+= 3D スクリーンショットを保存しました：%ls
+Screenshot saved: %ls
+= スクリーンショットを保存しました：%ls
+
+# --- no longer used (kept in case the string comes back)
+Per-eye rendering on / off
+= 目ごとのレンダリング オン / オフ
+sharpness %d%%
+= シャープネス %d%%
+HUD misaligned or panels missing?\nPress %s, go to Adjust HUD,\nthen Capture area to line them up.
+= HUD がずれている、または表示されない場合は\n%s を押して「HUD を調整」を開き、\n「キャプチャ範囲」で合わせてください。
+Run the game once: it sets itself up for this headset. Then restart it, and learning mode starts.
+= 一度ゲームを起動してください：このヘッドセット用に自動で設定されます。その後ゲームを再起動すると学習モードが始まります。
+Learning mode: drive %s of %s. Drive 3 minutes, then restart the game.
+= 学習モード：走行 %s / %s。3 分間走行してからゲームを再起動してください。
+Start the game once with the Start button: it sets itself up for this headset. Then restart it, and learning mode starts.
+= 「起動」ボタンで一度ゲームを起動してください：このヘッドセット用に自動で設定されます。その後ゲームを再起動すると学習モードが始まります。
+<  %s  >  (next start)
+= <  %s  >（次回起動時）
+Glance toward the edges to test each option. Choose the best option that still looks sharp to you. Learning Mode will fine-tune the image to match.
+= 周辺に目を向けて、それぞれのオプションを試してください。まだシャープに見える中でいちばん良いものを選んでください。学習モードがそれに合わせて映像を微調整します。
+Try them and glance toward the edges: pick the most speed you can't see. Learning mode then fits the picture to it.
+= 切り替えながら周辺に目を向けてみて、違いがわからない範囲でいちばん速いものを選んでください。学習モードがそれに合わせて映像を調整します。
+Foveated rendering draws the outer parts of each eye's view in less detail, where the lenses blur anyway. The GPU time it saves goes into a sharper picture overall.
+= フォービエイテッドレンダリングは、各目の視界の外側を細かさを抑えて描きます。もともとレンズでぼやける部分です。浮いた GPU 時間は、映像全体をよりくっきりさせるのに使われます。
+•  **Off**: Full detail everywhere
+= •  **オフ**：すべてをフル描写
+•  **Quality**: Full detail up to 40° from the center (recommended)
+= •  **クオリティ**：中心から 40° までフル描写（おすすめ）
+•  **Balanced**: Full detail up to 30° from the center
+= •  **バランス**：中心から 30° までフル描写
+•  **Performance**: Full detail up to 22° from the center, the most speed
+= •  **パフォーマンス**：中心から 22° までフル描写、いちばん速い
+1. **Trim the hidden** edges of the screen
+= 1. 画面の **見えない端をトリミング**
+2. **Pick an upscaler** for your graphics card
+= 2. グラフィックカードに合った **アップスケーラーを選ぶ**
+3. Take a short test drive so the mod can tune itself
+= 3. MOD が自動調整するために短いテスト走行をする
+1. **Pick an upscaler** for your graphics card
+= 1. グラフィックカードに合った **アップスケーラーを選ぶ**
+2. Take a short test drive so the mod can tune itself
+= 2. MOD が自動調整するために短いテスト走行をする
+Full rate needs a small picture (%ux%u).\nLearning goes on with half rate\nand frame generation.
+= フルレートには小さな画像（%ux%u）が必要です。\nフレーム生成付きのハーフレートで\n学習を続けます。
+Full rate learned: %ux%u.\nLearning goes on with half rate\nand frame generation.
+= フルレートの学習完了：%ux%u。\nフレーム生成付きのハーフレートで\n学習を続けます。
+Full rate needs a small picture (%ux%u).\nLearning half rate with frame generation\nnext: pause the game to continue.
+= フルレートには小さな画像（%ux%u）が必要です。\n次はフレーム生成付きのハーフレートを学習します：\n続けるにはゲームをポーズしてください。
+Full rate learned: %ux%u.\nNow half rate with frame generation:\npause the game to continue.
+= フルレートの学習完了：%ux%u。\n次はフレーム生成付きのハーフレート：\n続けるにはゲームをポーズしてください。
+Learning mode: frame generation\nsuits this CPU better than full rate.\nLearning goes on with it.
+= 学習モード：この CPU ではフルレートより\nフレーム生成の方が適しています。\nこのまま学習を続けます。
+Learning mode: this PC can reach\nfull rate. Learning goes on with it.
+= 学習モード：この PC はフルレートに\n届きます。このまま学習を続けます。
+Seat forward / back 1 cm
+= シート 前 / 後 1 cm
+Seat up / down 1 cm
+= シート 上 / 下 1 cm
+Stable camera on / off
+= 安定カメラ オン / オフ
+Sharpening + / - 0.1
+= シャープネス + / - 0.1
+Screenshots of both eyes, side by side
+= 両目のスクリーンショットを横に並べる
+Multi-threaded frame handling (disable if FPS is very slow)
+= マルチスレッドのフレーム処理（FPS が非常に低い場合はオフ）
+The game is not running. Its live status shows here while it is.
+= ゲームは実行されていません。実行中はここにライブステータスが表示されます。
+Assign keys and wheel/controller buttons for the menu here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= メニュー用のキーとハンドル/コントローラーのボタンをここで割り当てます。複数指定する場合はカンマで区切ります。キーを割り当てるには、欄をクリックしてキー名を入力します（英語表記、例："Ctrl + Shift + A"）。ボタンを割り当てるには、欄をクリックしてボタンを押すと自動で入力されます。
+Assign keys and wheel/controller buttons for the hotkeys here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= ホットキー用のキーとハンドル/コントローラーのボタンをここで割り当てます。複数指定する場合はカンマで区切ります。キーを割り当てるには、欄をクリックしてキー名を入力します（英語表記、例："Ctrl + Shift + A"）。ボタンを割り当てるには、欄をクリックしてボタンを押すと自動で入力されます。
+The game has set itself up for this headset: its sizes are on the sliders now.
+= ゲームがこのヘッドセット用に設定されました：サイズがスライダーに反映されています。
+The game has set itself up for a headset: save or close this window to see its sizes.
+= ゲームがヘッドセット用に設定されました：サイズを見るには、このウィンドウで保存するか閉じてください。
+Save the changes?
+= 変更を保存しますか？
+GrayHorizon VR for %s - settings and live status (%s)
+= GrayHorizon VR（%s）– 設定とライブステータス（%s）
+The OpenXR runtime this game uses. System default follows the Windows setting (the "make default" button in SteamVR, Pimax Play, Virtual Desktop...). Pick one here to use it for this game only.
+= このゲームが使用する OpenXR ランタイムです。システムのデフォルトは Windows の設定（SteamVR、Pimax Play、Virtual Desktop などの「デフォルトにする」ボタン）に従います。ここで選ぶと、このゲームだけでそのランタイムを使用します。
+Reset to defaults: puts the ticked parts back to how a new install has them. Your current files are backed up first. Close the game before you press it.
+= デフォルトに戻す：チェックした項目を新規インストール時の状態に戻します。現在のファイルは先にバックアップされます。押す前にゲームを終了してください。
+Open / close works at any time. The others only act while the menu is open; while it is closed they reach the game as usual.
+= 開く / 閉じるはいつでも使えます。それ以外はメニューを開いている間だけ動作し、閉じている間は通常どおりゲームに送られます。
+Save
+= 保存
+Performance summary
+= パフォーマンス概要
+Close
+= 閉じる
+The zip did not work (%s) - downloading the files one by one ...
+= zip を使用できませんでした（%s）– ファイルを 1 つずつダウンロードしています ...
+Start Forza Horizon 3
+= Forza Horizon 3 を起動
+Video
+= ビデオ
+Up / down: choose  -  Left / right: change  -  Back: close
+= 上 / 下：選択  -  左 / 右：変更  -  戻る：閉じる
+Up / down: choose  -  Left / right: change  -  Back: back
+= 上 / 下：選択  -  左 / 右：変更  -  戻る：戻る
+Screenshot
+= スクリーンショット
+Learning mode: drive %d of %d done.\nRestart the game when you like.
+= 学習モード：走行 %d / %d 完了。\n好きなときにゲームを再起動してください。
+Learning mode done: %ux%u.\nRestart the game to use it.
+= 学習モード完了：%ux%u。\nゲームを再起動すると適用されます。
+Learning mode: drive %d of %d.\nDrive 3 minutes, then restart the game.
+= 学習モード：走行 %d / %d。\n3 分間走行してからゲームを再起動してください。
+Learning mode: this start is not\nthe planned drive %d. Restart the game.
+= 学習モード：この起動は予定の\n走行 %d ではありません。ゲームを再起動してください。
+Learning mode done: %ux%u at %.0f%%.\nRender scale mattered %d%%, picture size %d%%.\nRestart the game to use it.
+= 学習モード完了：%ux%u、%.0f%%。\nレンダースケールの影響 %d%%、画像サイズの影響 %d%%。\nゲームを再起動すると適用されます。
+Learning mode: drive %d of %d done.\nOne more to confirm.\nRestart the game when you like.
+= 学習モード：走行 %d / %d 完了。\n確認のためもう 1 回。\n好きなときにゲームを再起動してください。
+right
+= 右

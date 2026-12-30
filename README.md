@@ -97,5 +97,15 @@ Open an [issue](https://github.com/GrayHorizon-mod/Forza-Horizon-VR/issues) or j
 2. **Generate a support package:** In **GrayHorizon Settings → Tools**, click **Make a support package...** to save a single zip to your desktop containing your settings, the last four session logs, the performance summary, PC/VR runtime specs, and recent crash reports (with an option to include your latest headset screenshot). Your Windows username and PC name are scrubbed automatically, and nothing is uploaded. Create this right after the issue occurs and attach the zip to your issue.
 3. **Describe what happened:** Note whether you were in the cockpit or a menu, whether it affected one eye or both, and which key or button you had just pressed.
 
-Source is not public yet.
+## Source code
+
+The source is in this repository: one folder per game (`FH3VR`, `FH4VR`, `FH5VR`, `FH6VR`) and `FHVRSettings` for GrayHorizon Settings. FH3 Data Out, included in the FH3 zip, has [its own repository](https://github.com/GrayHorizon-mod/Forza-Horizon-3-UDP-Data-Out). See [BUILDING.md](BUILDING.md) for how it fits together and how to build it, and [CONTRIBUTING.md](CONTRIBUTING.md) if you'd like to help. Bug reports and pull requests are welcome.
+
+## License
+
+GrayHorizon is free software under the [GNU General Public License v3.0](LICENSE). You are welcome to build on it, for other games too; a link back to this repository is appreciated. Releases before 1.7.1 were published under PolyForm Noncommercial 1.0.0.
+
+**Linking exception.** As additional permission under section 7 of the GPL: if you modify this program, or any covered work, by linking or combining it with the NVIDIA DLSS SDK (NGX) or NVIDIA Streamline, or with the AMD FidelityFX SDK runtime libraries (or modified versions of those libraries), containing parts covered by the terms of their NVIDIA or AMD licenses, the licensors of this program grant you additional permission to convey the resulting work. Corresponding Source for a non-source form of such a combination shall not include the source code for the parts of those NVIDIA or AMD libraries used, as well as that of the covered work.
+
+Third-party parts keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

@@ -95,7 +95,7 @@ Use **Up / Down** to select a category on the left sidebar, **Enter or Right** t
 - **Speedometer:** Toggle the speedometer panel on or off.  This is saved for the car you are currently driving.
 - **Hide HUD:** Temporarily hide every HUD element until toggled back on (also bindable to a hotkey in Settings via `hide_hud`).
 - **Exposure (saved per car):** Darken or brighten the picture in quarter-stop steps (`-3` to `+3`) saved per vehicle under `[car_exposure]` in the `.ini` *(shows `no car yet` until the game reports a vehicle)*.
-- **Take a 3D screenshot (`F3`):** Saves a JPEG of your VR view (HUD included) to `Pictures\GrayHorizon` (or `LocalState\Screenshots` on FH3). Captures both eyes side by side when **Screenshots of both eyes** is enabled in Settings, or captures the flat screen when taken inside a menu.
+- **Take a 3D screenshot (`F3`):** Saves a JPEG of your VR view, without the HUD, to `Pictures\GrayHorizon` (or `LocalState\Screenshots` on FH3). Captures both eyes side by side when **Screenshots of both eyes** is enabled in Settings, or captures the flat screen when taken inside a menu.
 
 ### Adjust HUD
 Toggle, position, scale, and calibrate individual floating HUD panels and capture areas (see [Arranging the HUD](#arranging-the-hud)).

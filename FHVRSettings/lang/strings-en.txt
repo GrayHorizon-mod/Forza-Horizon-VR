@@ -1,0 +1,1415 @@
+# GrayHorizon: every string that is translated (701), written by extract_strings.py - do not edit
+
+# --- Settings (309)
+VR on / off
+#   FHVRSettings\fhvr_settings.cpp:90
+Recenter
+#   FHVRSettings\fhvr_settings.cpp:91
+Flat view on / off
+#   FHVRSettings\fhvr_settings.cpp:92
+Status window show / hide
+#   FHVRSettings\fhvr_settings.cpp:93
+Seat forward 1 cm
+#   FHVRSettings\fhvr_settings.cpp:94
+Seat back 1 cm
+#   FHVRSettings\fhvr_settings.cpp:95
+Seat up 1 cm
+#   FHVRSettings\fhvr_settings.cpp:96
+Seat down 1 cm
+#   FHVRSettings\fhvr_settings.cpp:97
+Foveated rendering: next level
+#   FHVRSettings\fhvr_settings.cpp:98
+Temporal anti-aliasing on / off
+#   FHVRSettings\fhvr_settings.cpp:99
+Sharpening +0.1
+#   FHVRSettings\fhvr_settings.cpp:100
+Sharpening -0.1
+#   FHVRSettings\fhvr_settings.cpp:101
+HUD: speedometer on / off
+#   FHVRSettings\fhvr_settings.cpp:102
+HUD: hide all / show again
+#   FHVRSettings\fhvr_settings.cpp:103
+HUD calibration on / off
+#   FHVRSettings\fhvr_settings.cpp:104
+HUD: save this layout as the default
+#   FHVRSettings\fhvr_settings.cpp:105
+Frame rate readout in the headset
+#   FHVRSettings\fhvr_settings.cpp:106
+Performance display in the headset
+#   FHVRSettings\fhvr_settings.cpp:107
+Capture (diagnostics)
+#   FHVRSettings\fhvr_settings.cpp:108
+Screenshot (Pictures\\GrayHorizon)
+#   FHVRSettings\fhvr_settings.cpp:109
+Menu in the headset
+#   FHVRSettings\fhvr_settings.cpp:111, FHVRSettings\fhvr_settings.cpp:2268
+Menu: up / down
+#   FHVRSettings\fhvr_settings.cpp:112
+Menu: down
+#   FHVRSettings\fhvr_settings.cpp:113
+Menu: left / right
+#   FHVRSettings\fhvr_settings.cpp:114
+Menu: right
+#   FHVRSettings\fhvr_settings.cpp:115
+Menu: enter / back
+#   FHVRSettings\fhvr_settings.cpp:116
+Menu: back
+#   FHVRSettings\fhvr_settings.cpp:117
+Look up
+#   FHVRSettings\fhvr_settings.cpp:120
+Look down
+#   FHVRSettings\fhvr_settings.cpp:121
+Move left
+#   FHVRSettings\fhvr_settings.cpp:122
+Move right
+#   FHVRSettings\fhvr_settings.cpp:123
+Move up
+#   FHVRSettings\fhvr_settings.cpp:124
+Move down
+#   FHVRSettings\fhvr_settings.cpp:125
+Hide user interface
+#   FHVRSettings\fhvr_settings.cpp:126
+Reset cosmetic damage (photo mode)
+#   FHVRSettings\fhvr_settings.cpp:127
+Turbo / Stabilize (drone), Quickshot (photo mode)
+#   FHVRSettings\fhvr_settings.cpp:128
+Left Bumper
+#   FHVRSettings\fhvr_settings.cpp:133
+Right Bumper
+#   FHVRSettings\fhvr_settings.cpp:134
+Left Trigger
+#   FHVRSettings\fhvr_settings.cpp:135
+Right Trigger
+#   FHVRSettings\fhvr_settings.cpp:136
+View
+#   FHVRSettings\fhvr_settings.cpp:137, FHVRSettings\fhvr_settings.cpp:1806
+Menu
+#   FHVRSettings\fhvr_settings.cpp:138, FHVRSettings\fhvr_settings.cpp:2024
+Left Stick
+#   FHVRSettings\fhvr_settings.cpp:139
+Right Stick
+#   FHVRSettings\fhvr_settings.cpp:140
+D-pad Up
+#   FHVRSettings\fhvr_settings.cpp:141
+D-pad Down
+#   FHVRSettings\fhvr_settings.cpp:142
+D-pad Left
+#   FHVRSettings\fhvr_settings.cpp:143
+D-pad Right
+#   FHVRSettings\fhvr_settings.cpp:144
+Enable GrayHorizon
+#   FHVRSettings\fhvr_settings.cpp:152
+VR enabled on startup
+#   FHVRSettings\fhvr_settings.cpp:153
+Half rate
+#   FHVRSettings\fhvr_settings.cpp:155, FHVRSettings\fhvr_settings.cpp:1557
+Frame generation
+#   FHVRSettings\fhvr_settings.cpp:156
+Open this window when the game starts
+#   FHVRSettings\fhvr_settings.cpp:157
+Safe mode
+#   FHVRSettings\fhvr_settings.cpp:158
+Allow OpenXR Toolkit
+#   FHVRSettings\fhvr_settings.cpp:160
+ReShade effects in VR
+#   FHVRSettings\fhvr_settings.cpp:162
+Look for updates on GitHub
+#   FHVRSettings\fhvr_settings.cpp:165
+Use the wheel in the drone, photo mode and Forzavista
+#   FHVRSettings\fhvr_settings.cpp:166
+Added %s - Save to keep it.
+#   FHVRSettings\fhvr_settings.cpp:537, FHVRSettings\fhvr_settings.cpp:537
+Ultra Performance
+#   FHVRSettings\fhvr_settings.cpp:741
+Ultra Perf.
+#   FHVRSettings\fhvr_settings.cpp:741
+Performance
+#   FHVRSettings\fhvr_settings.cpp:741, FHVRSettings\fhvr_settings.cpp:2146
+Perf.
+#   FHVRSettings\fhvr_settings.cpp:741
+Balanced
+#   FHVRSettings\fhvr_settings.cpp:742, FHVRSettings\fhvr_settings.cpp:742, FHVRSettings\fhvr_settings.cpp:2146
+Quality
+#   FHVRSettings\fhvr_settings.cpp:742, FHVRSettings\fhvr_settings.cpp:742, FHVRSettings\fhvr_settings.cpp:2146
+Ultra Quality
+#   FHVRSettings\fhvr_settings.cpp:743
+Ultra Q.
+#   FHVRSettings\fhvr_settings.cpp:743
+native AA
+#   FHVRSettings\fhvr_settings.cpp:754
+System default
+#   FHVRSettings\fhvr_settings.cpp:816, FHVRSettings\fhvr_settings.cpp:1546
+Start the game: it sets itself up for this headset, and learning mode starts as you drive.
+#   FHVRSettings\fhvr_settings.cpp:943
+Learning mode starts by itself at the next game start. Or set the size manually with the slider.
+#   FHVRSettings\fhvr_settings.cpp:957
+Learning mode finds the best size and render scale for your PC in 3 drives of 3 minutes.
+#   FHVRSettings\fhvr_settings.cpp:959
+Learning mode finds the best size for your PC in 3 drives of 3 minutes.
+#   FHVRSettings\fhvr_settings.cpp:959
+ At half rate.
+#   FHVRSettings\fhvr_settings.cpp:962
+Stop learning mode
+#   FHVRSettings\fhvr_settings.cpp:966
+Start learning mode
+#   FHVRSettings\fhvr_settings.cpp:966, FHVRSettings\fhvr_settings.cpp:2108
+The game's own resolution (resolution=off in the ini).\nMove the slider to use a size of your own.
+#   FHVRSettings\fhvr_settings.cpp:983
+Run the game once: it sets itself up for this headset.
+#   FHVRSettings\fhvr_settings.cpp:985
+  (last used)
+#   FHVRSettings\fhvr_settings.cpp:1086
+Not seen yet: start the game in VR once
+#   FHVRSettings\fhvr_settings.cpp:1090
+Could not start %s (%d).
+#   FHVRSettings\fhvr_settings.cpp:1218, FHVRSettings\fhvr_settings.cpp:1218
+Starting %s...
+#   FHVRSettings\fhvr_settings.cpp:1222, FHVRSettings\fhvr_settings.cpp:1222
+FSR (as set in the ini - AMD's files are missing)
+#   FHVRSettings\fhvr_settings.cpp:1291
+Run the game once first: it sets itself up for this headset.
+#   FHVRSettings\fhvr_settings.cpp:1326
+Not saved yet: the hotkey for "%s" is not understood (%s).
+#   FHVRSettings\fhvr_settings.cpp:1339, FHVRSettings\fhvr_settings.cpp:1339
+ If Windows Security blocked it: Ransomware protection > Controlled folder access > allow GrayHorizon Settings.exe, or check that the file is not read-only.
+#   FHVRSettings\fhvr_settings.cpp:1381
+GrayHorizon Settings - not saved
+#   FHVRSettings\fhvr_settings.cpp:1384
+Nothing was changed.
+#   FHVRSettings\fhvr_settings.cpp:1387
+Saved.
+#   FHVRSettings\fhvr_settings.cpp:1389
+The game is running: they apply the next time it starts.
+#   FHVRSettings\fhvr_settings.cpp:1389, FHVRSettings\fhvr_settings.cpp:1390
+They apply the next time the game starts.
+#   FHVRSettings\fhvr_settings.cpp:1389, FHVRSettings\fhvr_settings.cpp:1390
+The language is saved. The game uses it the next time it starts.\n\nRestart GrayHorizon Settings now to show it here?
+#   FHVRSettings\fhvr_settings.cpp:1393
+%s is not there yet - the mod writes it while the game runs.
+#   FHVRSettings\fhvr_settings.cpp:1403, FHVRSettings\fhvr_settings.cpp:1403
+not seen in VR yet
+#   FHVRSettings\fhvr_settings.cpp:1544
+Full rate
+#   FHVRSettings\fhvr_settings.cpp:1557
+frame generation
+#   FHVRSettings\fhvr_settings.cpp:1558
+chosen by learning mode
+#   FHVRSettings\fhvr_settings.cpp:1559
+none
+#   FHVRSettings\fhvr_settings.cpp:1569
+The game has ended. This is the last status it sent.
+#   FHVRSettings\fhvr_settings.cpp:1600
+The game is not running. These are your saved settings; the live status shows here while it runs.
+#   FHVRSettings\fhvr_settings.cpp:1600
+pairs/s
+#   FHVRSettings\fhvr_settings.cpp:1610
+3 min ago
+#   FHVRSettings\fhvr_settings.cpp:1695
+now
+#   FHVRSettings\fhvr_settings.cpp:1695
+No status has arrived yet.
+#   FHVRSettings\fhvr_settings.cpp:1716
+HEADSET
+#   FHVRSettings\fhvr_settings.cpp:1805
+PICTURE
+#   FHVRSettings\fhvr_settings.cpp:1805
+VR & HEADSET
+#   FHVRSettings\fhvr_settings.cpp:1805
+PERFORMANCE
+#   FHVRSettings\fhvr_settings.cpp:1805
+VIDEO & OPTICS
+#   FHVRSettings\fhvr_settings.cpp:1805
+PANELS AND SEAT
+#   FHVRSettings\fhvr_settings.cpp:1805
+Runtime
+#   FHVRSettings\fhvr_settings.cpp:1806
+Headset
+#   FHVRSettings\fhvr_settings.cpp:1806
+Headset id
+#   FHVRSettings\fhvr_settings.cpp:1806
+Motion comp (OXRMC)
+#   FHVRSettings\fhvr_settings.cpp:1806
+Speed
+#   FHVRSettings\fhvr_settings.cpp:1806
+Last minute
+#   FHVRSettings\fhvr_settings.cpp:1807
+Summary
+#   FHVRSettings\fhvr_settings.cpp:1807
+Suggested
+#   FHVRSettings\fhvr_settings.cpp:1807
+Render
+#   FHVRSettings\fhvr_settings.cpp:1807
+Detail distances
+#   FHVRSettings\fhvr_settings.cpp:1807
+Picture trim
+#   FHVRSettings\fhvr_settings.cpp:1807
+Stable camera
+#   FHVRSettings\fhvr_settings.cpp:1808
+Anti-aliasing
+#   FHVRSettings\fhvr_settings.cpp:1808, FHVRSettings\fhvr_settings.cpp:2113
+Foveated rendering
+#   FHVRSettings\fhvr_settings.cpp:1808, FHVRSettings\fhvr_settings.cpp:2145
+HUD elements
+#   FHVRSettings\fhvr_settings.cpp:1808
+Car
+#   FHVRSettings\fhvr_settings.cpp:1808
+Seat offset
+#   FHVRSettings\fhvr_settings.cpp:1809
+ON
+#   FHVRSettings\fhvr_settings.cpp:1809
+off
+#   FHVRSettings\fhvr_settings.cpp:1809
+loaded
+#   FHVRSettings\fhvr_settings.cpp:1809
+not loaded
+#   FHVRSettings\fhvr_settings.cpp:1809
+for this car
+#   FHVRSettings\fhvr_settings.cpp:1809
+default
+#   FHVRSettings\fhvr_settings.cpp:1809
+waiting for the game to load (VR starts a few seconds after)
+#   FHVRSettings\fhvr_settings.cpp:1810
+no headset found - playing on the monitor (VR key to retry)
+#   FHVRSettings\fhvr_settings.cpp:1811
+FLAT VIEW (flat view key to return to 3D)
+#   FHVRSettings\fhvr_settings.cpp:1811
+Picture
+#   FHVRSettings\fhvr_settings.cpp:2024
+Options
+#   FHVRSettings\fhvr_settings.cpp:2024
+Hotkeys
+#   FHVRSettings\fhvr_settings.cpp:2024
+Status
+#   FHVRSettings\fhvr_settings.cpp:2024
+Tools
+#   FHVRSettings\fhvr_settings.cpp:2024
+Gamepad
+#   FHVRSettings\fhvr_settings.cpp:2024
+Drone
+#   FHVRSettings\fhvr_settings.cpp:2024
+Full
+#   FHVRSettings\fhvr_settings.cpp:2099
+FSR (AMD, any DirectX 12 card)
+#   FHVRSettings\fhvr_settings.cpp:2119
+VR runtime and language
+#   FHVRSettings\fhvr_settings.cpp:2192
+Reset to defaults
+#   FHVRSettings\fhvr_settings.cpp:2233, FHVRSettings\ghreset.inc:142, FHVRSettings\ghreset.inc:147 ...
+Restores selected items to default (a backup is saved automatically). **Please close the game before resetting.**
+#   FHVRSettings\fhvr_settings.cpp:2234
+Settings and hotkeys
+#   FHVRSettings\fhvr_settings.cpp:2237
+Seat positions
+#   FHVRSettings\fhvr_settings.cpp:2237
+HUD layouts
+#   FHVRSettings\fhvr_settings.cpp:2237
+Learned picture size (learning mode starts over)
+#   FHVRSettings\fhvr_settings.cpp:2237
+Open / close
+#   FHVRSettings\fhvr_settings.cpp:2276
+Up
+#   FHVRSettings\fhvr_settings.cpp:2276
+Down
+#   FHVRSettings\fhvr_settings.cpp:2276
+Left
+#   FHVRSettings\fhvr_settings.cpp:2276
+Right
+#   FHVRSettings\fhvr_settings.cpp:2277
+Enter
+#   FHVRSettings\fhvr_settings.cpp:2277
+Back
+#   FHVRSettings\fhvr_settings.cpp:2277
+Hotkeys, while the game has focus
+#   FHVRSettings\fhvr_settings.cpp:2284
+Use wheel to control drone, Forzavista, and photo mode
+#   FHVRSettings\fhvr_settings.cpp:2313
+Gamepad emulation
+#   FHVRSettings\fhvr_settings.cpp:2326
+Open the performance summary
+#   FHVRSettings\fhvr_settings.cpp:2368, FHVRSettings\ghsupport.inc:629
+Learning mode is done: the size and render scale it found are your settings now.
+#   FHVRSettings\fhvr_settings.cpp:2446
+Stop learning mode? The size it is on now will be under manual control: change it with the slider.
+#   FHVRSettings\fhvr_settings.cpp:2459
+Learning mode starts at the next game start. Skip it? The size shown will be under manual control: change it with the slider.
+#   FHVRSettings\fhvr_settings.cpp:2459
+Learning mode stopped: the size is now under manual control.
+#   FHVRSettings\fhvr_settings.cpp:2480
+Learning mode skipped: the size is now under manual control.
+#   FHVRSettings\fhvr_settings.cpp:2480
+Automatic learning mode is an experimental feature. It makes an attempt to dial in your graphics settings for the best quality and performance. It is not perfect but will give you a good starting point. After it's done you can fine tune the settings.\n\nHalf rate learns its own size and render scale, kept separate from full rate. Once full rate has been learned, half rate starts from it and often needs only 2 drives.\n\nA couple of important things:\n\n•  Automatic learning does NOT change anti-aliasing. Ideally, use DLSS for Nvidia, and FSR for all other graphics cards. If you have a powerful GPU/CPU, you can try using TAA. Automatic learning will work with any setting.\n•  This does not change any graphics quality settings in the game itself. If you are unhappy with the results, bump down some of the graphics quality settings and try automatic learning again.\n\nTo use, drive 3 times for a minimum of 3 minutes each time. Ideally, drive in an area that puts more demands on the game, such as in a downtown area where many buildings and cars are present. You will be prompted when you can restart for the next drive. Each time your resolution and render scale (if using DLSS/FSR) will be changed for the next benchmark. On some occasions, a 4th, or even 5th drive may be needed to verify the results.\n\nDon't change the game's graphics quality settings until automatic learning is finished. When it is complete, your best size per eye, and render scale (if using DLSS/FSR) will be set for you. Afterwards, you can make manual adjustments to those if you would like.\n\nStart now?
+#   FHVRSettings\fhvr_settings.cpp:2485
+Save the changes first?
+#   FHVRSettings\fhvr_settings.cpp:2549, FHVRSettings\fhvr_settings.cpp:2740
+Showing the settings for %s.
+#   FHVRSettings\fhvr_settings.cpp:2558, FHVRSettings\fhvr_settings.cpp:2558
+an earlier build
+#   FHVRSettings\fhvr_settings.cpp:2602
+GrayHorizon %s is available (this is %s).
+#   FHVRSettings\fhvr_settings.cpp:2665, FHVRSettings\fhvr_settings.cpp:2665
+GrayHorizon update
+#   FHVRSettings\fhvr_settings.cpp:2725, FHVRSettings\fhvr_settings.cpp:2731, FHVRSettings\fhvr_settings.cpp:2756 ...
+What's new:
+#   FHVRSettings\fhvr_settings.cpp:2729
+Install it now? Your settings and HUD layout stay as they are.
+#   FHVRSettings\fhvr_settings.cpp:2730
+GrayHorizon %s is installed. Start %s to use it.
+#   FHVRSettings\fhvr_settings.cpp:2753, FHVRSettings\fhvr_settings.cpp:2753
+Installing with administrator rights ...
+#   FHVRSettings\fhvr_settings.cpp:2774
+The update was not installed.
+#   FHVRSettings\fhvr_settings.cpp:2780
+An update is being installed. Close anyway? (Nothing in the game folder changes until the download is complete.)
+#   FHVRSettings\fhvr_settings.cpp:2976
+Some changes could not be saved (the line at the bottom says why). Close anyway?
+#   FHVRSettings\fhvr_settings.cpp:2981
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini.
+#   FHVRSettings\fhvr_settings.cpp:3290
+The game is running: changes apply the next time it starts.
+#   FHVRSettings\fhvr_settings.cpp:3363
+Changes apply the next time the game starts.
+#   FHVRSettings\fhvr_settings.cpp:3363
+  Run the game once: it sets itself up for this headset.
+#   FHVRSettings\fhvr_settings.cpp:3364
+Learning: %d%%
+#   FHVRSettings\fhvr_settings.cpp:776
+After trims the game renders %dx%d.
+#   FHVRSettings\fhvr_settings.cpp:799
+The game renders %dx%d.
+#   FHVRSettings\fhvr_settings.cpp:799
+After trims %dx%d. %s renders at %d%%: %dx%d.
+#   FHVRSettings\fhvr_settings.cpp:803
+%s renders at %d%%: %dx%d.
+#   FHVRSettings\fhvr_settings.cpp:804
+%s (not installed - system default is used)
+#   FHVRSettings\fhvr_settings.cpp:837
+Learning mode: drive %s of %s. Just drive - pause when it asks.
+#   FHVRSettings\fhvr_settings.cpp:945
+Learned in %s drives: %dx%d at %d%%. Render scale mattered %s%%, picture size %s%%.
+#   FHVRSettings\fhvr_settings.cpp:952
+Learned in %s drives: %dx%d.
+#   FHVRSettings\fhvr_settings.cpp:955
+%dx%d per eye.
+#   FHVRSettings\fhvr_settings.cpp:985
+%dx%d per eye, full resolution
+#   FHVRSettings\fhvr_settings.cpp:988
+%dx%d per eye, %d%% of full resolution (supersampled)
+#   FHVRSettings\fhvr_settings.cpp:989
+%dx%d per eye, %d%% of full resolution
+#   FHVRSettings\fhvr_settings.cpp:990
+The hotkey for "%s" is not understood:\n\n    %s\n\nWrite it like F6 or Ctrl+Shift+F6, or press a joystick button while the box has the focus. Several are separated by commas; "none" means no key.
+#   FHVRSettings\fhvr_settings.cpp:1335
+Could not write %d setting(s) to %s - %s(error %lu).%s
+#   FHVRSettings\fhvr_settings.cpp:1380
+Saved %d setting(s) to %s. %s
+#   FHVRSettings\fhvr_settings.cpp:1390
+field of view %s deg
+#   FHVRSettings\fhvr_settings.cpp:1542
+Launch %s
+#   FHVRSettings\fhvr_settings.cpp:2384
+Update to %s ...
+#   FHVRSettings\fhvr_settings.cpp:2663
+Close %s first: the game holds the mod's files while it runs.\n\nThe Update button stays here.
+#   FHVRSettings\fhvr_settings.cpp:2724
+GrayHorizon %s for %s is available (you have %s).
+#   FHVRSettings\fhvr_settings.cpp:2728
+GrayHorizon %s is installed.\n\nGrayHorizon Settings was updated too: it restarts now.
+#   FHVRSettings\fhvr_settings.cpp:2755
+Windows did not allow changes in the game folder:\n%s\n\nInstall with administrator rights?
+#   FHVRSettings\fhvr_settings.cpp:2761
+The update was not installed:\n\n%s
+#   FHVRSettings\fhvr_settings.cpp:2781, FHVRSettings\fhvr_settings.cpp:2799
+GrayHorizon VR for %s
+#   FHVRSettings\fhvr_settings.cpp:3313
+Headset profile
+#   FHVRSettings\fhvr_settings.cpp:2076
+Profile name
+#   FHVRSettings\fhvr_settings.cpp:2081
+Each headset keeps its own size, render scale, foveated rendering and trim.
+#   FHVRSettings\fhvr_settings.cpp:2084
+Size per eye
+#   FHVRSettings\fhvr_settings.cpp:2091
+DLSS and FSR render smaller and rebuild the full size: the fastest sharp picture. TAA smooths edges at the full size.
+#   FHVRSettings\fhvr_settings.cpp:2123
+Render scale
+#   FHVRSettings\fhvr_settings.cpp:2126
+How much of each eye's size the game renders before DLSS or FSR rebuilds it: lower is faster, higher is sharper. 100% is DLAA (anti-aliasing only).
+#   FHVRSettings\fhvr_settings.cpp:2141
+Coarser shading toward the edges of the view.
+#   FHVRSettings\fhvr_settings.cpp:2148
+Frame rate
+#   FHVRSettings\fhvr_settings.cpp:2151
+Half rate: renders at half the headset's refresh rate. Frame generation: DLSS or FSR highly recommended. The mod generates its own frames between the game's for smoother performance. Please note that windshield and window effects may be stretched and tags may flicker. Disable damage under difficulty settings for best results.
+#   FHVRSettings\fhvr_settings.cpp:2159
+Big performance gain:
+#   FHVRSettings\fhvr_settings.cpp:2165
+Trim top / bottom (%)
+#   FHVRSettings\fhvr_settings.cpp:2166
+Trim inner / outer (%)
+#   FHVRSettings\fhvr_settings.cpp:2171
+Some headsets do not show the whole picture the game draws. Increase until a black bar just appears at the top or bottom of your view, then back off slightly. Inner / outer do the same at the sides of each eye: inner is the side next to the nose, outer the side toward the ear. If using learning mode, restart it after final adjustments.
+#   FHVRSettings\fhvr_settings.cpp:2176
+Looking for graphics, resolution, or frame rate settings?
+#   FHVRSettings\fhvr_settings.cpp:2187
+Open the in-headset menu while playing to adjust them live (saved per headset).
+#   FHVRSettings\fhvr_settings.cpp:2188
+VR runtime
+#   FHVRSettings\fhvr_settings.cpp:2193
+Overrides your Windows active OpenXR runtime for this game only. Leave on **System default** to use your headset software's setting.
+#   FHVRSettings\fhvr_settings.cpp:2196
+Language
+#   FHVRSettings\fhvr_settings.cpp:2204
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\n**Note:** Open / close works anytime. All other controls only activate while the VR menu is open—otherwise, they pass straight through to the game.
+#   FHVRSettings\fhvr_settings.cpp:2269
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\nInputs used here are blocked from reaching the game to prevent accidental in-game actions.
+#   FHVRSettings\fhvr_settings.cpp:2285
+Use your steering wheel to control movement. Accel/Brake move forward/reverse and steering controls rotation. Map additional controls below. Any button mapped in this tab will override any other setting while these modes are active.
+#   FHVRSettings\fhvr_settings.cpp:2318
+Buttons can be mapped to an emulated Xbox 360 controller, replacing their normal input with the chosen Xbox 360 button. While in drone or menu mode, mappings from the Drone or Menu tabs override these bindings.
+#   FHVRSettings\fhvr_settings.cpp:2327
+Automatic
+#   FHVRSettings\fhvr_settings.cpp:2089
+Manual
+#   FHVRSettings\fhvr_settings.cpp:2089
+Use the game's own settings
+#   FHVRSettings\fhvr_settings.cpp:2089
+DLSS (NVIDIA RTX cards)
+#   FHVRSettings\fhvr_settings.cpp:2114
+TAA
+#   FHVRSettings\fhvr_settings.cpp:2114
+None
+#   FHVRSettings\fhvr_settings.cpp:2114
+Off
+#   FHVRSettings\fhvr_settings.cpp:2146
+Canted
+#   FHVRSettings\fhvr_settings.cpp:2201
+Automatic (Windows language)
+#   FHVRSettings\fhvr_settings.cpp:2206
+Set up ReShade...
+#   FHVRSettings\fhvr_settings.cpp:2225
+Reset to defaults...
+#   FHVRSettings\fhvr_settings.cpp:2244
+Restore a backup...
+#   FHVRSettings\fhvr_settings.cpp:2246
+This copy of GrayHorizon Settings does not carry the default settings for this game.
+#   FHVRSettings\ghreset.inc:72
+Tick what to reset first.
+#   FHVRSettings\ghreset.inc:142
+the settings and hotkeys
+#   FHVRSettings\ghreset.inc:150
+the seat positions
+#   FHVRSettings\ghreset.inc:150
+the HUD layouts
+#   FHVRSettings\ghreset.inc:150
+the learned picture size (learning mode starts over)
+#   FHVRSettings\ghreset.inc:151
+Put these back to how a new install has them?
+#   FHVRSettings\ghreset.inc:155
+before the update's setup
+#   FHVRSettings\ghreset.inc:208
+before a restore
+#   FHVRSettings\ghreset.inc:209
+before a reset to defaults
+#   FHVRSettings\ghreset.inc:211
+Restore a backup
+#   FHVRSettings\ghreset.inc:222
+There are no backups yet. Reset to defaults makes one, and so does running setup again after an update.
+#   FHVRSettings\ghreset.inc:225
+Could not create the backup folder %s - nothing was changed.
+#   FHVRSettings\ghreset.inc:80, FHVRSettings\ghreset.inc:254
+Could not back up %s - nothing was changed.
+#   FHVRSettings\ghreset.inc:86, FHVRSettings\ghreset.inc:260
+Could not write %s - the backup is in %s
+#   FHVRSettings\ghreset.inc:100
+Close %s first: the mod reads these files when the game starts and writes some of them while it runs.
+#   FHVRSettings\ghreset.inc:146, FHVRSettings\ghreset.inc:239
+Your current files are copied into "%s" in %s first.
+#   FHVRSettings\ghreset.inc:156, FHVRSettings\ghreset.inc:249
+Done. The old files are in\n%s\n\nGrayHorizon Settings opens again with the new values.
+#   FHVRSettings\ghreset.inc:164
+Put back the settings saved %s?
+#   FHVRSettings\ghreset.inc:248
+Could not write %s - the files from before are in %s
+#   FHVRSettings\ghreset.inc:265
+Done. The files from before the restore are in\n%s\n\nGrayHorizon Settings opens again with the restored values.
+#   FHVRSettings\ghreset.inc:268
+Unpacking ...
+#   FHVRSettings\ghupdate.cpp:317
+Installing ...
+#   FHVRSettings\ghupdate.cpp:377
+Downloading the update (%s MB) ...
+#   FHVRSettings\ghupdate.cpp:308
+Downloading %s (%s of %s, %s MB) ...
+#   FHVRSettings\ghupdate.cpp:364
+%s is not there yet.
+#   FHVRSettings\ghsupport.inc:276, FHVRSettings\ghsupport.inc:276
+The picture of this window could not be made.
+#   FHVRSettings\ghsupport.inc:285
+The picture of this window could not be saved.
+#   FHVRSettings\ghsupport.inc:291
+Picture saved: %s
+#   FHVRSettings\ghsupport.inc:292, FHVRSettings\ghsupport.inc:292
+No status has arrived yet: the game sends it while it runs.
+#   FHVRSettings\ghsupport.inc:298
+The status could not be copied.
+#   FHVRSettings\ghsupport.inc:313
+The live status is copied: paste it into a message or a GitHub issue.
+#   FHVRSettings\ghsupport.inc:314
+Make the package
+#   FHVRSettings\ghsupport.inc:538
+Zip up GrayHorizon's settings and logs for a bug report?
+#   FHVRSettings\ghsupport.inc:540
+The package holds the settings, the logs of this game session and the three before it, the performance summary, the live status, a picture of this window, and a list of your PC's parts, VR runtime, game folder files and recent game crashes.\n\nYour Windows user folder and PC name are blanked out. Nothing is sent anywhere: the zip goes on your desktop, ready to attach to a GitHub issue.
+#   FHVRSettings\ghsupport.inc:541
+Making the support package...
+#   FHVRSettings\ghsupport.inc:563
+The support package could not be saved.
+#   FHVRSettings\ghsupport.inc:611
+Support package saved (%.1f MB): %s
+#   FHVRSettings\ghsupport.inc:612, FHVRSettings\ghsupport.inc:612
+Files
+#   FHVRSettings\ghsupport.inc:628
+The settings file, the mod's log and its performance summary open in Notepad.
+#   FHVRSettings\ghsupport.inc:628
+Open the settings file
+#   FHVRSettings\ghsupport.inc:629
+Open the log
+#   FHVRSettings\ghsupport.inc:629
+Folders
+#   FHVRSettings\ghsupport.inc:630
+Open the game folder (settings and logs)
+#   FHVRSettings\ghsupport.inc:631
+Open the folder with the settings and logs
+#   FHVRSettings\ghsupport.inc:631
+Open the game folder
+#   FHVRSettings\ghsupport.inc:632
+Open the screenshots folder
+#   FHVRSettings\ghsupport.inc:632
+Help
+#   FHVRSettings\ghsupport.inc:634
+For a GitHub issue: the support package is one zip on the desktop with the settings, the logs, the live status and a picture of this window. Your Windows user name and PC name are blanked out. Nothing is sent anywhere.
+#   FHVRSettings\ghsupport.inc:634
+Copy the live status
+#   FHVRSettings\ghsupport.inc:636
+Save a picture of this window
+#   FHVRSettings\ghsupport.inc:636
+Make a support package...
+#   FHVRSettings\ghsupport.inc:636
+Disables custom shaders and extra hooks to troubleshoot crashes
+#   FHVRSettings\ghsupport.inc:645, FHVRSettings\ghsupport.inc:645
+GrayHorizon support package, %04u-%02u-%02u %02u:%02u\n\n
+#   FHVRSettings\ghsupport.inc:407
+Game:                %s%s\n
+#   FHVRSettings\ghsupport.inc:408
+GrayHorizon:         %s\n
+#   FHVRSettings\ghsupport.inc:410
+GrayHorizon Settings %s\n
+#   FHVRSettings\ghsupport.inc:412
+Game exe:            %s\n
+#   FHVRSettings\ghsupport.inc:414
+Install:             %s\n
+#   FHVRSettings\ghsupport.inc:415
+Windows:             %s %s, build %s.%s\n
+#   FHVRSettings\ghsupport.inc:422
+Memory:              %.1f GB (%.1f GB free)\n
+#   FHVRSettings\ghsupport.inc:428
+%s, %.1f GB, driver %s
+#   FHVRSettings\ghsupport.inc:440
+\nCrashes of %s in the last 14 days (Windows event log):\n
+#   FHVRSettings\ghsupport.inc:471
+Add the newest headset screenshot (%s, %.1f MB)
+#   FHVRSettings\ghsupport.inc:536
+
+# --- FH3 Settings (45)
+Start FH3 Data Out with the game
+#   FH3VR\settings\fhvr_settings.cpp:196
+Start the game with the Start button: it sets itself up for this headset, and learning mode starts as you drive.
+#   FH3VR\settings\fhvr_settings.cpp:1124
+Start the game once with the Start button: it sets itself up for this headset.
+#   FH3VR\settings\fhvr_settings.cpp:1168
+Start the game once with the Start button first: it sets itself up for this headset.
+#   FH3VR\settings\fhvr_settings.cpp:1405
+Saved - but OpenXR Toolkit's own settings could not be opened to FH3 from here: close the game and save again with GrayHorizon Settings started on its own.
+#   FH3VR\settings\fhvr_settings.cpp:1478
+Giving Store apps read access to SteamVR's folder - this takes a little while ...
+#   FH3VR\settings\fhvr_settings.cpp:1951
+FH3 Data Out wasn't started: FH3DataOut.exe isn't beside GrayHorizon Settings (it comes with the GrayHorizon FH3 download).
+#   FH3VR\settings\fhvr_settings.cpp:2000
+Forza Horizon 3 now starts from GrayHorizon Settings (the "Start Forza Horizon 3" button), so OpenXR Toolkit and FH3 Data Out can work.\n\nPut a "GrayHorizon FH3" shortcut on the desktop that starts FH3 this way?
+#   FH3VR\settings\fhvr_settings.cpp:2051
+Starts Forza Horizon 3 with GrayHorizon VR
+#   FH3VR\settings\fhvr_settings.cpp:2068
+The "GrayHorizon FH3" shortcut is on the desktop.
+#   FH3VR\settings\fhvr_settings.cpp:2074
+Couldn't make the desktop shortcut.
+#   FH3VR\settings\fhvr_settings.cpp:2074
+Not found beside GrayHorizon Settings
+#   FH3VR\settings\fhvr_settings.cpp:2144
+Not saved yet: FH3 Data Out "%s" is not a destination (address:port).
+#   FH3VR\settings\fhvr_settings.cpp:2192, FH3VR\settings\fhvr_settings.cpp:2192
+Not saved yet: FH3 Data Out packets per second is 1 to 1000.
+#   FH3VR\settings\fhvr_settings.cpp:2202
+FH3 Data Out: packets per second is 1 to 1000 (60 is the games' own rate).
+#   FH3VR\settings\fhvr_settings.cpp:2204
+Data Out
+#   FH3VR\settings\fhvr_settings.cpp:2957
+FH3 Data Out: telemetry for motion rigs, bass shakers and dashboards
+#   FH3VR\settings\fhvr_settings.cpp:3275
+Launch Forza Horizon 3
+#   FH3VR\settings\fhvr_settings.cpp:3362
+Forza Horizon 3 is running already.
+#   FH3VR\settings\fhvr_settings.cpp:3548
+Couldn't start %s (Windows error %lu).
+#   FH3VR\settings\fhvr_settings.cpp:3558, FH3VR\settings\fhvr_settings.cpp:3558
+Windows couldn't start Forza Horizon 3 - gh3start.log beside gh3vr.log has the details.
+#   FH3VR\settings\fhvr_settings.cpp:3564
+Starting Forza Horizon 3 with GrayHorizon ...
+#   FH3VR\settings\fhvr_settings.cpp:3569
+Windows would not open it from here (the game's sandbox). The files are in the folder FH3 keeps them in: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+#   FH3VR\settings\fhvr_settings.cpp:3879
+FH3 Data Out: FH3DataOut.exe isn't beside GrayHorizon Settings - it comes with the GrayHorizon FH3 download.
+#   FH3VR\settings\fhvr_settings.cpp:4017
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini\n(Forza Horizon 3: beside forza_x64_release_final.exe with the mod installed, or beside GrayHorizon FH3.exe).
+#   FH3VR\settings\fhvr_settings.cpp:4389
+  Start the game once with the Start button: it sets itself up for this headset.
+#   FH3VR\settings\fhvr_settings.cpp:4485
+SteamVR can't read its own files from inside Forza Horizon 3 on this PC, so the headset would show only the HUD panels and no 3D view.\n\nGrayHorizon Settings can fix that by giving Store apps (FH3 is one) read access to the SteamVR folder:\n%s\n\nNothing else is changed. Windows asks for administrator rights. Fix it now?
+#   FH3VR\settings\fhvr_settings.cpp:1928
+The SteamVR folder's permissions could not be changed:\n%s\n\ngh3start.log beside gh3vr.log has the details.
+#   FH3VR\settings\fhvr_settings.cpp:1971
+FH3 Data Out: "%s" is not a destination.\n\nWrite it as address:port, for example 127.0.0.1:8888 (this PC) or 192.168.1.20:20777.
+#   FH3VR\settings\fhvr_settings.cpp:2194
+%s is missing from this folder, so Forza Horizon 3 can't start with the mod. Starting the game from the Windows Start menu runs it without the mod.\n\nWindows Security or another antivirus most likely removed it. That is a false alarm: the file is part of GrayHorizon.\n\nTo get it back, open Windows Security > Virus & threat protection > Protection history, pick the entry for %s and choose Allow or Restore. Or allow it there and unzip GrayHorizon-FH3.zip into this folder again.\n\nOpen Windows Security now?
+#   FH3VR\settings\fhvr_settings.cpp:3527
+%s is missing from this folder - press Start for help.
+#   FH3VR\settings\fhvr_settings.cpp:4487
+Looking for graphics, resolution, or frame rate settings? Open the in-headset menu while playing to adjust them live (saved per headset).
+#   FH3VR\settings\fhvr_settings.cpp:3121
+Forza Horizon 3 runs in the Microsoft Store app sandbox, where only SteamVR works. GrayHorizon uses SteamVR for this game even when another runtime is the Windows default.
+#   FH3VR\settings\fhvr_settings.cpp:3132
+Forza Horizon 3 never got the Data Out option of the later games. FH3 Data Out (included) sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. Ticked, it starts minimized with FH3 when FH3 is started from here, and closes with it.
+#   FH3VR\settings\fhvr_settings.cpp:3277
+Program
+#   FH3VR\settings\fhvr_settings.cpp:3284
+Send to
+#   FH3VR\settings\fhvr_settings.cpp:3288
+Address:port, up to three. 127.0.0.1 is this PC: SimHub listens on 127.0.0.1:8888 unless set otherwise; use the port each program is set to for Forza Horizon. Leave a box empty for none.
+#   FH3VR\settings\fhvr_settings.cpp:3292
+Packets per second
+#   FH3VR\settings\fhvr_settings.cpp:3294
+These are kept in FH3DataOut.ini beside FH3DataOut.exe: running FH3 Data Out on its own, you can edit that file instead. Changes apply the next time FH3 Data Out starts.
+#   FH3VR\settings\fhvr_settings.cpp:3305
+SteamVR (always, for Forza Horizon 3)
+#   FH3VR\settings\fhvr_settings.cpp:3129
+SteamVR - NOT INSTALLED: install SteamVR from Steam
+#   FH3VR\settings\fhvr_settings.cpp:3129
+(60 is the games' own rate)
+#   FH3VR\settings\fhvr_settings.cpp:3296
+Feed OpenXR-MotionCompensation in VR (motion compensation inside FH3's sandbox)
+#   FH3VR\settings\fhvr_settings.cpp:3298
+Live readout in its window
+#   FH3VR\settings\fhvr_settings.cpp:3301
+Precise packet timing (a 1 ms system timer)
+#   FH3VR\settings\fhvr_settings.cpp:3303
+
+# --- FH6 mod (headset menu and messages) (322)
+Deleted (it is in the Recycle Bin)
+#   FH6VR\vr\ghphoto.inc:240
+Could not delete it (see the log)
+#   FH6VR\vr\ghphoto.inc:242
+%d of %d:  %s  %s\nLeft / right: next  -  Enter twice: delete  -  Back: all screenshots
+#   FH6VR\vr\ghphoto.inc:261
+3D screenshot could not be read
+#   FH6VR\vr\ghphoto.inc:264
+3D photos: the headset would not take a picture this size
+#   FH6VR\vr\ghphoto.inc:348
+3D screenshots
+#   FH6VR\vr\ghphotodraw.inc:146
+%d of %d
+#   FH6VR\vr\ghphotodraw.inc:149
+Looking for 3D screenshots...
+#   FH6VR\vr\ghphotodraw.inc:160
+No 3D screenshots yet
+#   FH6VR\vr\ghphotodraw.inc:160
+Take one with the screenshot key, or with Take a 3D screenshot on this page.
+#   FH6VR\vr\ghphotodraw.inc:163
+Arrows: choose
+#   FH6VR\vr\ghphotodraw.inc:214
+Enter: view in 3D
+#   FH6VR\vr\ghphotodraw.inc:214
+Back: close
+#   FH6VR\vr\ghphotodraw.inc:214, FH6VR\vr\ghmenu.inc:857
+on
+#   FH6VR\vr\ghmenudraw.inc:313, FH6VR\vr\ghmenudraw.inc:651, FH6VR\vr\ghmenu.inc:283 ...
+ - Update Available
+#   FH6VR\vr\ghmenudraw.inc:334, FH6VR\vr\ghmenudraw.inc:739, FH6VR\vr\ghmenu.inc:772
+Enter again to reset
+#   FH6VR\vr\ghmenu.inc:312
+Enter again to restore
+#   FH6VR\vr\ghmenu.inc:314
+none saved
+#   FH6VR\vr\ghmenu.inc:314
+not available
+#   FH6VR\vr\ghmenu.inc:340
+arrows move it
+#   FH6VR\vr\ghmenu.inc:349, FH6VR\vr\ghmenu.inc:360
+<  nearer / farther  >
+#   FH6VR\vr\ghmenu.inc:350
+<  smaller / larger  >
+#   FH6VR\vr\ghmenu.inc:351
+always solid
+#   FH6VR\vr\ghmenu.inc:354
+arrows resize it
+#   FH6VR\vr\ghmenu.inc:361
+needs DLSS or FSR
+#   FH6VR\vr\ghmenu.inc:371
+applying...
+#   FH6VR\vr\ghmenu.inc:379
+not measured yet
+#   FH6VR\vr\ghmenu.inc:384, FH6VR\vr\xrhook.cpp:7316
+active  ›
+#   FH6VR\vr\ghmenu.inc:397
+recommended
+#   FH6VR\vr\ghmenu.inc:424
+in use
+#   FH6VR\vr\ghmenu.inc:425
+Enter: use
+#   FH6VR\vr\ghmenu.inc:425
+no car yet
+#   FH6VR\vr\ghmenu.inc:440
+Video: Trim
+#   FH6VR\vr\ghmenu.inc:474
+This version can get more out of your PC than the one you set up with, so we suggest running setup again:
+#   FH6VR\vr\ghmenu.inc:497
+**Trim**, **upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+#   FH6VR\vr\ghmenu.inc:499
+**Trim**, **upscaler**, then a short test drive so the mod can tune itself.
+#   FH6VR\vr\ghmenu.inc:499
+**Upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+#   FH6VR\vr\ghmenu.inc:499
+**Upscaler**, then a short test drive so the mod can tune itself.
+#   FH6VR\vr\ghmenu.inc:499
+Your current settings are saved first. If you liked them better, put them back any time under **System > Restore settings from before the update**.
+#   FH6VR\vr\ghmenu.inc:504
+Welcome to GrayHorizon!
+#   FH6VR\vr\ghmenu.inc:509
+We detected a new headset. Four quick steps will dial in the sharpest picture your PC can smoothly run:
+#   FH6VR\vr\ghmenu.inc:510
+We detected a new headset. Three quick steps will dial in the sharpest picture your PC can smoothly run:
+#   FH6VR\vr\ghmenu.inc:510
+We detected a new headset. Two quick steps will dial in the sharpest picture your PC can smoothly run:
+#   FH6VR\vr\ghmenu.inc:510
+**Trim the hidden** edges of the screen
+#   FH6VR\vr\ghmenu.inc:514
+**Pick an upscaler** for your graphics card
+#   FH6VR\vr\ghmenu.inc:515
+**Pick foveated rendering**: less detail at the edges, more speed
+#   FH6VR\vr\ghmenu.inc:516
+Take a short test drive so the mod can tune itself
+#   FH6VR\vr\ghmenu.inc:517
+Your headset lenses hide the very edges of the screen, so there's no reason to render them. Every percent you trim is free performance.
+#   FH6VR\vr\ghmenu.inc:525
+Look straight ahead—the **yellow border** shows what gets cut. Raise **Top** until the yellow just enters your view, then back it off one step. Repeat for **Bottom**, **Nose side**, and **Outer side**.
+#   FH6VR\vr\ghmenu.inc:527
+Rendering at a smaller size and upscaling gives you a sharper image at a smoother frame rate.
+#   FH6VR\vr\ghmenu.inc:535
+•  **DLSS**: Best quality on NVIDIA RTX cards
+#   FH6VR\vr\ghmenu.inc:540
+•  **FSR**: Works well on any graphics card
+#   FH6VR\vr\ghmenu.inc:542
+•  **Off**: Native resolution (needs a very fast GPU; unlocks TAA anti-aliasing below)
+#   FH6VR\vr\ghmenu.inc:543
+Changes apply right away, so the view may hitch for a moment.
+#   FH6VR\vr\ghmenu.inc:545
+Renders the edges of each eye's view at lower resolution—where lens blur is already strongest—and puts the saved GPU power toward sharper visuals.
+#   FH6VR\vr\ghmenu.inc:551
+•  **Off**: Full detail across the whole view
+#   FH6VR\vr\ghmenu.inc:554
+•  **Quality**: Full detail out to 40° from center (recommended)
+#   FH6VR\vr\ghmenu.inc:555
+•  **Balanced**: Full detail out to 30° from center
+#   FH6VR\vr\ghmenu.inc:556
+•  **Performance**: Full detail out to 22° from center; fastest frame rates
+#   FH6VR\vr\ghmenu.inc:557
+Cycle through the options while glancing toward the edges, and pick the lowest setting that still looks sharp. Learning Mode will calibrate the image to match.
+#   FH6VR\vr\ghmenu.inc:559
+Just drive as you normally would. GrayHorizon will test a few resolutions—plus full frame rate vs. half rate with frame generation—for about 3 minutes each, then keep the best match for your PC.
+#   FH6VR\vr\ghmenu.inc:566
+Expect the sharpness to shift between drives while it tests. You can tweak anything later under **Graphics** or **System > Learning mode**.
+#   FH6VR\vr\ghmenu.inc:568
+Learning mode is done!
+#   FH6VR\vr\ghmenu.inc:661
+Changes take effect the next time you pause, and you can switch anytime under System > Learning mode.
+#   FH6VR\vr\ghmenu.inc:665
+Your PC can run the game two ways. Both are ready — pick whichever looks and feels better to you:
+#   FH6VR\vr\ghmenu.inc:667
+**SMOOTH (Full Rate):** The game draws every frame. Motion feels the most natural, though the image is a bit softer.
+#   FH6VR\vr\ghmenu.inc:668
+**SHARP (Half Rate + Frame Gen):** The game draws every other frame and GrayHorizon generates the ones in between. You get a much sharper image, though fast-moving objects, road markers, and windshield cracks can shimmer or pulse. (Tip: Turn vehicle damage off in the game's Difficulty settings to prevent windshield cracks.)
+#   FH6VR\vr\ghmenu.inc:669
+We picked **Sharp** for you: on your PC, Smooth needs a much softer picture.
+#   FH6VR\vr\ghmenu.inc:672
+We picked **Smooth** for you.
+#   FH6VR\vr\ghmenu.inc:672
+Your PC is set up for the best picture it can run smoothly (half rate + frame generation).
+#   FH6VR\vr\ghmenu.inc:676
+Your PC is set up for the best picture it can run smoothly.
+#   FH6VR\vr\ghmenu.inc:676
+Setup
+#   FH6VR\vr\ghmenu.inc:709
+Reset
+#   FH6VR\vr\ghmenu.inc:710
+Displays
+#   FH6VR\vr\ghmenu.inc:710
+Cockpit
+#   FH6VR\vr\ghmenu.inc:806
+Adjust HUD
+#   FH6VR\vr\ghmenu.inc:806, FH6VR\vr\ghmenu.inc:69
+Graphics
+#   FH6VR\vr\ghmenu.inc:806
+System
+#   FH6VR\vr\ghmenu.inc:806
+Learning mode: set these first, then start
+#   FH6VR\vr\ghmenu.inc:824
+Arrows: move  -  Enter or Back: done
+#   FH6VR\vr\ghmenu.inc:850
+Up / down: category  -  Enter or right: open  -  Back: close
+#   FH6VR\vr\ghmenu.inc:851
+Left / right: change
+#   FH6VR\vr\ghmenu.inc:853
+Enter: select
+#   FH6VR\vr\ghmenu.inc:853
+Enter: open
+#   FH6VR\vr\ghmenu.inc:853
+Enter or left / right: switch
+#   FH6VR\vr\ghmenu.inc:853
+Up / down: choose
+#   FH6VR\vr\ghmenu.inc:856
+Back: categories
+#   FH6VR\vr\ghmenu.inc:857
+Back: back
+#   FH6VR\vr\ghmenu.inc:857
+<  %+.0f cm  >
+#   FH6VR\vr\ghmenu.inc:322, FH6VR\vr\ghmenu.inc:326
+<  %d pixel  >
+#   FH6VR\vr\ghmenu.inc:362
+<  %d pixels  >
+#   FH6VR\vr\ghmenu.inc:362
+<  %d%%  >  %ux%u
+#   FH6VR\vr\ghmenu.inc:374, FH6VR\vr\ghmenu.inc:385
+Headset %dx%d  -  render scale %d%%
+#   FH6VR\vr\ghmenu.inc:419
+Headset %dx%d
+#   FH6VR\vr\ghmenu.inc:420
+<  %+.2f stops  >
+#   FH6VR\vr\ghmenu.inc:435, FH6VR\vr\ghmenu.inc:442
+Video: Trim  -  each eye %ux%u
+#   FH6VR\vr\ghmenu.inc:473
+GrayHorizon has been updated to %s!
+#   FH6VR\vr\ghmenu.inc:495
+Step %d of %d: Trim
+#   FH6VR\vr\ghmenu.inc:521
+  -  each eye %ux%u
+#   FH6VR\vr\ghmenu.inc:524
+Step %d of %d: Upscaler
+#   FH6VR\vr\ghmenu.inc:533
+Step %d of %d: Foveated rendering
+#   FH6VR\vr\ghmenu.inc:549
+Step %d of %d: Learning mode
+#   FH6VR\vr\ghmenu.inc:564
+%d%%  %ux%u
+#   FH6VR\vr\ghmenu.inc:726
+Car: %s
+#   FH6VR\vr\ghmenu.inc:801
+Adjust HUD: %s
+#   FH6VR\vr\ghmenu.inc:819
+Capture area: %s
+#   FH6VR\vr\ghmenu.inc:819
+Setup is on System > Learning mode,\nwhenever you want it.
+#   FH6VR\vr\ghmenu.inc:1018
+No settings from before an update are saved
+#   FH6VR\vr\ghmenu.inc:1022
+Your settings from before the update are back.\nRestart the game to use all of them.
+#   FH6VR\vr\ghmenu.inc:1035
+Could not restore the settings
+#   FH6VR\vr\ghmenu.inc:1035
+Learning mode is on System > Learning mode,\nwhenever you want it.
+#   FH6VR\vr\ghmenu.inc:1045
+Seat: this car uses the default seat again
+#   FH6VR\vr\ghmenu.inc:1088
+Seat: the default seat is back to the built-in position
+#   FH6VR\vr\ghmenu.inc:1088
+Exposure back to 0 (global and this car)
+#   FH6VR\vr\ghmenu.inc:1089
+HUD: this car uses the default layout again
+#   FH6VR\vr\ghmenu.inc:1090
+HUD: no car known yet - nothing to reset
+#   FH6VR\vr\ghmenu.inc:1090
+HUD misaligned or panels missing?\nOpen the menu: %s\nthen Adjust HUD > Capture area.
+#   FH6VR\vr\ghmenu.inc:1289
+Seat forward / back
+#   FH6VR\vr\ghmenu.inc:49
+Seat up / down
+#   FH6VR\vr\ghmenu.inc:49
+Speedometer
+#   FH6VR\vr\ghmenu.inc:50, FH6VR\vr\ghmenu.inc:69
+Hide HUD
+#   FH6VR\vr\ghmenu.inc:50, FH6VR\vr\ghmenu.inc:69
+Exposure (saved per car)
+#   FH6VR\vr\ghmenu.inc:52
+Take a 3D screenshot
+#   FH6VR\vr\ghmenu.inc:54
+View 3D screenshots
+#   FH6VR\vr\ghmenu.inc:58
+Flat view
+#   FH6VR\vr\ghmenu.inc:60
+Flat screen size
+#   FH6VR\vr\ghmenu.inc:60
+Menu size
+#   FH6VR\vr\ghmenu.inc:62
+Exposure (global)
+#   FH6VR\vr\ghmenu.inc:65
+Frame rate readout
+#   FH6VR\vr\ghmenu.inc:73
+Performance display
+#   FH6VR\vr\ghmenu.inc:73
+Learning mode
+#   FH6VR\vr\ghmenu.inc:75, FH6VR\vr\ghmenu.inc:112
+Welcome & setup guide
+#   FH6VR\vr\ghmenu.inc:78, FH6VR\vr\ghmenu.inc:123
+Restore settings from before the update
+#   FH6VR\vr\ghmenu.inc:79
+Reset seat position
+#   FH6VR\vr\ghmenu.inc:81
+Reset exposure (global + this car)
+#   FH6VR\vr\ghmenu.inc:81
+Reset this car's HUD layout
+#   FH6VR\vr\ghmenu.inc:82
+Upscaler
+#   FH6VR\vr\ghmenu.inc:86, FH6VR\vr\ghmenu.inc:114, FH6VR\vr\ghmenu.inc:121 ...
+DLSS preset
+#   FH6VR\vr\ghmenu.inc:86, FH6VR\vr\ghmenu.inc:114
+Scale preset
+#   FH6VR\vr\ghmenu.inc:87, FH6VR\vr\ghmenu.inc:115
+Sharpness
+#   FH6VR\vr\ghmenu.inc:87, FH6VR\vr\ghmenu.inc:94, FH6VR\vr\ghmenu.inc:115
+Trim
+#   FH6VR\vr\ghmenu.inc:88, FH6VR\vr\ghmenu.inc:116, FH6VR\vr\ghmenu.inc:121
+Run at half frame rate
+#   FH6VR\vr\ghmenu.inc:98
+Element
+#   FH6VR\vr\ghmenu.inc:101
+On / off
+#   FH6VR\vr\ghmenu.inc:101
+Move it
+#   FH6VR\vr\ghmenu.inc:101, FH6VR\vr\ghmenu.inc:104
+Distance
+#   FH6VR\vr\ghmenu.inc:101
+Size
+#   FH6VR\vr\ghmenu.inc:102
+Opacity
+#   FH6VR\vr\ghmenu.inc:102
+Background
+#   FH6VR\vr\ghmenu.inc:102
+Capture area
+#   FH6VR\vr\ghmenu.inc:102
+Save as the default for all cars
+#   FH6VR\vr\ghmenu.inc:103
+Resize it
+#   FH6VR\vr\ghmenu.inc:104
+Step
+#   FH6VR\vr\ghmenu.inc:104
+Learning
+#   FH6VR\vr\ghmenu.inc:121
+Half rate + frame gen
+#   FH6VR\vr\ghmenu.inc:121
+Top
+#   FH6VR\vr\ghmenu.inc:126, FH6VR\vr\ghmenu.inc:140
+Bottom
+#   FH6VR\vr\ghmenu.inc:126, FH6VR\vr\ghmenu.inc:140
+Nose side
+#   FH6VR\vr\ghmenu.inc:126, FH6VR\vr\ghmenu.inc:140
+Outer side
+#   FH6VR\vr\ghmenu.inc:126, FH6VR\vr\ghmenu.inc:140
+Start
+#   FH6VR\vr\ghmenu.inc:133
+Skip for now
+#   FH6VR\vr\ghmenu.inc:133
+Run setup again
+#   FH6VR\vr\ghmenu.inc:137
+Keep my settings
+#   FH6VR\vr\ghmenu.inc:137
+Next
+#   FH6VR\vr\ghmenu.inc:144, FH6VR\vr\ghmenu.inc:145, FH6VR\vr\ghmenu.inc:148
+Later
+#   FH6VR\vr\ghmenu.inc:150
+Smooth  (full rate)
+#   FH6VR\vr\ghmenu.inc:153
+Sharp  (half rate + frame gen)
+#   FH6VR\vr\ghmenu.inc:153
+Done
+#   FH6VR\vr\ghmenu.inc:153
+Native
+#   FH6VR\vr\camhook.cpp:4171
+Ultra quality
+#   FH6VR\vr\camhook.cpp:4171
+Custom
+#   FH6VR\vr\camhook.cpp:4189
+Enter: start
+#   FH6VR\vr\camhook.cpp:4314
+Auto
+#   FH6VR\vr\camhook.cpp:4543
+OFF
+#   FH6VR\vr\camhook.cpp:4660
+Ctrl + / -: opacity  -  Ctrl+PgUp / PgDn: background\n
+#   FH6VR\vr\camhook.cpp:4661
+Pause once to line the HUD up again
+#   FH6VR\vr\camhook.cpp:4011, FH6VR\vr\camhook.cpp:4244
+Switched to this headset's own settings
+#   FH6VR\vr\camhook.cpp:4124
+Size per eye %ux%u, render scale %.0f%%
+#   FH6VR\vr\camhook.cpp:4128
+Size per eye %ux%u
+#   FH6VR\vr\camhook.cpp:4128
+Learning mode adjusting...
+#   FH6VR\vr\camhook.cpp:4162
+Learning mode is running:\nstop it first to change half rate
+#   FH6VR\vr\camhook.cpp:4283
+active (half rate)  -  Enter: stop
+#   FH6VR\vr\camhook.cpp:4313
+active  -  Enter: stop
+#   FH6VR\vr\camhook.cpp:4313
+Learning mode stopped
+#   FH6VR\vr\camhook.cpp:4322
+Learning mode active.\nJust drive.
+#   FH6VR\vr\camhook.cpp:4325
+%dx%d at %.0f%%  (in use)
+#   FH6VR\vr\camhook.cpp:4336
+%dx%d at %.0f%%  -  Enter: use
+#   FH6VR\vr\camhook.cpp:4336
+%dx%d  (in use)
+#   FH6VR\vr\camhook.cpp:4337
+%dx%d  -  Enter: use
+#   FH6VR\vr\camhook.cpp:4337
+Learning mode active
+#   FH6VR\vr\camhook.cpp:4372
+Seat: forward %+.0f cm, up %+.0f cm
+#   FH6VR\vr\camhook.cpp:4625
+  opacity %d%%  background %d%%
+#   FH6VR\vr\camhook.cpp:4651
+Calibrating: %s (%s)%s\nTab: next element  -  Ctrl+Tab: on / off\nArrows: move it (Shift: fine)  -  PgUp / PgDn: depth  -  + / -: size\nAlt+arrows: capture area (Shift x10)  -  Ctrl+arrows: resize it\n%s%s again: save for this car\n%s: save as the default for all cars
+#   FH6VR\vr\camhook.cpp:4652
+Finish calibrating first
+#   FH6VR\vr\camhook.cpp:4667
+HUD saved %s
+#   FH6VR\vr\camhook.cpp:4686
+Anti-aliasing is done by the upscaler
+#   FH6VR\vr\camhook.cpp:4703
+Anti-aliasing: %s
+#   FH6VR\vr\camhook.cpp:4711
+Upscaler sharpness %.1f
+#   FH6VR\vr\camhook.cpp:4728
+Anti-aliasing sharpness %.1f
+#   FH6VR\vr\camhook.cpp:4728
+Stable camera: off
+#   FH6VR\vr\camhook.cpp:4736
+Stable camera: ON
+#   FH6VR\vr\camhook.cpp:4736
+Stable camera: ON (finding the car - drive a bit)
+#   FH6VR\vr\camhook.cpp:4736
+Render size stress: stopped
+#   FH6VR\vr\camhook.cpp:4746
+Render size stress: 120 changes, 6 minutes
+#   FH6VR\vr\camhook.cpp:4751
+Render size stress: done
+#   FH6VR\vr\camhook.cpp:4764
+Headset images %ux%u, render %ux%u
+#   FH6VR\vr\camhook.cpp:4783
+Render size %ux%u
+#   FH6VR\vr\camhook.cpp:4790
+Frame generation: needs half rate (Settings)
+#   FH6VR\vr\camhook.cpp:4795
+Frame generation: %s
+#   FH6VR\vr\camhook.cpp:4801
+Frame capture
+#   FH6VR\vr\camhook.cpp:4812
+Foveated rendering: not available (gh6vr.ini dx_extras=1)
+#   FH6VR\vr\camhook.cpp:4821
+Foveated rendering: %s
+#   FH6VR\vr\camhook.cpp:4834
+%.0f fps   %.0f pairs/s   %ux%u
+#   FH6VR\vr\camhook.cpp:5437
+Per-eye camera not found - picture is wrong. Restart FH6 (or set per_eye=0).
+#   FH6VR\vr\camhook.cpp:5463
+quality
+#   FH6VR\vr\camhook.cpp:4817
+balanced
+#   FH6VR\vr\camhook.cpp:4817
+performance
+#   FH6VR\vr\camhook.cpp:4817
+  -  SAFE MODE
+#   FH6VR\vr\xrhook.cpp:1588
+  -  frame generation
+#   FH6VR\vr\xrhook.cpp:1588
+  -  half rate
+#   FH6VR\vr\xrhook.cpp:1588
+(the default, unchanged)
+#   FH6VR\vr\xrhook.cpp:5928
+as the default
+#   FH6VR\vr\xrhook.cpp:5928
+not measured at half rate (no CPU reading yet)
+#   FH6VR\vr\xrhook.cpp:7316
+full rate not held at this size - the CPU (or the game) holds it back
+#   FH6VR\vr\xrhook.cpp:7351
+full rate is out of reach for the CPU at any resolution - half rate with frame generation
+#   FH6VR\vr\xrhook.cpp:7352
+full rate borderline at this size - the CPU (or the game) holds it back
+#   FH6VR\vr\xrhook.cpp:7353
+full rate is borderline for the CPU - half rate is the safe choice
+#   FH6VR\vr\xrhook.cpp:7354
+full rate fits the CPU but needs a smaller picture or render scale - a choice: full rate or sharper half rate
+#   FH6VR\vr\xrhook.cpp:7355
+full rate fits this PC
+#   FH6VR\vr\xrhook.cpp:7356
+ (frame generation)
+#   FH6VR\vr\xrhook.cpp:7659
+ (half rate)
+#   FH6VR\vr\xrhook.cpp:7659
+  GPU load:          no reading (gpu_monitor=0, or Windows gives none for this card)\n
+#   FH6VR\vr\xrhook.cpp:7666
+(rewritten every 30 s of VR driving; the performance hotkey turns a live display of the last 30 s on / off in the headset)\n\n
+#   FH6VR\vr\xrhook.cpp:8541
+Setup\n
+#   FH6VR\vr\xrhook.cpp:8542
+  Game renders:      the same size (the upscaler as anti-aliasing only: DLAA)\n
+#   FH6VR\vr\xrhook.cpp:8550
+  Game renders:      the same size (no upscaling)\n
+#   FH6VR\vr\xrhook.cpp:8551
+off (one wide view for both eyes)
+#   FH6VR\vr\xrhook.cpp:8558
+on, canted
+#   FH6VR\vr\xrhook.cpp:8558
+on, off-centre
+#   FH6VR\vr\xrhook.cpp:8558
+; frame generation
+#   FH6VR\vr\xrhook.cpp:8559
+; half rate
+#   FH6VR\vr\xrhook.cpp:8559
+Whole session
+#   FH6VR\vr\xrhook.cpp:8561
+half rate
+#   FH6VR\vr\xrhook.cpp:8566
+full rate
+#   FH6VR\vr\xrhook.cpp:8566
+smaller: to reach full rate with frame generation and a little GPU in hand
+#   FH6VR\vr\xrhook.cpp:8576
+smaller: to reach full rate with a little GPU in hand
+#   FH6VR\vr\xrhook.cpp:8577
+larger: the GPU has room
+#   FH6VR\vr\xrhook.cpp:8578
+Suggested size\n  none: the size is about right for this machine, the GPU is not what limits, or there are not yet 5 minutes of driving to go on.\n\n
+#   FH6VR\vr\xrhook.cpp:8580
+assumed until a drive at other settings: the upscaler's own time is the output part
+#   FH6VR\vr\xrhook.cpp:8585
+frame gen, full
+#   FH6VR\vr\xrhook.cpp:8668, FH6VR\vr\xrhook.cpp:8670
+half rate, full
+#   FH6VR\vr\xrhook.cpp:8668, FH6VR\vr\xrhook.cpp:8670
+full
+#   FH6VR\vr\xrhook.cpp:8668, FH6VR\vr\xrhook.cpp:8670
+Restarted VR to work around\nan OpenXR Toolkit bug
+#   FH6VR\vr\xrhook.cpp:1579
+VR restarted
+#   FH6VR\vr\xrhook.cpp:1580
+Another mod found:\n%s\nRemove it if the picture freezes.
+#   FH6VR\vr\xrhook.cpp:1586
+FH6 VR %s%s
+#   FH6VR\vr\xrhook.cpp:1588
+Restarting VR to work around\nan OpenXR Toolkit bug
+#   FH6VR\vr\xrhook.cpp:4530
+GrayHorizon is set up for this headset.\nRestart the game now:\nlearning mode starts then.
+#   FH6VR\vr\xrhook.cpp:5525
+HUD layout saved as the default
+#   FH6VR\vr\xrhook.cpp:5872
+for this car (%ls)
+#   FH6VR\vr\xrhook.cpp:5924
+Delete this 3D screenshot?\nEnter again to delete it (to the Recycle Bin)  -  anything else: keep it
+#   FH6VR\vr\xrhook.cpp:6077
+CPU %.2f ms per game frame, full rate allows %.2f at %.0f Hz, but at full rate only %.0f%% of the time
+#   FH6VR\vr\xrhook.cpp:7334
+CPU %.2f ms per game frame (busiest tenth %.2f), full rate allows %.2f at %.0f Hz
+#   FH6VR\vr\xrhook.cpp:7337
+at full rate %.0f%% of the time, GPU %.0f%% while below it, at %.0f Hz
+#   FH6VR\vr\xrhook.cpp:7345
+; GPU %.2f ms per eye picture, full rate allows %.2f
+#   FH6VR\vr\xrhook.cpp:7347
+  Time measured:     %u min %02u s of VR driving\n
+#   FH6VR\vr\xrhook.cpp:7655
+  Frame rate:        %.1f stereo pairs/s typical, headset wants %.1f (= %.0f fps in the game)\n
+#   FH6VR\vr\xrhook.cpp:7656
+  At full rate:      %.0f%% of the time%s\n
+#   FH6VR\vr\xrhook.cpp:7658
+  Slowest 5 seconds: %.1f pairs/s at %02u:%02u:%02u\n
+#   FH6VR\vr\xrhook.cpp:7660
+  GPU load:          %.0f%% typical, %u%% peak
+#   FH6VR\vr\xrhook.cpp:7662
+, %.0f%% while below full rate
+#   FH6VR\vr\xrhook.cpp:7663
+  GPU temperature:   %.0f C average, %.0f C max\n
+#   FH6VR\vr\xrhook.cpp:7668
+  Verdict:           %s\n\n
+#   FH6VR\vr\xrhook.cpp:7669
+Learning mode active.\nJust drive - pause when it asks.
+#   FH6VR\vr\xrhook.cpp:7845
+Learning mode: next step.\nPause the game to continue.
+#   FH6VR\vr\xrhook.cpp:7846
+Learning mode is done!\nPause the game to see the results.
+#   FH6VR\vr\xrhook.cpp:7865, FH6VR\vr\xrhook.cpp:8073, FH6VR\vr\xrhook.cpp:8480
+Learning mode: drive in VR first\n(the headset is not measured yet)
+#   FH6VR\vr\xrhook.cpp:7906
+Learning mode needs the GPU load\n(gpu_monitor is off)
+#   FH6VR\vr\xrhook.cpp:7910
+Learning mode stopped.\nNo GPU load is reported,\nso there is nothing to learn from.
+#   FH6VR\vr\xrhook.cpp:8150
+%s VR mod %s - performance summary, written %04u-%02u-%02u %02u:%02u:%02u\n
+#   FH6VR\vr\xrhook.cpp:8539
+  Headset image:     %ux%u per eye, headset %ls\n
+#   FH6VR\vr\xrhook.cpp:8543
+  Trim:              top %.1f%%, bottom %.1f%%, inner (nose side) %.1f%%, outer %.1f%% of a %ux%u picture not drawn\n
+#   FH6VR\vr\xrhook.cpp:8545
+  Game renders:      %ux%u (upscaled to the headset image)\n
+#   FH6VR\vr\xrhook.cpp:8548
+  Graphics card:     %ls\n
+#   FH6VR\vr\xrhook.cpp:8556
+  Per-eye rendering: %s%s\n
+#   FH6VR\vr\xrhook.cpp:8558
+Full rate check (%s now)\n  %s.\n\n
+#   FH6VR\vr\xrhook.cpp:8566
+Suggested size\n  %ux%u per eye at a render scale of %.0f%%, instead of %ux%u at %.0f%%, from the medians of the last 6\n  minutes of driving (the full size first, the render scale down to 50%% before the size comes down).\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+#   FH6VR\vr\xrhook.cpp:8568
+Suggested size\n  %ux%u per eye instead of %ux%u (%s), from the medians of the last 6 minutes of driving.\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+#   FH6VR\vr\xrhook.cpp:8573
+learned from the last %d drives
+#   FH6VR\vr\xrhook.cpp:8584
+What the GPU time follows\n  %.2f ms per eye picture: rendered pixels %.0f%%, output size %.0f%% (%s).\n\n
+#   FH6VR\vr\xrhook.cpp:8586
+How to read it\n  Smooth VR needs the pairs/s figure at the headset's rate. If it is below that and the GPU load is %.0f%% or\n  more, the GPU is the limit: lower the resolution in GrayHorizon Settings or a graphics setting in the game.\n  (The two eyes are drawn as alternating frames, so frames start to drop a little before it reads 100%%.) If\n  it is below that with the GPU under %.0f%%, it is mostly something else (CPU, the game itself, a\n  headset smoothing mode): a lower resolution will help little.\n
+#   FH6VR\vr\xrhook.cpp:8589
+Performance: nothing measured yet
+#   FH6VR\vr\xrhook.cpp:8663
+it appears once you drive in VR
+#   FH6VR\vr\xrhook.cpp:8664
+%.1f of %.1f pairs/s, %s rate %.0f%%  |  GPU %.0f%%, peak %u%%
+#   FH6VR\vr\xrhook.cpp:8668
+%.1f of %.1f pairs/s, %s rate %.0f%% of the time
+#   FH6VR\vr\xrhook.cpp:8670
+Performance display off
+#   FH6VR\vr\xrhook.cpp:8693
+map
+#   FH6VR\vr\xrhook.cpp:168
+speedo
+#   FH6VR\vr\xrhook.cpp:169
+radar
+#   FH6VR\vr\xrhook.cpp:172
+top
+#   FH6VR\vr\xrhook.cpp:175
+cards
+#   FH6VR\vr\xrhook.cpp:176
+rewards
+#   FH6VR\vr\xrhook.cpp:177
+bottom
+#   FH6VR\vr\xrhook.cpp:181
+drive_mode
+#   FH6VR\vr\xrhook.cpp:188
+no VR driving measured yet
+#   FH6VR\vr\xrhook.cpp:7222
+Full rate with frame generation
+#   FH6VR\vr\xrhook.cpp:7262
+Full rate at half rate
+#   FH6VR\vr\xrhook.cpp:7262
+GPU has room: resolution or settings can go up
+#   FH6VR\vr\xrhook.cpp:7262
+Frame generation with a little GPU to spare
+#   FH6VR\vr\xrhook.cpp:7262
+Half rate with a little GPU to spare
+#   FH6VR\vr\xrhook.cpp:7262
+Full rate with a little GPU to spare
+#   FH6VR\vr\xrhook.cpp:7262
+Frame generation, GPU at its limit
+#   FH6VR\vr\xrhook.cpp:7262
+Half rate, GPU at its limit
+#   FH6VR\vr\xrhook.cpp:7262
+Full rate, GPU at its limit
+#   FH6VR\vr\xrhook.cpp:7262
+Below full rate (no GPU reading on this card)
+#   FH6VR\vr\xrhook.cpp:7267
+GPU-limited: lower the resolution or a graphics setting
+#   FH6VR\vr\xrhook.cpp:7269
+Limited by the CPU: reduce graphics quality settings
+#   FH6VR\vr\xrhook.cpp:7271
+3D screenshot saved
+#   FH6VR\vr\ghshot.inc:440
+Screenshot saved: Pictures\\GrayHorizon
+#   FH6VR\vr\ghshot.inc:440
+Screenshot could not be saved (see the log)
+#   FH6VR\vr\ghshot.inc:443
+Screenshot: only while VR is running
+#   FH6VR\vr\ghshot.inc:456
+NVIDIA Smooth Motion looks to be on.\nIt breaks the 3D picture in this mod.\nTurn it off in the NVIDIA App.
+#   FH6VR\vr\ghsmooth.inc:42
+
+# --- FH5 mod (headset menu and messages) (2)
+Foveated rendering: not available (gh5vr.ini dx_extras=1)
+#   FH5VR\vr\camhook.cpp:4525
+FH5 VR %s%s
+#   FH5VR\vr\xrhook.cpp:1548
+
+# --- FH4 mod (headset menu and messages) (19)
+Culling uses the headset FOV
+#   FH4VR\dll\camhook.cpp:4435
+Culling follows your head
+#   FH4VR\dll\camhook.cpp:4436
+Per-eye rendering
+#   FH4VR\dll\camhook.cpp:4437
+VR
+#   FH4VR\dll\camhook.cpp:4439
+Resolution: click into the game window first
+#   FH4VR\dll\camhook.cpp:3648
+Unpause to continue learning mode
+#   FH4VR\dll\camhook.cpp:3722
+Learning mode: pause the game to continue
+#   FH4VR\dll\camhook.cpp:3931
+Resolution %ux%u, render scale %.0f%%
+#   FH4VR\dll\camhook.cpp:3997
+Resolution %ux%u
+#   FH4VR\dll\camhook.cpp:3997
+New resolution: pause the game to apply
+#   FH4VR\dll\camhook.cpp:4015
+HUD snapshot
+#   FH4VR\dll\camhook.cpp:4574
+%.0f fps   %.0f pairs/s
+#   FH4VR\dll\camhook.cpp:4596
+Foveated rendering: not supported on this GPU
+#   FH4VR\dll\camhook.cpp:4655
+Per-eye ON: turn SSAO off (edges fringe)
+#   FH4VR\dll\camhook.cpp:4686
+FH4 VR %s%s
+#   FH4VR\dll\xrhook.cpp:1492
+Learning mode: one more check.\nPause the game to continue.
+#   FH4VR\dll\xrhook.cpp:7328
+Learning mode: pause the game\nto continue.
+#   FH4VR\dll\xrhook.cpp:7677
+left
+#   FH4VR\dll\xrhook.cpp:177
+center
+#   FH4VR\dll\xrhook.cpp:195
+
+# --- FH3 mod (headset menu and messages) (4)
+Render size stress: 120 changes - stay in the pause menu
+#   FH3VR\dll\camhook.cpp:5392
+FH3 VR %s%s
+#   FH3VR\dll\xrhook.cpp:2904
+3D screenshot saved: %ls
+#   FH3VR\dll\ghshot.inc:449
+Screenshot saved: %ls
+#   FH3VR\dll\ghshot.inc:449

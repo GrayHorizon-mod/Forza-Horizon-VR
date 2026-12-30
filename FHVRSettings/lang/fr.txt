@@ -1,0 +1,1534 @@
+# GrayHorizon - Français (fr)
+# Each English line is followed by its translation after "= ". Keep the % codes (%s, %d, %.1f ...) the same,
+# in the same order - or number them (%1$s, %2$d) to change the order. \n is a line break. Spaces at either end count.
+# An empty "= " line shows the English. Written in order by lang\extract_strings.py --merge (translations are kept).
+
+# --- Settings
+VR on / off
+= VR activée / désactivée
+Recenter
+= Recentrer
+Flat view on / off
+= Vue à plat activée / désactivée
+Status window show / hide
+= Afficher / masquer la fenêtre d'état
+Seat forward 1 cm
+= Siège avant 1 cm
+Seat back 1 cm
+= Siège arrière 1 cm
+Seat up 1 cm
+= Siège haut 1 cm
+Seat down 1 cm
+= Siège bas 1 cm
+Foveated rendering: next level
+= Rendu fovéal : niveau suivant
+Temporal anti-aliasing on / off
+= Anticrénelage temporel activé / désactivé
+Sharpening +0.1
+= Netteté +0,1
+Sharpening -0.1
+= Netteté -0,1
+HUD: speedometer on / off
+= HUD : compteur activé / désactivé
+HUD: hide all / show again
+= HUD : tout masquer / réafficher
+HUD calibration on / off
+= Calibrage du HUD activé / désactivé
+HUD: save this layout as the default
+= HUD : enregistrer cette disposition par défaut
+Frame rate readout in the headset
+= Affichage des images/s dans le casque
+Performance display in the headset
+= Affichage des performances dans le casque
+Capture (diagnostics)
+= Capture (diagnostic)
+Screenshot (Pictures\\GrayHorizon)
+= Capture d'écran (Images\\GrayHorizon)
+Menu in the headset
+= Menu dans le casque
+Menu: up / down
+= Menu : haut / bas
+Menu: down
+= Menu : bas
+Menu: left / right
+= Menu : gauche / droite
+Menu: right
+= Menu : droite
+Menu: enter / back
+= Menu : valider / retour
+Menu: back
+= Menu : retour
+Look up
+= Regarder en haut
+Look down
+= Regarder en bas
+Move left
+= Aller à gauche
+Move right
+= Aller à droite
+Move up
+= Monter
+Move down
+= Descendre
+Hide user interface
+= Masquer l'interface
+Reset cosmetic damage (photo mode)
+= Réparer les dégâts esthétiques (mode photo)
+Turbo / Stabilize (drone), Quickshot (photo mode)
+= Turbo / Stabiliser (drone), Cliché rapide (mode photo)
+Left Bumper
+= Bouton bombé gauche
+Right Bumper
+= Bouton bombé droit
+Left Trigger
+= Gâchette gauche
+Right Trigger
+= Gâchette droite
+View
+= Vue
+Menu
+= Menu
+Left Stick
+= Stick gauche
+Right Stick
+= Stick droit
+D-pad Up
+= Croix directionnelle haut
+D-pad Down
+= Croix directionnelle bas
+D-pad Left
+= Croix directionnelle gauche
+D-pad Right
+= Croix directionnelle droite
+Enable GrayHorizon
+= Activer GrayHorizon
+VR enabled on startup
+= VR activée au démarrage
+Half rate
+= Demi-fréquence
+Frame generation
+= Génération d'images
+Open this window when the game starts
+= Ouvrir cette fenêtre au lancement du jeu
+Safe mode
+= Mode sans échec
+Allow OpenXR Toolkit
+= Autoriser OpenXR Toolkit
+ReShade effects in VR
+= Effets ReShade en VR
+Look for updates on GitHub
+= Rechercher les mises à jour sur GitHub
+Use the wheel in the drone, photo mode and Forzavista
+= Utiliser le volant pour le drone, le mode photo et Forzavista
+Added %s - Save to keep it.
+= %s ajouté – enregistrez pour le conserver.
+Ultra Performance
+= Ultra performance
+Ultra Perf.
+= Ultra perf.
+Performance
+= Performance
+Perf.
+= Perf.
+Balanced
+= Équilibré
+Quality
+= Qualité
+Ultra Quality
+= Ultra qualité
+Ultra Q.
+= Ultra Q.
+native AA
+= AA natif
+System default
+= Par défaut du système
+Start the game: it sets itself up for this headset, and learning mode starts as you drive.
+= Lancez le jeu : il se configure pour ce casque, et le mode apprentissage démarre pendant que vous conduisez.
+Learning mode starts by itself at the next game start. Or set the size manually with the slider.
+= Le mode apprentissage démarre tout seul au prochain lancement du jeu. Ou réglez la taille à la main avec le curseur.
+Learning mode finds the best size and render scale for your PC in 3 drives of 3 minutes.
+= L'apprentissage trouve la meilleure taille et échelle de rendu pour votre PC en 3 sessions de 3 minutes.
+Learning mode finds the best size for your PC in 3 drives of 3 minutes.
+= Le mode apprentissage trouve la meilleure taille pour votre PC en 3 sessions de 3 minutes.
+ At half rate.
+=  En demi-fréquence.
+Stop learning mode
+= Arrêter l'apprentissage
+Start learning mode
+= Lancer l'apprentissage
+The game's own resolution (resolution=off in the ini).\nMove the slider to use a size of your own.
+= La résolution propre du jeu (resolution=off dans l'ini).\nDéplacez le curseur pour choisir votre propre taille.
+Run the game once: it sets itself up for this headset.
+= Lancez le jeu une fois : il se configure pour ce casque.
+  (last used)
+=   (dernier utilisé)
+Not seen yet: start the game in VR once
+= Pas encore détecté : lancez le jeu une fois en VR
+Could not start %s (%d).
+= Impossible de lancer %s (%d).
+Starting %s...
+= Lancement de %s...
+FSR (as set in the ini - AMD's files are missing)
+= FSR (selon l'ini – les fichiers AMD sont absents)
+Run the game once first: it sets itself up for this headset.
+= Lancez d'abord le jeu une fois : il se configure pour ce casque.
+Not saved yet: the hotkey for "%s" is not understood (%s).
+= Pas encore enregistré : le raccourci pour "%s" n'est pas compris (%s).
+ If Windows Security blocked it: Ransomware protection > Controlled folder access > allow GrayHorizon Settings.exe, or check that the file is not read-only.
+=  Si la Sécurité Windows l'a bloqué : Protection contre les ransomware > Dispositif d'accès contrôlé aux dossiers > autorisez GrayHorizon Settings.exe, ou vérifiez que le fichier n'est pas en lecture seule.
+GrayHorizon Settings - not saved
+= GrayHorizon Settings – non enregistré
+Nothing was changed.
+= Rien n'a été modifié.
+Saved.
+= Enregistré.
+The game is running: they apply the next time it starts.
+= Le jeu est en cours : les modifications s'appliqueront au prochain lancement.
+They apply the next time the game starts.
+= Les modifications s'appliqueront au prochain lancement du jeu.
+The language is saved. The game uses it the next time it starts.\n\nRestart GrayHorizon Settings now to show it here?
+= La langue est enregistrée. Le jeu l'utilisera au prochain lancement.\n\nRedémarrer GrayHorizon Settings maintenant pour l'afficher ici ?
+%s is not there yet - the mod writes it while the game runs.
+= %s n'existe pas encore – le mod l'écrit pendant que le jeu tourne.
+not seen in VR yet
+= pas encore vu en VR
+Full rate
+= Pleine fréquence
+frame generation
+= génération d'images
+chosen by learning mode
+= choisi par l'apprentissage
+none
+= aucun
+The game has ended. This is the last status it sent.
+= Le jeu est fermé. Voici le dernier état envoyé.
+The game is not running. These are your saved settings; the live status shows here while it runs.
+= Le jeu n'est pas lancé. Voici vos paramètres enregistrés ; l'état en direct s'affiche ici pendant qu'il tourne.
+pairs/s
+= paires/s
+3 min ago
+= il y a 3 min
+now
+= maintenant
+No status has arrived yet.
+= Aucun état reçu pour l'instant.
+HEADSET
+= CASQUE
+PICTURE
+= IMAGE
+VR & HEADSET
+= VR ET CASQUE
+PERFORMANCE
+= PERFORMANCES
+VIDEO & OPTICS
+= VIDÉO ET OPTIQUE
+PANELS AND SEAT
+= PANNEAUX ET SIÈGE
+Runtime
+= Runtime
+Headset
+= Casque
+Headset id
+= ID du casque
+Motion comp (OXRMC)
+= Compensation de mouvement (OXRMC)
+Speed
+= Vitesse
+Last minute
+= Dernière minute
+Summary
+= Résumé
+Suggested
+= Suggéré
+Render
+= Rendu
+Detail distances
+= Distances de détail
+Picture trim
+= Rognage de l'image
+Stable camera
+= Caméra stable
+Anti-aliasing
+= Anticrénelage
+Foveated rendering
+= Rendu fovéal
+HUD elements
+= Éléments du HUD
+Car
+= Voiture
+Seat offset
+= Décalage du siège
+ON
+= ACTIVÉ
+off
+= désactivé
+loaded
+= chargé
+not loaded
+= non chargé
+for this car
+= pour cette voiture
+default
+= par défaut
+waiting for the game to load (VR starts a few seconds after)
+= En attente du chargement du jeu (la VR démarre quelques secondes après)
+no headset found - playing on the monitor (VR key to retry)
+= Aucun casque trouvé - jeu sur l'écran (touche VR pour réessayer)
+FLAT VIEW (flat view key to return to 3D)
+= VUE À PLAT (touche vue à plat pour revenir en 3D)
+Picture
+= Image
+Options
+= Options
+Hotkeys
+= Raccourcis
+Status
+= État
+Tools
+= Outils
+Gamepad
+= Manette
+Drone
+= Drone
+Full
+= Pleine
+FSR (AMD, any DirectX 12 card)
+= FSR (AMD, toute carte DirectX 12)
+VR runtime and language
+= Runtime VR et langue
+Reset to defaults
+= Rétablir les valeurs par défaut
+Restores selected items to default (a backup is saved automatically). **Please close the game before resetting.**
+= Remet les éléments sélectionnés par défaut (une sauvegarde est faite automatiquement). **Fermez le jeu avant de réinitialiser.**
+Settings and hotkeys
+= Paramètres et raccourcis
+Seat positions
+= Positions du siège
+HUD layouts
+= Dispositions du HUD
+Learned picture size (learning mode starts over)
+= Taille d'image apprise (l'apprentissage recommence)
+Open / close
+= Ouvrir / fermer
+Up
+= Haut
+Down
+= Bas
+Left
+= Gauche
+Right
+= Droite
+Enter
+= Valider
+Back
+= Retour
+Hotkeys, while the game has focus
+= Raccourcis, quand le jeu a le focus
+Use wheel to control drone, Forzavista, and photo mode
+= Utiliser le volant pour contrôler le drone, Forzavista et le mode photo
+Gamepad emulation
+= Émulation de manette
+Open the performance summary
+= Ouvrir le résumé des performances
+Learning mode is done: the size and render scale it found are your settings now.
+= L'apprentissage est terminé : la taille et l'échelle de rendu trouvées sont maintenant vos réglages.
+Stop learning mode? The size it is on now will be under manual control: change it with the slider.
+= Arrêter l'apprentissage ? La taille actuelle passera en réglage manuel : modifiez-la avec le curseur.
+Learning mode starts at the next game start. Skip it? The size shown will be under manual control: change it with the slider.
+= L'apprentissage démarre au prochain lancement du jeu. L'ignorer ? La taille affichée passera en réglage manuel : modifiez-la avec le curseur.
+Learning mode stopped: the size is now under manual control.
+= Apprentissage arrêté : la taille est maintenant en réglage manuel.
+Learning mode skipped: the size is now under manual control.
+= Apprentissage ignoré : la taille est maintenant en réglage manuel.
+Automatic learning mode is an experimental feature. It makes an attempt to dial in your graphics settings for the best quality and performance. It is not perfect but will give you a good starting point. After it's done you can fine tune the settings.\n\nHalf rate learns its own size and render scale, kept separate from full rate. Once full rate has been learned, half rate starts from it and often needs only 2 drives.\n\nA couple of important things:\n\n•  Automatic learning does NOT change anti-aliasing. Ideally, use DLSS for Nvidia, and FSR for all other graphics cards. If you have a powerful GPU/CPU, you can try using TAA. Automatic learning will work with any setting.\n•  This does not change any graphics quality settings in the game itself. If you are unhappy with the results, bump down some of the graphics quality settings and try automatic learning again.\n\nTo use, drive 3 times for a minimum of 3 minutes each time. Ideally, drive in an area that puts more demands on the game, such as in a downtown area where many buildings and cars are present. You will be prompted when you can restart for the next drive. Each time your resolution and render scale (if using DLSS/FSR) will be changed for the next benchmark. On some occasions, a 4th, or even 5th drive may be needed to verify the results.\n\nDon't change the game's graphics quality settings until automatic learning is finished. When it is complete, your best size per eye, and render scale (if using DLSS/FSR) will be set for you. Afterwards, you can make manual adjustments to those if you would like.\n\nStart now?
+= Le mode apprentissage automatique est une fonction expérimentale. Il tente de régler vos paramètres graphiques pour la meilleure qualité et les meilleures performances. Il n'est pas parfait mais donne un bon point de départ. Ensuite, vous pouvez affiner les réglages.\n\nLa demi-fréquence apprend sa propre taille et sa propre échelle de rendu, séparément de la pleine fréquence. Une fois la pleine fréquence apprise, la demi-fréquence part de là et n'a souvent besoin que de 2 sessions.\n\nQuelques points importants :\n\n•  L'apprentissage NE modifie PAS l'anticrénelage. Idéalement, utilisez DLSS pour Nvidia et FSR pour toutes les autres cartes graphiques. Avec un GPU/CPU puissant, vous pouvez essayer TAA. L'apprentissage fonctionne avec tous les réglages.\n•  Les réglages de qualité graphique du jeu lui-même ne sont pas modifiés. Si le résultat ne vous convient pas, baissez quelques réglages de qualité graphique et relancez l'apprentissage.\n\nUtilisation : roulez 3 fois, au moins 3 minutes à chaque fois. Idéalement, roulez dans une zone plus exigeante pour le jeu, par exemple un centre-ville avec beaucoup de bâtiments et de voitures. Un message vous indique quand relancer pour la session suivante. À chaque fois, la résolution et l'échelle de rendu (avec DLSS/FSR) changent pour le test suivant. Parfois, une 4e voire une 5e session est nécessaire pour confirmer les résultats.\n\nNe modifiez pas les réglages de qualité graphique du jeu avant la fin de l'apprentissage. Une fois terminé, votre meilleure taille par œil et votre échelle de rendu (avec DLSS/FSR) sont réglées pour vous. Vous pouvez ensuite les ajuster à la main si vous le souhaitez.\n\nCommencer maintenant ?
+Save the changes first?
+= Enregistrer d'abord les modifications ?
+Showing the settings for %s.
+= Affichage des paramètres pour %s.
+an earlier build
+= une version antérieure
+GrayHorizon %s is available (this is %s).
+= GrayHorizon %s est disponible (version actuelle : %s).
+GrayHorizon update
+= Mise à jour de GrayHorizon
+What's new:
+= Nouveautés :
+Install it now? Your settings and HUD layout stay as they are.
+= L'installer maintenant ? Vos paramètres et la disposition du HUD sont conservés.
+GrayHorizon %s is installed. Start %s to use it.
+= GrayHorizon %s est installé. Lancez %s pour l'utiliser.
+Installing with administrator rights ...
+= Installation avec les droits d'administrateur ...
+The update was not installed.
+= La mise à jour n'a pas été installée.
+An update is being installed. Close anyway? (Nothing in the game folder changes until the download is complete.)
+= Une mise à jour est en cours d'installation. Fermer quand même ? (Rien ne change dans le dossier du jeu tant que le téléchargement n'est pas terminé.)
+Some changes could not be saved (the line at the bottom says why). Close anyway?
+= Certaines modifications n'ont pas pu être enregistrées (la ligne en bas indique pourquoi). Fermer quand même ?
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini.
+= Aucun fichier de paramètres du mod VR n'a été trouvé à côté de ce programme.\n\nPlacez-le dans le dossier du jeu, à côté de xinput1_3.dll et de gh4vr.ini, gh5vr.ini ou gh6vr.ini.
+The game is running: changes apply the next time it starts.
+= Le jeu est en cours : les modifications s'appliqueront au prochain lancement.
+Changes apply the next time the game starts.
+= Les modifications s'appliquent au prochain lancement du jeu.
+  Run the game once: it sets itself up for this headset.
+=   Lancez le jeu une fois : il se configure pour ce casque.
+Learning: %d%%
+= Apprentissage : %d%%
+After trims the game renders %dx%d.
+= Après rognage, le jeu effectue le rendu en %dx%d.
+The game renders %dx%d.
+= Le jeu rend en %dx%d.
+After trims %dx%d. %s renders at %d%%: %dx%d.
+= Après rognage %dx%d. %s à %d%% : %dx%d.
+%s renders at %d%%: %dx%d.
+= %s rend à %d%% : %dx%d.
+%s (not installed - system default is used)
+= %s (non installé – le choix par défaut du système est utilisé)
+Learning mode: drive %s of %s. Just drive - pause when it asks.
+= Mode apprentissage : session %s sur %s. Conduisez simplement - mettez en pause quand il le demande.
+Learned in %s drives: %dx%d at %d%%. Render scale mattered %s%%, picture size %s%%.
+= Appris en %s sessions : %dx%d à %d%%. Influence de l'échelle de rendu %s%%, de la taille d'image %s%%.
+Learned in %s drives: %dx%d.
+= Appris en %s sessions : %dx%d.
+%dx%d per eye.
+= %dx%d par œil.
+%dx%d per eye, full resolution
+= %dx%d par œil, pleine résolution
+%dx%d per eye, %d%% of full resolution (supersampled)
+= %dx%d par œil, %d%% de la pleine résolution (suréchantillonné)
+%dx%d per eye, %d%% of full resolution
+= %dx%d par œil, %d%% de la pleine résolution
+The hotkey for "%s" is not understood:\n\n    %s\n\nWrite it like F6 or Ctrl+Shift+F6, or press a joystick button while the box has the focus. Several are separated by commas; "none" means no key.
+= Le raccourci pour "%s" n'est pas compris :\n\n    %s\n\nÉcrivez-le comme F6 ou Ctrl+Shift+F6, ou appuyez sur un bouton de manette pendant que la case a le focus. Plusieurs sont séparés par des virgules ; "none" signifie aucune touche.
+Could not write %d setting(s) to %s - %s(error %lu).%s
+= Impossible d'écrire %d paramètre(s) dans %s – %s(erreur %lu).%s
+Saved %d setting(s) to %s. %s
+= %d paramètre(s) enregistré(s) dans %s. %s
+field of view %s deg
+= champ de vision %s degrés
+Launch %s
+= Lancer %s
+Update to %s ...
+= Mettre à jour vers %s ...
+Close %s first: the game holds the mod's files while it runs.\n\nThe Update button stays here.
+= Fermez d'abord %s : le jeu verrouille les fichiers du mod tant qu'il tourne.\n\nLe bouton de mise à jour reste ici.
+GrayHorizon %s for %s is available (you have %s).
+= GrayHorizon %s pour %s est disponible (vous avez %s).
+GrayHorizon %s is installed.\n\nGrayHorizon Settings was updated too: it restarts now.
+= GrayHorizon %s est installé.\n\nGrayHorizon Settings a aussi été mis à jour : il redémarre maintenant.
+Windows did not allow changes in the game folder:\n%s\n\nInstall with administrator rights?
+= Windows n'a pas autorisé les modifications dans le dossier du jeu :\n%s\n\nInstaller avec les droits d'administrateur ?
+The update was not installed:\n\n%s
+= La mise à jour n'a pas été installée :\n\n%s
+GrayHorizon VR for %s
+= GrayHorizon VR pour %s
+Headset profile
+= Profil du casque
+Profile name
+= Nom du profil
+Each headset keeps its own size, render scale, foveated rendering and trim.
+= Chaque casque garde sa propre taille, échelle de rendu, rendu fovéal et rognage.
+Size per eye
+= Taille par œil
+DLSS and FSR render smaller and rebuild the full size: the fastest sharp picture. TAA smooths edges at the full size.
+= DLSS et FSR rendent plus petit puis reconstruisent la pleine taille : l'image nette la plus rapide. TAA lisse les contours en pleine taille.
+Render scale
+= Échelle de rendu
+How much of each eye's size the game renders before DLSS or FSR rebuilds it: lower is faster, higher is sharper. 100% is DLAA (anti-aliasing only).
+= La part de la taille de chaque œil que le jeu rend avant que DLSS ou FSR la reconstruise : plus bas est plus rapide, plus haut est plus net. 100% correspond à DLAA (anticrénelage seul).
+Coarser shading toward the edges of the view.
+= Ombrage plus grossier vers les bords du champ de vision.
+Frame rate
+= Fréquence d'images
+Half rate: renders at half the headset's refresh rate. Frame generation: DLSS or FSR highly recommended. The mod generates its own frames between the game's for smoother performance. Please note that windshield and window effects may be stretched and tags may flicker. Disable damage under difficulty settings for best results.
+= Demi-fréquence : rendu à la moitié de la fréquence de rafraîchissement du casque. Génération d'images : DLSS ou FSR fortement recommandé. Le mod génère ses propres images entre celles du jeu pour plus de fluidité. Notez que les effets du pare-brise et des vitres peuvent être étirés et que les étiquettes peuvent scintiller. Pour de meilleurs résultats, désactivez les dégâts dans les réglages de difficulté.
+Big performance gain:
+= Gros gain de performances :
+Trim top / bottom (%)
+= Rognage haut / bas (%)
+Trim inner / outer (%)
+= Rognage intérieur / extérieur (%)
+Some headsets do not show the whole picture the game draws. Increase until a black bar just appears at the top or bottom of your view, then back off slightly. Inner / outer do the same at the sides of each eye: inner is the side next to the nose, outer the side toward the ear. If using learning mode, restart it after final adjustments.
+= Certains casques n'affichent pas toute l'image dessinée par le jeu. Augmentez jusqu'à ce qu'une barre noire apparaisse tout juste en haut ou en bas de votre vue, puis revenez légèrement en arrière. Intérieur / extérieur font de même sur les côtés de chaque œil : l'intérieur est le côté du nez, l'extérieur le côté de l'oreille. Si vous utilisez l'apprentissage, relancez-le après les derniers réglages.
+Looking for graphics, resolution, or frame rate settings?
+= Vous cherchez les réglages graphiques, de résolution ou de fréquence d'images ?
+Open the in-headset menu while playing to adjust them live (saved per headset).
+= Ouvrez le menu dans le casque pendant que vous jouez pour les ajuster en direct (enregistrés par casque).
+VR runtime
+= Runtime VR
+Overrides your Windows active OpenXR runtime for this game only. Leave on **System default** to use your headset software's setting.
+= Remplace le runtime OpenXR actif de Windows pour ce jeu uniquement. Laissez **Par défaut du système** pour utiliser le réglage du logiciel de votre casque.
+Language
+= Langue
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\n**Note:** Open / close works anytime. All other controls only activate while the VR menu is open—otherwise, they pass straight through to the game.
+= Cliquez sur + Add (ou sur une affectation existante), puis appuyez sur une touche du clavier (avec Ctrl, Shift ou Alt) ou sur un bouton de votre volant ou de votre manette. Cliquez sur **X** pour annuler ou supprimer une affectation.\n\n**Remarque :** Ouvrir / fermer fonctionne à tout moment. Toutes les autres commandes n'agissent que lorsque le menu VR est ouvert ; sinon, elles passent directement au jeu.
+Click + Add (or an existing binding), then press any keyboard key (with Ctrl, Shift, or Alt) or button on your wheel or gamepad. Click **X** to cancel or remove a binding.\n\nInputs used here are blocked from reaching the game to prevent accidental in-game actions.
+= Cliquez sur + Add (ou sur une affectation existante), puis appuyez sur une touche du clavier (avec Ctrl, Shift ou Alt) ou sur un bouton de votre volant ou de votre manette. Cliquez sur **X** pour annuler ou supprimer une affectation.\n\nLes entrées utilisées ici ne parviennent pas au jeu, pour éviter des actions involontaires en jeu.
+Use your steering wheel to control movement. Accel/Brake move forward/reverse and steering controls rotation. Map additional controls below. Any button mapped in this tab will override any other setting while these modes are active.
+= Utilisez votre volant pour contrôler les déplacements. Accélérateur/frein font avancer/reculer et la direction contrôle la rotation. Attribuez d'autres commandes ci-dessous. Tout bouton attribué dans cet onglet a priorité sur tout autre réglage tant que ces modes sont actifs.
+Buttons can be mapped to an emulated Xbox 360 controller, replacing their normal input with the chosen Xbox 360 button. While in drone or menu mode, mappings from the Drone or Menu tabs override these bindings.
+= Les boutons peuvent être attribués à une manette Xbox 360 émulée : leur entrée normale est alors remplacée par le bouton Xbox 360 choisi. En mode drone ou menu, les attributions des onglets Drone et Menu ont priorité sur celles-ci.
+Automatic
+= Automatique
+Manual
+= Manuel
+Use the game's own settings
+= Utiliser les réglages du jeu
+DLSS (NVIDIA RTX cards)
+= DLSS (cartes NVIDIA RTX)
+TAA
+= TAA
+None
+= Aucun
+Off
+= Désactivé
+Canted
+= Incliné
+Automatic (Windows language)
+= Automatique (langue de Windows)
+Set up ReShade...
+= Configurer ReShade...
+Reset to defaults...
+= Rétablir les valeurs par défaut...
+Restore a backup...
+= Restaurer une sauvegarde...
+This copy of GrayHorizon Settings does not carry the default settings for this game.
+= Cette copie de GrayHorizon Settings ne contient pas les paramètres par défaut de ce jeu.
+Tick what to reset first.
+= Cochez d'abord ce qu'il faut réinitialiser.
+the settings and hotkeys
+= les paramètres et les raccourcis
+the seat positions
+= les positions du siège
+the HUD layouts
+= les dispositions du HUD
+the learned picture size (learning mode starts over)
+= la taille d'image apprise (l'apprentissage recommence)
+Put these back to how a new install has them?
+= Remettre ces éléments comme après une nouvelle installation ?
+before the update's setup
+= avant la configuration après mise à jour
+before a restore
+= avant une restauration
+before a reset to defaults
+= avant une remise par défaut
+Restore a backup
+= Restaurer une sauvegarde
+There are no backups yet. Reset to defaults makes one, and so does running setup again after an update.
+= Il n'y a encore aucune sauvegarde. Rétablir les valeurs par défaut en crée une, tout comme refaire la configuration après une mise à jour.
+Could not create the backup folder %s - nothing was changed.
+= Impossible de créer le dossier de sauvegarde %s – rien n'a été modifié.
+Could not back up %s - nothing was changed.
+= Impossible de sauvegarder %s – rien n'a été modifié.
+Could not write %s - the backup is in %s
+= Impossible d'écrire %s – la sauvegarde se trouve dans %s
+Close %s first: the mod reads these files when the game starts and writes some of them while it runs.
+= Fermez d'abord %s : le mod lit ces fichiers au lancement du jeu et en écrit certains pendant qu'il tourne.
+Your current files are copied into "%s" in %s first.
+= Vos fichiers actuels sont d'abord copiés dans "%s" dans %s.
+Done. The old files are in\n%s\n\nGrayHorizon Settings opens again with the new values.
+= Terminé. Les anciens fichiers se trouvent dans\n%s\n\nGrayHorizon Settings se rouvre avec les nouvelles valeurs.
+Put back the settings saved %s?
+= Remettre les paramètres enregistrés le %s ?
+Could not write %s - the files from before are in %s
+= Impossible d'écrire %s – les fichiers d'avant sont dans %s
+Done. The files from before the restore are in\n%s\n\nGrayHorizon Settings opens again with the restored values.
+= Terminé. Les fichiers d'avant la restauration se trouvent dans\n%s\n\nGrayHorizon Settings se rouvre avec les valeurs restaurées.
+Unpacking ...
+= Décompression ...
+Installing ...
+= Installation ...
+Downloading the update (%s MB) ...
+= Téléchargement de la mise à jour (%s Mo) ...
+Downloading %s (%s of %s, %s MB) ...
+= Téléchargement de %s (%s sur %s, %s Mo) ...
+%s is not there yet.
+= %s n'existe pas encore.
+The picture of this window could not be made.
+= L'image de cette fenêtre n'a pas pu être créée.
+The picture of this window could not be saved.
+= L'image de cette fenêtre n'a pas pu être enregistrée.
+Picture saved: %s
+= Image enregistrée : %s
+No status has arrived yet: the game sends it while it runs.
+= Aucun état reçu pour l'instant : le jeu l'envoie pendant qu'il tourne.
+The status could not be copied.
+= L'état n'a pas pu être copié.
+The live status is copied: paste it into a message or a GitHub issue.
+= L'état en direct est copié : collez-le dans un message ou une issue GitHub.
+Make the package
+= Créer le paquet
+Zip up GrayHorizon's settings and logs for a bug report?
+= Compresser les paramètres et journaux de GrayHorizon pour un rapport de bug ?
+The package holds the settings, the logs of this game session and the three before it, the performance summary, the live status, a picture of this window, and a list of your PC's parts, VR runtime, game folder files and recent game crashes.\n\nYour Windows user folder and PC name are blanked out. Nothing is sent anywhere: the zip goes on your desktop, ready to attach to a GitHub issue.
+= Le paquet contient les paramètres, les journaux de cette session de jeu et des trois précédentes, le résumé des performances, l'état en direct, une image de cette fenêtre et une liste des composants de votre PC, du runtime VR, des fichiers du dossier du jeu et des plantages récents du jeu.\n\nVotre dossier utilisateur Windows et le nom du PC sont masqués. Rien n'est envoyé nulle part : le zip est placé sur votre bureau, prêt à joindre à une issue GitHub.
+Making the support package...
+= Création du paquet de support...
+The support package could not be saved.
+= Le paquet de support n'a pas pu être enregistré.
+Support package saved (%.1f MB): %s
+= Paquet de support enregistré (%.1f Mo) : %s
+Files
+= Fichiers
+The settings file, the mod's log and its performance summary open in Notepad.
+= Le fichier de paramètres, le journal du mod et son résumé des performances s'ouvrent dans le Bloc-notes.
+Open the settings file
+= Ouvrir le fichier de paramètres
+Open the log
+= Ouvrir le journal
+Folders
+= Dossiers
+Open the game folder (settings and logs)
+= Ouvrir le dossier du jeu (paramètres et journaux)
+Open the folder with the settings and logs
+= Ouvrir le dossier des paramètres et journaux
+Open the game folder
+= Ouvrir le dossier du jeu
+Open the screenshots folder
+= Ouvrir le dossier des captures
+Help
+= Aide
+For a GitHub issue: the support package is one zip on the desktop with the settings, the logs, the live status and a picture of this window. Your Windows user name and PC name are blanked out. Nothing is sent anywhere.
+= Pour une issue GitHub : le paquet de support est un zip sur le bureau avec les paramètres, les journaux, l'état en direct et une image de cette fenêtre. Votre nom d'utilisateur Windows et le nom du PC sont masqués. Rien n'est envoyé nulle part.
+Copy the live status
+= Copier l'état en direct
+Save a picture of this window
+= Enregistrer une image de cette fenêtre
+Make a support package...
+= Créer un paquet de support...
+Disables custom shaders and extra hooks to troubleshoot crashes
+= Désactive les shaders personnalisés et les hooks supplémentaires pour diagnostiquer les plantages
+GrayHorizon support package, %04u-%02u-%02u %02u:%02u\n\n
+= 
+Game:                %s%s\n
+= 
+GrayHorizon:         %s\n
+= 
+GrayHorizon Settings %s\n
+= 
+Game exe:            %s\n
+= 
+Install:             %s\n
+= 
+Windows:             %s %s, build %s.%s\n
+= 
+Memory:              %.1f GB (%.1f GB free)\n
+= 
+%s, %.1f GB, driver %s
+= 
+\nCrashes of %s in the last 14 days (Windows event log):\n
+= 
+Add the newest headset screenshot (%s, %.1f MB)
+= Ajouter la dernière capture du casque (%s, %.1f Mo)
+
+# --- FH3 Settings
+Start FH3 Data Out with the game
+= Lancer FH3 Data Out avec le jeu
+Start the game with the Start button: it sets itself up for this headset, and learning mode starts as you drive.
+= Lancez le jeu avec le bouton Démarrer : il se configure pour ce casque, et le mode apprentissage démarre pendant que vous conduisez.
+Start the game once with the Start button: it sets itself up for this headset.
+= Lancez le jeu une fois avec le bouton Lancer : il se configure pour ce casque.
+Start the game once with the Start button first: it sets itself up for this headset.
+= Lancez d'abord le jeu une fois avec le bouton Lancer : il se configure pour ce casque.
+Saved - but OpenXR Toolkit's own settings could not be opened to FH3 from here: close the game and save again with GrayHorizon Settings started on its own.
+= Enregistré – mais les réglages d'OpenXR Toolkit n'ont pas pu être ouverts à FH3 depuis ici : fermez le jeu et enregistrez à nouveau avec GrayHorizon Settings lancé seul.
+Giving Store apps read access to SteamVR's folder - this takes a little while ...
+= Accès en lecture au dossier de SteamVR pour les applications du Store – cela prend un petit moment ...
+FH3 Data Out wasn't started: FH3DataOut.exe isn't beside GrayHorizon Settings (it comes with the GrayHorizon FH3 download).
+= FH3 Data Out n'a pas été lancé : FH3DataOut.exe n'est pas à côté de GrayHorizon Settings (il est fourni avec le téléchargement GrayHorizon FH3).
+Forza Horizon 3 now starts from GrayHorizon Settings (the "Start Forza Horizon 3" button), so OpenXR Toolkit and FH3 Data Out can work.\n\nPut a "GrayHorizon FH3" shortcut on the desktop that starts FH3 this way?
+= Forza Horizon 3 se lance maintenant depuis GrayHorizon Settings (le bouton "Lancer Forza Horizon 3"), pour qu'OpenXR Toolkit et FH3 Data Out fonctionnent.\n\nCréer sur le bureau un raccourci "GrayHorizon FH3" qui lance FH3 de cette façon ?
+Starts Forza Horizon 3 with GrayHorizon VR
+= Lance Forza Horizon 3 avec GrayHorizon VR
+The "GrayHorizon FH3" shortcut is on the desktop.
+= Le raccourci "GrayHorizon FH3" est sur le bureau.
+Couldn't make the desktop shortcut.
+= Impossible de créer le raccourci sur le bureau.
+Not found beside GrayHorizon Settings
+= Introuvable à côté de GrayHorizon Settings
+Not saved yet: FH3 Data Out "%s" is not a destination (address:port).
+= Pas encore enregistré : FH3 Data Out "%s" n'est pas une destination (adresse:port).
+Not saved yet: FH3 Data Out packets per second is 1 to 1000.
+= Pas encore enregistré : FH3 Data Out, paquets par seconde de 1 à 1000.
+FH3 Data Out: packets per second is 1 to 1000 (60 is the games' own rate).
+= FH3 Data Out : paquets par seconde de 1 à 1000 (60 est la fréquence des jeux eux-mêmes).
+Data Out
+= Data Out
+FH3 Data Out: telemetry for motion rigs, bass shakers and dashboards
+= FH3 Data Out : télémétrie pour simulateurs de mouvement, bass shakers et tableaux de bord
+Launch Forza Horizon 3
+= Lancer Forza Horizon 3
+Forza Horizon 3 is running already.
+= Forza Horizon 3 est déjà lancé.
+Couldn't start %s (Windows error %lu).
+= Impossible de lancer %s (erreur Windows %lu).
+Windows couldn't start Forza Horizon 3 - gh3start.log beside gh3vr.log has the details.
+= Windows n'a pas pu lancer Forza Horizon 3 – les détails sont dans gh3start.log, à côté de gh3vr.log.
+Starting Forza Horizon 3 with GrayHorizon ...
+= Lancement de Forza Horizon 3 avec GrayHorizon ...
+Windows would not open it from here (the game's sandbox). The files are in the folder FH3 keeps them in: %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+= Windows refuse de l'ouvrir d'ici (le bac à sable du jeu). Les fichiers sont dans le dossier où FH3 les garde : %LOCALAPPDATA%\\Packages\\Microsoft.OpusPG_8wekyb3d8bbwe\\LocalState
+FH3 Data Out: FH3DataOut.exe isn't beside GrayHorizon Settings - it comes with the GrayHorizon FH3 download.
+= FH3 Data Out : FH3DataOut.exe n'est pas à côté de GrayHorizon Settings – il est fourni avec le téléchargement GrayHorizon FH3.
+No settings file of the VR mod was found next to this program.\n\nPut it in the game's folder, beside xinput1_3.dll and gh4vr.ini, gh5vr.ini or gh6vr.ini\n(Forza Horizon 3: beside forza_x64_release_final.exe with the mod installed, or beside GrayHorizon FH3.exe).
+= Aucun fichier de paramètres du mod VR n'a été trouvé à côté de ce programme.\n\nPlacez-le dans le dossier du jeu, à côté de xinput1_3.dll et de gh4vr.ini, gh5vr.ini ou gh6vr.ini\n(Forza Horizon 3 : à côté de forza_x64_release_final.exe avec le mod installé, ou à côté de GrayHorizon FH3.exe).
+  Start the game once with the Start button: it sets itself up for this headset.
+=   Lancez le jeu une fois avec le bouton Lancer : il se configure pour ce casque.
+SteamVR can't read its own files from inside Forza Horizon 3 on this PC, so the headset would show only the HUD panels and no 3D view.\n\nGrayHorizon Settings can fix that by giving Store apps (FH3 is one) read access to the SteamVR folder:\n%s\n\nNothing else is changed. Windows asks for administrator rights. Fix it now?
+= SteamVR ne peut pas lire ses propres fichiers depuis Forza Horizon 3 sur ce PC : le casque n'afficherait que les panneaux du HUD, sans vue 3D.\n\nGrayHorizon Settings peut corriger cela en donnant aux applications du Store (FH3 en est une) l'accès en lecture au dossier de SteamVR :\n%s\n\nRien d'autre n'est modifié. Windows demande les droits d'administrateur. Corriger maintenant ?
+The SteamVR folder's permissions could not be changed:\n%s\n\ngh3start.log beside gh3vr.log has the details.
+= Les autorisations du dossier de SteamVR n'ont pas pu être modifiées :\n%s\n\nLes détails sont dans gh3start.log, à côté de gh3vr.log.
+FH3 Data Out: "%s" is not a destination.\n\nWrite it as address:port, for example 127.0.0.1:8888 (this PC) or 192.168.1.20:20777.
+= FH3 Data Out : "%s" n'est pas une destination.\n\nÉcrivez-la sous la forme adresse:port, par exemple 127.0.0.1:8888 (ce PC) ou 192.168.1.20:20777.
+%s is missing from this folder, so Forza Horizon 3 can't start with the mod. Starting the game from the Windows Start menu runs it without the mod.\n\nWindows Security or another antivirus most likely removed it. That is a false alarm: the file is part of GrayHorizon.\n\nTo get it back, open Windows Security > Virus & threat protection > Protection history, pick the entry for %s and choose Allow or Restore. Or allow it there and unzip GrayHorizon-FH3.zip into this folder again.\n\nOpen Windows Security now?
+= %s est absent de ce dossier, donc Forza Horizon 3 ne peut pas démarrer avec le mod. Lancer le jeu depuis le menu Démarrer de Windows le lance sans le mod.\n\nLa Sécurité Windows ou un autre antivirus l'a très probablement supprimé. C'est une fausse alerte : le fichier fait partie de GrayHorizon.\n\nPour le récupérer, ouvrez Sécurité Windows > Protection contre les virus et menaces > Historique de protection, choisissez l'entrée pour %s puis Autoriser ou Restaurer. Ou autorisez-le là et décompressez à nouveau GrayHorizon-FH3.zip dans ce dossier.\n\nOuvrir la Sécurité Windows maintenant ?
+%s is missing from this folder - press Start for help.
+= %s est absent de ce dossier – appuyez sur Lancer pour obtenir de l'aide.
+Looking for graphics, resolution, or frame rate settings? Open the in-headset menu while playing to adjust them live (saved per headset).
+= Tu cherches les réglages de graphismes, de résolution ou de fréquence d’images ? Ouvre le menu dans le casque pendant le jeu pour les régler en direct (enregistrés par casque).
+Forza Horizon 3 runs in the Microsoft Store app sandbox, where only SteamVR works. GrayHorizon uses SteamVR for this game even when another runtime is the Windows default.
+= Forza Horizon 3 tourne dans le bac à sable des applications du Microsoft Store, où seul SteamVR fonctionne. GrayHorizon utilise SteamVR pour ce jeu même si un autre runtime est celui par défaut dans Windows.
+Forza Horizon 3 never got the Data Out option of the later games. FH3 Data Out (included) sends the same packet from outside the game, for SimHub, FlyPT Mover, DR Sim Manager and the like. Ticked, it starts minimized with FH3 when FH3 is started from here, and closes with it.
+= Forza Horizon 3 n'a jamais eu l'option Data Out des jeux suivants. FH3 Data Out (inclus) envoie le même paquet depuis l'extérieur du jeu, pour SimHub, FlyPT Mover, DR Sim Manager et autres. Coché, il démarre réduit avec FH3 quand FH3 est lancé d'ici, et se ferme avec lui.
+Program
+= Programme
+Send to
+= Envoyer à
+Address:port, up to three. 127.0.0.1 is this PC: SimHub listens on 127.0.0.1:8888 unless set otherwise; use the port each program is set to for Forza Horizon. Leave a box empty for none.
+= Adresse:port, jusqu'à trois. 127.0.0.1 est ce PC : SimHub écoute sur 127.0.0.1:8888 sauf réglage contraire ; utilisez le port que chaque programme a pour Forza Horizon. Laissez une case vide pour aucun.
+Packets per second
+= Paquets par seconde
+These are kept in FH3DataOut.ini beside FH3DataOut.exe: running FH3 Data Out on its own, you can edit that file instead. Changes apply the next time FH3 Data Out starts.
+= Ces réglages sont dans FH3DataOut.ini, à côté de FH3DataOut.exe : si vous lancez FH3 Data Out seul, vous pouvez modifier ce fichier à la place. Les modifications s'appliquent au prochain lancement de FH3 Data Out.
+SteamVR (always, for Forza Horizon 3)
+= SteamVR (toujours, pour Forza Horizon 3)
+SteamVR - NOT INSTALLED: install SteamVR from Steam
+= SteamVR – NON INSTALLÉ : installez SteamVR depuis Steam
+(60 is the games' own rate)
+= (60 est la fréquence des jeux eux-mêmes)
+Feed OpenXR-MotionCompensation in VR (motion compensation inside FH3's sandbox)
+= Alimenter OpenXR-MotionCompensation en VR (compensation de mouvement dans le bac à sable de FH3)
+Live readout in its window
+= Affichage en direct dans sa fenêtre
+Precise packet timing (a 1 ms system timer)
+= Cadence de paquets précise (minuterie système de 1 ms)
+
+# --- FH6 mod (headset menu and messages)
+Deleted (it is in the Recycle Bin)
+= Supprimée (elle est dans la Corbeille)
+Could not delete it (see the log)
+= Impossible de la supprimer (voir le journal)
+%d of %d:  %s  %s\nLeft / right: next  -  Enter twice: delete  -  Back: all screenshots
+= %d sur %d :  %s  %s\nGauche / droite : suivante  -  Valider deux fois : supprimer  -  Retour : toutes les captures
+3D screenshot could not be read
+= Impossible de lire la capture 3D
+3D photos: the headset would not take a picture this size
+= Photos 3D : le casque n'accepte pas une image de cette taille
+3D screenshots
+= Captures 3D
+%d of %d
+= %d sur %d
+Looking for 3D screenshots...
+= Recherche des captures 3D...
+No 3D screenshots yet
+= Pas encore de capture 3D
+Take one with the screenshot key, or with Take a 3D screenshot on this page.
+= Prenez-en une avec la touche de capture d'écran, ou avec Prendre une capture 3D sur cette page.
+Arrows: choose
+= Flèches : choisir
+Enter: view in 3D
+= Valider : voir en 3D
+Back: close
+= Retour : fermer
+on
+= activé
+ - Update Available
+=  – Mise à jour disponible
+Enter again to reset
+= Valider encore : réinitialiser
+Enter again to restore
+= Valider encore : restaurer
+none saved
+= aucun enregistré
+not available
+= non disponible
+arrows move it
+= flèches pour déplacer
+<  nearer / farther  >
+= <  plus près / plus loin  >
+<  smaller / larger  >
+= <  plus petit / plus grand  >
+always solid
+= toujours opaque
+arrows resize it
+= flèches pour redimensionner
+needs DLSS or FSR
+= nécessite DLSS ou FSR
+applying...
+= application...
+not measured yet
+= pas encore mesuré
+active  ›
+= actif  ›
+recommended
+= recommandé
+in use
+= utilisé
+Enter: use
+= Valider : utiliser
+no car yet
+= pas encore de voiture
+Video: Trim
+= Vidéo : rognage
+This version can get more out of your PC than the one you set up with, so we suggest running setup again:
+= Cette version tire plus de votre PC que celle avec laquelle vous avez fait la configuration, alors nous vous conseillons de la refaire :
+**Trim**, **upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **Rognage**, **upscaler**, **rendu fovéal**, puis un petit essai sur la route pour que le mod se règle tout seul.
+**Trim**, **upscaler**, then a short test drive so the mod can tune itself.
+= **Rognage**, **upscaler**, puis un petit essai sur la route pour que le mod se règle tout seul.
+**Upscaler**, **foveated rendering**, then a short test drive so the mod can tune itself.
+= **Upscaler**, **rendu fovéal**, puis un petit essai sur la route pour que le mod se règle tout seul.
+**Upscaler**, then a short test drive so the mod can tune itself.
+= **Upscaler**, puis un petit essai sur la route pour que le mod se règle tout seul.
+Your current settings are saved first. If you liked them better, put them back any time under **System > Restore settings from before the update**.
+= Vos paramètres actuels sont d'abord enregistrés. Si vous les préfériez, remettez-les quand vous voulez dans **Système > Restaurer les paramètres d'avant la mise à jour**.
+Welcome to GrayHorizon!
+= Bienvenue dans GrayHorizon !
+We detected a new headset. Four quick steps will dial in the sharpest picture your PC can smoothly run:
+= Nous avons détecté un nouveau casque. Quatre étapes rapides vont régler l'image la plus nette que votre PC peut faire tourner de façon fluide :
+We detected a new headset. Three quick steps will dial in the sharpest picture your PC can smoothly run:
+= Nous avons détecté un nouveau casque. Trois étapes rapides vont régler l'image la plus nette que votre PC peut faire tourner de façon fluide :
+We detected a new headset. Two quick steps will dial in the sharpest picture your PC can smoothly run:
+= Nous avons détecté un nouveau casque. Deux étapes rapides vont régler l'image la plus nette que votre PC peut faire tourner de façon fluide :
+**Trim the hidden** edges of the screen
+= **Rogner les bords cachés** de l'écran
+**Pick an upscaler** for your graphics card
+= **Choisir un upscaler** pour votre carte graphique
+**Pick foveated rendering**: less detail at the edges, more speed
+= **Choisir le rendu fovéal** : moins de détails sur les bords, plus de vitesse
+Take a short test drive so the mod can tune itself
+= Faire un petit essai sur la route pour que le mod se règle tout seul
+Your headset lenses hide the very edges of the screen, so there's no reason to render them. Every percent you trim is free performance.
+= Les lentilles de votre casque cachent les tout derniers bords de l'écran : inutile de les calculer. Chaque pour cent rogné, ce sont des performances gratuites.
+Look straight ahead—the **yellow border** shows what gets cut. Raise **Top** until the yellow just enters your view, then back it off one step. Repeat for **Bottom**, **Nose side**, and **Outer side**.
+= Regardez droit devant – le **cadre jaune** montre ce qui est coupé. Augmentez **Haut** jusqu'à ce que le jaune entre tout juste dans votre champ de vision, puis revenez d'un cran. Faites pareil pour **Bas**, **Côté nez** et **Côté extérieur**.
+Rendering at a smaller size and upscaling gives you a sharper image at a smoother frame rate.
+= Calculer l'image en plus petit puis l'agrandir vous donne une image plus nette avec une fréquence d'images plus fluide.
+•  **DLSS**: Best quality on NVIDIA RTX cards
+= •  **DLSS** : la meilleure qualité sur les cartes NVIDIA RTX
+•  **FSR**: Works well on any graphics card
+= •  **FSR** : fonctionne bien sur toutes les cartes graphiques
+•  **Off**: Native resolution (needs a very fast GPU; unlocks TAA anti-aliasing below)
+= •  **Désactivé** : résolution native (demande un GPU très rapide ; débloque l'anticrénelage TAA plus bas)
+Changes apply right away, so the view may hitch for a moment.
+= Les changements s'appliquent tout de suite, l'image peut donc saccader un instant.
+Renders the edges of each eye's view at lower resolution—where lens blur is already strongest—and puts the saved GPU power toward sharper visuals.
+= Calcule les bords de la vue de chaque œil en plus basse résolution — là où le flou des lentilles est déjà le plus fort — et met la puissance GPU gagnée au service d'une image plus nette.
+•  **Off**: Full detail across the whole view
+= •  **Désactivé** : tous les détails dans toute la vue
+•  **Quality**: Full detail out to 40° from center (recommended)
+= •  **Qualité** : tous les détails jusqu'à 40° du centre (recommandé)
+•  **Balanced**: Full detail out to 30° from center
+= •  **Équilibré** : tous les détails jusqu'à 30° du centre
+•  **Performance**: Full detail out to 22° from center; fastest frame rates
+= •  **Performance** : tous les détails jusqu'à 22° du centre ; les fréquences d'images les plus élevées
+Cycle through the options while glancing toward the edges, and pick the lowest setting that still looks sharp. Learning Mode will calibrate the image to match.
+= Faites défiler les options en regardant vers les bords, et choisissez le réglage le plus bas qui reste net. Le mode apprentissage calibrera ensuite l'image en conséquence.
+Just drive as you normally would. GrayHorizon will test a few resolutions—plus full frame rate vs. half rate with frame generation—for about 3 minutes each, then keep the best match for your PC.
+= Roulez simplement comme d'habitude. GrayHorizon va tester quelques résolutions – et aussi la pleine fréquence contre la demi-fréquence avec génération d'images – environ 3 minutes chacune, puis garder ce qui convient le mieux à votre PC.
+Expect the sharpness to shift between drives while it tests. You can tweak anything later under **Graphics** or **System > Learning mode**.
+= La netteté peut changer d'une session à l'autre pendant les tests. Vous pourrez tout ajuster plus tard dans **Graphismes** ou **Système > Mode apprentissage**.
+Learning mode is done!
+= L'apprentissage est terminé !
+Changes take effect the next time you pause, and you can switch anytime under System > Learning mode.
+= Les changements s'appliquent à la prochaine pause, et vous pouvez changer à tout moment dans Système > Mode apprentissage.
+Your PC can run the game two ways. Both are ready — pick whichever looks and feels better to you:
+= Votre PC peut faire tourner le jeu de deux façons. Les deux sont prêtes – choisissez celle qui vous paraît la plus belle et la plus agréable :
+**SMOOTH (Full Rate):** The game draws every frame. Motion feels the most natural, though the image is a bit softer.
+= **FLUIDE (pleine fréquence) :** Le jeu dessine chaque image. Les mouvements sont les plus naturels, mais l'image est un peu plus douce.
+**SHARP (Half Rate + Frame Gen):** The game draws every other frame and GrayHorizon generates the ones in between. You get a much sharper image, though fast-moving objects, road markers, and windshield cracks can shimmer or pulse. (Tip: Turn vehicle damage off in the game's Difficulty settings to prevent windshield cracks.)
+= **NET (demi-fréquence + gén. d'images) :** Le jeu dessine une image sur deux et GrayHorizon crée celles du milieu. L'image est bien plus nette, mais les objets rapides, les marquages au sol et les fissures du pare-brise peuvent scintiller ou pulser. (Astuce : désactivez les dégâts du véhicule dans les réglages de difficulté du jeu pour éviter les fissures du pare-brise.)
+We picked **Sharp** for you: on your PC, Smooth needs a much softer picture.
+= Nous avons choisi **Net** pour vous : sur votre PC, Fluide demande une image bien plus douce.
+We picked **Smooth** for you.
+= Nous avons choisi **Fluide** pour vous.
+Your PC is set up for the best picture it can run smoothly (half rate + frame generation).
+= Votre PC est réglé pour la meilleure image qu'il peut faire tourner de façon fluide (demi-fréquence + génération d'images).
+Your PC is set up for the best picture it can run smoothly.
+= Votre PC est réglé pour la meilleure image qu'il peut faire tourner de façon fluide.
+Setup
+= Configuration
+Reset
+= Réinitialiser
+Displays
+= Indicateurs
+Cockpit
+= Cockpit
+Adjust HUD
+= Ajuster le HUD
+Graphics
+= Graphismes
+System
+= Système
+Learning mode: set these first, then start
+= Apprentissage : réglez d'abord ceci, puis lancez
+Arrows: move  -  Enter or Back: done
+= Flèches : déplacer  -  Valider ou Retour : terminé
+Up / down: category  -  Enter or right: open  -  Back: close
+= Haut / bas : catégorie  -  Valider ou droite : ouvrir  -  Retour : fermer
+Left / right: change
+= Gauche / droite : modifier
+Enter: select
+= Valider : sélectionner
+Enter: open
+= Valider : ouvrir
+Enter or left / right: switch
+= Valider ou gauche / droite : basculer
+Up / down: choose
+= Haut / bas : choisir
+Back: categories
+= Retour : catégories
+Back: back
+= Retour : retour
+<  %+.0f cm  >
+= <  %+.0f cm  >
+<  %d pixel  >
+= <  %d pixel  >
+<  %d pixels  >
+= <  %d pixels  >
+<  %d%%  >  %ux%u
+= <  %d%%  >  %ux%u
+Headset %dx%d  -  render scale %d%%
+= Casque %dx%d  -  échelle de rendu %d%%
+Headset %dx%d
+= Casque %dx%d
+<  %+.2f stops  >
+= <  %+.2f IL  >
+Video: Trim  -  each eye %ux%u
+= Vidéo : rognage  -  chaque œil %ux%u
+GrayHorizon has been updated to %s!
+= GrayHorizon a été mis à jour en %s !
+Step %d of %d: Trim
+= Étape %d sur %d : rognage
+  -  each eye %ux%u
+=   -  chaque œil %ux%u
+Step %d of %d: Upscaler
+= Étape %d sur %d : upscaler
+Step %d of %d: Foveated rendering
+= Étape %d sur %d : rendu fovéal
+Step %d of %d: Learning mode
+= Étape %d sur %d : apprentissage
+%d%%  %ux%u
+= %d%%  %ux%u
+Car: %s
+= Voiture : %s
+Adjust HUD: %s
+= Ajuster le HUD : %s
+Capture area: %s
+= Zone de capture : %s
+Setup is on System > Learning mode,\nwhenever you want it.
+= La configuration est dans Système > Mode apprentissage,\nquand vous voulez.
+No settings from before an update are saved
+= Aucun paramètre d'avant une mise à jour n'est enregistré
+Your settings from before the update are back.\nRestart the game to use all of them.
+= Vos paramètres d'avant la mise à jour sont rétablis.\nRelancez le jeu pour tous les utiliser.
+Could not restore the settings
+= Impossible de restaurer les paramètres
+Learning mode is on System > Learning mode,\nwhenever you want it.
+= Le mode apprentissage est dans Système > Mode apprentissage,\nquand vous voulez.
+Seat: this car uses the default seat again
+= Siège : cette voiture utilise à nouveau le siège par défaut
+Seat: the default seat is back to the built-in position
+= Siège : le siège par défaut revient à la position d'origine
+Exposure back to 0 (global and this car)
+= Exposition remise à 0 (globale et cette voiture)
+HUD: this car uses the default layout again
+= HUD : cette voiture utilise à nouveau la disposition par défaut
+HUD: no car known yet - nothing to reset
+= HUD : aucune voiture connue – rien à réinitialiser
+HUD misaligned or panels missing?\nOpen the menu: %s\nthen Adjust HUD > Capture area.
+= HUD décalé ou éléments manquants ?\nOuvre le menu : %s\npuis Ajuster le HUD > Zone de capture.
+Seat forward / back
+= Siège avant / arrière
+Seat up / down
+= Siège haut / bas
+Speedometer
+= Compteur
+Hide HUD
+= Masquer le HUD
+Exposure (saved per car)
+= Exposition (par voiture)
+Take a 3D screenshot
+= Prendre une capture 3D
+View 3D screenshots
+= Voir les captures 3D
+Flat view
+= Vue à plat
+Flat screen size
+= Taille de l'écran plat
+Menu size
+= Taille du menu
+Exposure (global)
+= Exposition (globale)
+Frame rate readout
+= Affichage des images/s
+Performance display
+= Affichage des performances
+Learning mode
+= Mode apprentissage
+Welcome & setup guide
+= Bienvenue et configuration
+Restore settings from before the update
+= Restaurer les paramètres d'avant la mise à jour
+Reset seat position
+= Réinitialiser la position du siège
+Reset exposure (global + this car)
+= Réinitialiser l'exposition (globale + voiture)
+Reset this car's HUD layout
+= Réinitialiser le HUD de cette voiture
+Upscaler
+= Upscaler
+DLSS preset
+= Préréglage DLSS
+Scale preset
+= Préréglage d'échelle
+Sharpness
+= Netteté
+Trim
+= Rognage
+Run at half frame rate
+= Tourner à demi-fréquence
+Element
+= Élément
+On / off
+= Activé / désactivé
+Move it
+= Déplacer
+Distance
+= Distance
+Size
+= Taille
+Opacity
+= Opacité
+Background
+= Fond
+Capture area
+= Zone de capture
+Save as the default for all cars
+= Enregistrer par défaut pour toutes les voitures
+Resize it
+= Redimensionner
+Step
+= Pas
+Learning
+= Apprentissage
+Half rate + frame gen
+= Demi-fréquence + gén. d'images
+Top
+= Haut
+Bottom
+= Bas
+Nose side
+= Côté nez
+Outer side
+= Côté extérieur
+Start
+= Commencer
+Skip for now
+= Passer pour l'instant
+Run setup again
+= Refaire la configuration
+Keep my settings
+= Garder mes paramètres
+Next
+= Suivant
+Later
+= Plus tard
+Smooth  (full rate)
+= Fluide  (pleine fréquence)
+Sharp  (half rate + frame gen)
+= Net  (demi-fréquence + gén. d'images)
+Done
+= Terminé
+Native
+= Natif
+Ultra quality
+= Ultra qualité
+Custom
+= Personnalisé
+Enter: start
+= Valider : démarrer
+Auto
+= Auto
+OFF
+= DÉSACTIVÉ
+Ctrl + / -: opacity  -  Ctrl+PgUp / PgDn: background\n
+= Ctrl + / - : opacité  -  Ctrl+PgUp / PgDn : fond\n
+Pause once to line the HUD up again
+= Mettez en pause une fois pour réaligner le HUD
+Switched to this headset's own settings
+= Passage aux réglages propres à ce casque
+Size per eye %ux%u, render scale %.0f%%
+= Taille par œil %ux%u, échelle de rendu %.0f%%
+Size per eye %ux%u
+= Taille par œil %ux%u
+Learning mode adjusting...
+= Apprentissage en cours de réglage...
+Learning mode is running:\nstop it first to change half rate
+= L'apprentissage est en cours :\narrêtez-le d'abord pour changer la demi-fréquence
+active (half rate)  -  Enter: stop
+= actif (demi-fréquence)  -  Valider : arrêter
+active  -  Enter: stop
+= actif  -  Valider : arrêter
+Learning mode stopped
+= Apprentissage arrêté
+Learning mode active.\nJust drive.
+= Apprentissage actif.\nRoulez, tout simplement.
+%dx%d at %.0f%%  (in use)
+= %dx%d à %.0f%%  (utilisé)
+%dx%d at %.0f%%  -  Enter: use
+= %dx%d à %.0f%%  -  Valider : utiliser
+%dx%d  (in use)
+= %dx%d  (utilisé)
+%dx%d  -  Enter: use
+= %dx%d  -  Valider : utiliser
+Learning mode active
+= Apprentissage actif
+Seat: forward %+.0f cm, up %+.0f cm
+= Siège : avant %+.0f cm, haut %+.0f cm
+  opacity %d%%  background %d%%
+=   opacité %d%%  fond %d%%
+Calibrating: %s (%s)%s\nTab: next element  -  Ctrl+Tab: on / off\nArrows: move it (Shift: fine)  -  PgUp / PgDn: depth  -  + / -: size\nAlt+arrows: capture area (Shift x10)  -  Ctrl+arrows: resize it\n%s%s again: save for this car\n%s: save as the default for all cars
+= Calibrage : %s (%s)%s\nTab : élément suivant  -  Ctrl+Tab : activé / désactivé\nFlèches : déplacer (Shift : fin)  -  PgUp / PgDn : profondeur  -  + / - : taille\nAlt+flèches : zone de capture (Shift x10)  -  Ctrl+flèches : redimensionner\n%s%s à nouveau : enregistrer pour cette voiture\n%s : enregistrer par défaut pour toutes les voitures
+Finish calibrating first
+= Terminez d'abord le calibrage
+HUD saved %s
+= HUD enregistré %s
+Anti-aliasing is done by the upscaler
+= L'anticrénelage est assuré par l'upscaler
+Anti-aliasing: %s
+= Anticrénelage : %s
+Upscaler sharpness %.1f
+= Netteté de l'upscaler %.1f
+Anti-aliasing sharpness %.1f
+= Netteté de l'anticrénelage %.1f
+Stable camera: off
+= Caméra stable : désactivée
+Stable camera: ON
+= Caméra stable : ACTIVÉE
+Stable camera: ON (finding the car - drive a bit)
+= Caméra stable : ACTIVÉE (recherche de la voiture – roulez un peu)
+Render size stress: stopped
+= Test de taille de rendu : arrêté
+Render size stress: 120 changes, 6 minutes
+= Test de taille de rendu : 120 changements, 6 minutes
+Render size stress: done
+= Test de taille de rendu : terminé
+Headset images %ux%u, render %ux%u
+= Images du casque %ux%u, rendu %ux%u
+Render size %ux%u
+= Taille de rendu %ux%u
+Frame generation: needs half rate (Settings)
+= Génération d'images : nécessite la demi-fréquence (Settings)
+Frame generation: %s
+= Génération d'images : %s
+Frame capture
+= Capture d'image
+Foveated rendering: not available (gh6vr.ini dx_extras=1)
+= Rendu fovéal : non disponible (gh6vr.ini dx_extras=1)
+Foveated rendering: %s
+= Rendu fovéal : %s
+%.0f fps   %.0f pairs/s   %ux%u
+= %.0f i/s   %.0f paires/s   %ux%u
+Per-eye camera not found - picture is wrong. Restart FH6 (or set per_eye=0).
+= Caméra par œil introuvable – l'image est incorrecte. Relancez FH6 (ou mettez per_eye=0).
+quality
+= qualité
+balanced
+= équilibré
+performance
+= performance
+  -  SAFE MODE
+=   -  MODE SANS ÉCHEC
+  -  frame generation
+=   -  génération d'images
+  -  half rate
+=   -  demi-fréquence
+(the default, unchanged)
+= (par défaut, inchangé)
+as the default
+= par défaut
+not measured at half rate (no CPU reading yet)
+= non mesuré en demi-fréquence (pas encore de mesure CPU)
+full rate not held at this size - the CPU (or the game) holds it back
+= pleine fréquence non tenue à cette taille - le CPU (ou le jeu) la freine
+full rate is out of reach for the CPU at any resolution - half rate with frame generation
+= pleine fréquence hors de portée du CPU à toute résolution - demi-fréquence avec génération d'images
+full rate borderline at this size - the CPU (or the game) holds it back
+= pleine fréquence limite à cette taille - le CPU (ou le jeu) la freine
+full rate is borderline for the CPU - half rate is the safe choice
+= pleine fréquence limite pour le CPU - la demi-fréquence est le choix sûr
+full rate fits the CPU but needs a smaller picture or render scale - a choice: full rate or sharper half rate
+= la pleine fréquence convient au CPU mais demande une image ou une échelle de rendu plus petite - au choix : pleine fréquence ou demi-fréquence plus nette
+full rate fits this PC
+= la pleine fréquence convient à ce PC
+ (frame generation)
+=  (génération d'images)
+ (half rate)
+=  (demi-fréquence)
+  GPU load:          no reading (gpu_monitor=0, or Windows gives none for this card)\n
+=   Charge GPU:                 pas de mesure (gpu_monitor=0, ou Windows n'en donne pas pour cette carte)\n
+(rewritten every 30 s of VR driving; the performance hotkey turns a live display of the last 30 s on / off in the headset)\n\n
+= (réécrit toutes les 30 s de conduite en VR ; la touche de performances affiche / masque dans le casque un affichage en direct des 30 dernières s)\n\n
+Setup\n
+= Configuration\n
+  Game renders:      the same size (the upscaler as anti-aliasing only: DLAA)\n
+=   Le jeu rend:                à la même taille (l'upscaler sert seulement d'anticrénelage : DLAA)\n
+  Game renders:      the same size (no upscaling)\n
+=   Le jeu rend:                à la même taille (sans mise à l'échelle)\n
+off (one wide view for both eyes)
+= désactivé (une vue large pour les deux yeux)
+on, canted
+= activé, incliné
+on, off-centre
+= activé, décentré
+; frame generation
+=  ; génération d'images
+; half rate
+=  ; demi-fréquence
+Whole session
+= Session entière
+half rate
+= demi-fréquence
+full rate
+= pleine fréquence
+smaller: to reach full rate with frame generation and a little GPU in hand
+= plus petite : pour atteindre la pleine fréquence avec génération d'images et un peu de marge GPU
+smaller: to reach full rate with a little GPU in hand
+= plus petite : pour atteindre la pleine fréquence avec un peu de marge GPU
+larger: the GPU has room
+= plus grande : le GPU a de la marge
+Suggested size\n  none: the size is about right for this machine, the GPU is not what limits, or there are not yet 5 minutes of driving to go on.\n\n
+= Taille suggérée\n  aucune : la taille convient à peu près à cette machine, le GPU n'est pas la limite, ou il n'y a pas encore 5 minutes de conduite sur lesquelles s'appuyer.\n\n
+assumed until a drive at other settings: the upscaler's own time is the output part
+= supposé jusqu'à une conduite avec d'autres réglages : le temps propre de l'upscaler est la part de sortie
+frame gen, full
+= génération d'images, pleine
+half rate, full
+= demi-fréquence, pleine
+full
+= pleine
+Restarted VR to work around\nan OpenXR Toolkit bug
+= VR redémarrée pour contourner\nun bug d'OpenXR Toolkit
+VR restarted
+= VR redémarrée
+Another mod found:\n%s\nRemove it if the picture freezes.
+= Autre mod détecté :\n%s\nSupprimez-le si l'image se fige.
+FH6 VR %s%s
+= FH6 VR %s%s
+Restarting VR to work around\nan OpenXR Toolkit bug
+= Redémarrage de la VR pour contourner\nun bug d'OpenXR Toolkit
+GrayHorizon is set up for this headset.\nRestart the game now:\nlearning mode starts then.
+= GrayHorizon est configuré pour ce casque.\nRelancez le jeu maintenant :\nl'apprentissage démarrera alors.
+HUD layout saved as the default
+= Disposition du HUD enregistrée par défaut
+for this car (%ls)
+= pour cette voiture (%ls)
+Delete this 3D screenshot?\nEnter again to delete it (to the Recycle Bin)  -  anything else: keep it
+= Supprimer cette capture 3D ?\nValider encore pour la supprimer (vers la Corbeille)  -  autre chose : la garder
+CPU %.2f ms per game frame, full rate allows %.2f at %.0f Hz, but at full rate only %.0f%% of the time
+= CPU %.2f ms par image du jeu, la pleine fréquence permet %.2f à %.0f Hz, mais à pleine fréquence seulement %.0f%% du temps
+CPU %.2f ms per game frame (busiest tenth %.2f), full rate allows %.2f at %.0f Hz
+= CPU %.2f ms par image du jeu (dixième le plus chargé %.2f), la pleine fréquence permet %.2f à %.0f Hz
+at full rate %.0f%% of the time, GPU %.0f%% while below it, at %.0f Hz
+= à pleine fréquence %.0f%% du temps, GPU %.0f%% en dessous, à %.0f Hz
+; GPU %.2f ms per eye picture, full rate allows %.2f
+=  ; GPU %.2f ms par image d'œil, la pleine fréquence permet %.2f
+  Time measured:     %u min %02u s of VR driving\n
+=   Temps mesuré:               %u min %02u s de conduite en VR\n
+  Frame rate:        %.1f stereo pairs/s typical, headset wants %.1f (= %.0f fps in the game)\n
+=   Fréquence d'images:         %.1f paires stéréo/s typique, le casque veut %.1f (= %.0f fps dans le jeu)\n
+  At full rate:      %.0f%% of the time%s\n
+=   À pleine fréquence:         %.0f%% du temps%s\n
+  Slowest 5 seconds: %.1f pairs/s at %02u:%02u:%02u\n
+=   5 secondes les plus lentes: %.1f paires/s à %02u:%02u:%02u\n
+  GPU load:          %.0f%% typical, %u%% peak
+=   Charge GPU:                 %.0f%% typique, %u%% en pointe
+, %.0f%% while below full rate
+= , %.0f%% sous la pleine fréquence
+  GPU temperature:   %.0f C average, %.0f C max\n
+=   Température GPU:            %.0f °C en moyenne, %.0f °C au maximum\n
+  Verdict:           %s\n\n
+=   Verdict:                    %s\n\n
+Learning mode active.\nJust drive - pause when it asks.
+= Apprentissage actif.\nRoulez – mettez en pause quand il le demande.
+Learning mode: next step.\nPause the game to continue.
+= Apprentissage : étape suivante.\nMettez le jeu en pause pour continuer.
+Learning mode is done!\nPause the game to see the results.
+= L'apprentissage est terminé !\nMettez le jeu en pause pour voir les résultats.
+Learning mode: drive in VR first\n(the headset is not measured yet)
+= Apprentissage : roulez d'abord en VR\n(le casque n'est pas encore mesuré)
+Learning mode needs the GPU load\n(gpu_monitor is off)
+= L'apprentissage a besoin de la charge GPU\n(gpu_monitor est désactivé)
+Learning mode stopped.\nNo GPU load is reported,\nso there is nothing to learn from.
+= Apprentissage arrêté.\nAucune charge GPU n'est signalée,\nil n'y a donc rien à apprendre.
+%s VR mod %s - performance summary, written %04u-%02u-%02u %02u:%02u:%02u\n
+= Mod VR %s %s - résumé des performances, écrit le %04u-%02u-%02u %02u:%02u:%02u\n
+  Headset image:     %ux%u per eye, headset %ls\n
+=   Image du casque:            %ux%u par œil, casque %ls\n
+  Trim:              top %.1f%%, bottom %.1f%%, inner (nose side) %.1f%%, outer %.1f%% of a %ux%u picture not drawn\n
+=   Rognage:                    haut %.1f%%, bas %.1f%%, intérieur (côté nez) %.1f%%, extérieur %.1f%% d'une image %ux%u non dessinés\n
+  Game renders:      %ux%u (upscaled to the headset image)\n
+=   Le jeu rend:                %ux%u (mis à l'échelle vers l'image du casque)\n
+  Graphics card:     %ls\n
+=   Carte graphique:            %ls\n
+  Per-eye rendering: %s%s\n
+=   Rendu par œil:              %s%s\n
+Full rate check (%s now)\n  %s.\n\n
+= Vérification pleine fréquence (%s maintenant)\n  %s.\n\n
+Suggested size\n  %ux%u per eye at a render scale of %.0f%%, instead of %ux%u at %.0f%%, from the medians of the last 6\n  minutes of driving (the full size first, the render scale down to 50%% before the size comes down).\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= Taille suggérée\n  %ux%u par œil à une échelle de rendu de %.0f%%, au lieu de %ux%u à %.0f%%, d'après les médianes des 6 dernières\n  minutes de conduite (d'abord la taille complète, l'échelle de rendu jusqu'à 50%% avant que la taille baisse).\n  GrayHorizon Settings : lancez le mode apprentissage pour qu'il le règle pour vous, ou réglez-le avec le curseur de taille.\n\n
+Suggested size\n  %ux%u per eye instead of %ux%u (%s), from the medians of the last 6 minutes of driving.\n  GrayHorizon Settings: start learning mode to have it set for you, or set it with the size slider.\n\n
+= Taille suggérée\n  %ux%u par œil au lieu de %ux%u (%s), d'après les médianes des 6 dernières minutes de conduite.\n  GrayHorizon Settings : lancez le mode apprentissage pour qu'il le règle pour vous, ou réglez-le avec le curseur de taille.\n\n
+learned from the last %d drives
+= appris des %d dernières conduites
+What the GPU time follows\n  %.2f ms per eye picture: rendered pixels %.0f%%, output size %.0f%% (%s).\n\n
+= Ce dont dépend le temps GPU\n  %.2f ms par image d'œil : pixels rendus %.0f%%, taille de sortie %.0f%% (%s).\n\n
+How to read it\n  Smooth VR needs the pairs/s figure at the headset's rate. If it is below that and the GPU load is %.0f%% or\n  more, the GPU is the limit: lower the resolution in GrayHorizon Settings or a graphics setting in the game.\n  (The two eyes are drawn as alternating frames, so frames start to drop a little before it reads 100%%.) If\n  it is below that with the GPU under %.0f%%, it is mostly something else (CPU, the game itself, a\n  headset smoothing mode): a lower resolution will help little.\n
+= Comment le lire\n  Une VR fluide demande que les paires/s atteignent la fréquence du casque. Si elles sont en dessous et que la charge GPU est de %.0f%% ou\n  plus, le GPU est la limite : baissez la résolution dans GrayHorizon Settings ou un réglage graphique du jeu.\n  (Les deux yeux sont dessinés en images alternées, donc des images tombent un peu avant 100%%.) Si\n  elles sont en dessous avec le GPU sous %.0f%%, c'est surtout autre chose (CPU, le jeu lui-même, un\n  mode de lissage du casque) : baisser la résolution aidera peu.\n
+Performance: nothing measured yet
+= Performances : rien de mesuré pour l'instant
+it appears once you drive in VR
+= s'affiche dès que vous roulez en VR
+%.1f of %.1f pairs/s, %s rate %.0f%%  |  GPU %.0f%%, peak %u%%
+= %.1f sur %.1f paires/s, fréquence %s %.0f%%  |  GPU %.0f%%, pic %u%%
+%.1f of %.1f pairs/s, %s rate %.0f%% of the time
+= %.1f sur %.1f paires/s, fréquence %s %.0f%% du temps
+Performance display off
+= Affichage des performances désactivé
+map
+= carte
+speedo
+= compteur
+radar
+= radar
+top
+= haut
+cards
+= cartes
+rewards
+= récompenses
+bottom
+= bas
+drive_mode
+= mode de conduite
+no VR driving measured yet
+= aucune conduite VR mesurée pour l'instant
+Full rate with frame generation
+= Pleine fréquence avec génération d'images
+Full rate at half rate
+= Pleine fréquence en demi-fréquence
+GPU has room: resolution or settings can go up
+= Le GPU a de la marge : résolution ou réglages peuvent augmenter
+Frame generation with a little GPU to spare
+= Génération d'images avec un peu de marge GPU
+Half rate with a little GPU to spare
+= Demi-fréquence avec un peu de marge GPU
+Full rate with a little GPU to spare
+= Pleine fréquence avec un peu de marge GPU
+Frame generation, GPU at its limit
+= Génération d'images, GPU à sa limite
+Half rate, GPU at its limit
+= Demi-fréquence, GPU à sa limite
+Full rate, GPU at its limit
+= Pleine fréquence, GPU à sa limite
+Below full rate (no GPU reading on this card)
+= Sous la pleine fréquence (pas de mesure GPU sur cette carte)
+GPU-limited: lower the resolution or a graphics setting
+= Limité par le GPU : baissez la résolution ou un réglage graphique
+Limited by the CPU: reduce graphics quality settings
+= Limité par le CPU : baissez les réglages de qualité graphique
+3D screenshot saved
+= Capture 3D enregistrée
+Screenshot saved: Pictures\\GrayHorizon
+= Capture enregistrée : Images\\GrayHorizon
+Screenshot could not be saved (see the log)
+= La capture n'a pas pu être enregistrée (voir le journal)
+Screenshot: only while VR is running
+= Capture d'écran : uniquement pendant la VR
+NVIDIA Smooth Motion looks to be on.\nIt breaks the 3D picture in this mod.\nTurn it off in the NVIDIA App.
+= NVIDIA Smooth Motion semble activé.\nIl perturbe l'image 3D de ce mod.\nDésactivez-le dans NVIDIA App.
+
+# --- FH5 mod (headset menu and messages)
+Foveated rendering: not available (gh5vr.ini dx_extras=1)
+= Rendu fovéal : non disponible (gh5vr.ini dx_extras=1)
+FH5 VR %s%s
+= FH5 VR %s%s
+
+# --- FH4 mod (headset menu and messages)
+Culling uses the headset FOV
+= Le culling utilise le champ de vision du casque
+Culling follows your head
+= Le culling suit votre tête
+Per-eye rendering
+= Rendu par œil
+VR
+= VR
+Resolution: click into the game window first
+= Résolution : cliquez d'abord dans la fenêtre du jeu
+Unpause to continue learning mode
+= Quittez la pause pour poursuivre l'apprentissage
+Learning mode: pause the game to continue
+= Apprentissage : mettez le jeu en pause pour continuer
+Resolution %ux%u, render scale %.0f%%
+= Résolution %ux%u, échelle de rendu %.0f%%
+Resolution %ux%u
+= Résolution %ux%u
+New resolution: pause the game to apply
+= Nouvelle résolution : mettez le jeu en pause pour l'appliquer
+HUD snapshot
+= Instantané du HUD
+%.0f fps   %.0f pairs/s
+= %.0f i/s   %.0f paires/s
+Foveated rendering: not supported on this GPU
+= Rendu fovéal : non pris en charge par ce GPU
+Per-eye ON: turn SSAO off (edges fringe)
+= Par œil ACTIVÉ : désactivez le SSAO (franges sur les contours)
+FH4 VR %s%s
+= FH4 VR %s%s
+Learning mode: one more check.\nPause the game to continue.
+= Apprentissage : encore une vérification.\nMettez le jeu en pause pour continuer.
+Learning mode: pause the game\nto continue.
+= Apprentissage : mettez le jeu en pause\npour continuer.
+left
+= gauche
+center
+= centre
+
+# --- FH3 mod (headset menu and messages)
+Render size stress: 120 changes - stay in the pause menu
+= Test de taille de rendu : 120 changements – restez dans le menu pause
+FH3 VR %s%s
+= FH3 VR %s%s
+3D screenshot saved: %ls
+= Capture 3D enregistrée : %ls
+Screenshot saved: %ls
+= Capture enregistrée : %ls
+
+# --- no longer used (kept in case the string comes back)
+Per-eye rendering on / off
+= Rendu par œil activé / désactivé
+sharpness %d%%
+= netteté %d%%
+HUD misaligned or panels missing?\nPress %s, go to Adjust HUD,\nthen Capture area to line them up.
+= HUD décalé ou éléments manquants ?\nAppuie sur %s, va dans Ajuster le HUD,\npuis Zone de capture pour les aligner.
+Run the game once: it sets itself up for this headset. Then restart it, and learning mode starts.
+= Lancez le jeu une fois : il se configure pour ce casque. Relancez-le ensuite, et le mode apprentissage démarre.
+Learning mode: drive %s of %s. Drive 3 minutes, then restart the game.
+= Apprentissage : session %s sur %s. Roulez 3 minutes, puis relancez le jeu.
+Start the game once with the Start button: it sets itself up for this headset. Then restart it, and learning mode starts.
+= Lancez le jeu une fois avec le bouton Lancer : il se configure pour ce casque. Relancez-le ensuite, et le mode apprentissage démarre.
+<  %s  >  (next start)
+= <  %s  >  (prochain lancement)
+Glance toward the edges to test each option. Choose the best option that still looks sharp to you. Learning Mode will fine-tune the image to match.
+= Regardez vers les bords pour tester chaque option. Choisissez la meilleure option qui vous paraît encore nette. Le mode apprentissage ajustera ensuite l'image en conséquence.
+Try them and glance toward the edges: pick the most speed you can't see. Learning mode then fits the picture to it.
+= Essayez-les en regardant vers les bords : prenez le plus rapide que vous ne remarquez pas. Le mode apprentissage adapte ensuite l'image à ce choix.
+Foveated rendering draws the outer parts of each eye's view in less detail, where the lenses blur anyway. The GPU time it saves goes into a sharper picture overall.
+= Le rendu fovéal dessine les parties extérieures de la vue de chaque œil avec moins de détails, là où les lentilles floutent de toute façon. Le temps GPU gagné sert à rendre toute l'image plus nette.
+•  **Off**: Full detail everywhere
+= •  **Désactivé** : tous les détails partout
+•  **Quality**: Full detail up to 40° from the center (recommended)
+= •  **Qualité** : tous les détails jusqu'à 40° du centre (recommandé)
+•  **Balanced**: Full detail up to 30° from the center
+= •  **Équilibré** : tous les détails jusqu'à 30° du centre
+•  **Performance**: Full detail up to 22° from the center, the most speed
+= •  **Performance** : tous les détails jusqu'à 22° du centre, le plus rapide
+1. **Trim the hidden** edges of the screen
+= 1. **Rogner les bords cachés** de l'écran
+2. **Pick an upscaler** for your graphics card
+= 2. **Choisir un upscaler** pour votre carte graphique
+3. Take a short test drive so the mod can tune itself
+= 3. Faire un petit essai sur la route pour que le mod se règle tout seul
+1. **Pick an upscaler** for your graphics card
+= 1. **Choisir un upscaler** pour votre carte graphique
+2. Take a short test drive so the mod can tune itself
+= 2. Faire un petit essai sur la route pour que le mod se règle tout seul
+Full rate needs a small picture (%ux%u).\nLearning goes on with half rate\nand frame generation.
+= La pleine fréquence exige une petite image (%ux%u).\nL'apprentissage continue en demi-fréquence\navec génération d'images.
+Full rate learned: %ux%u.\nLearning goes on with half rate\nand frame generation.
+= Pleine fréquence apprise : %ux%u.\nL'apprentissage continue en demi-fréquence\navec génération d'images.
+Full rate needs a small picture (%ux%u).\nLearning half rate with frame generation\nnext: pause the game to continue.
+= La pleine fréquence exige une petite image (%ux%u).\nEnsuite, apprentissage de la demi-fréquence avec génération d'images :\nmettez le jeu en pause pour continuer.
+Full rate learned: %ux%u.\nNow half rate with frame generation:\npause the game to continue.
+= Pleine fréquence apprise : %ux%u.\nMaintenant la demi-fréquence avec génération d'images :\nmettez le jeu en pause pour continuer.
+Learning mode: frame generation\nsuits this CPU better than full rate.\nLearning goes on with it.
+= Apprentissage : la génération d'images\nconvient mieux à ce CPU que la pleine fréquence.\nL'apprentissage continue avec elle.
+Learning mode: this PC can reach\nfull rate. Learning goes on with it.
+= Apprentissage : ce PC peut atteindre\nla pleine fréquence. L'apprentissage continue avec elle.
+Seat forward / back 1 cm
+= Siège avant / arrière 1 cm
+Seat up / down 1 cm
+= Siège haut / bas 1 cm
+Stable camera on / off
+= Caméra stable activée / désactivée
+Sharpening + / - 0.1
+= Netteté + / - 0,1
+Screenshots of both eyes, side by side
+= Captures des deux yeux, côte à côte
+Multi-threaded frame handling (disable if FPS is very slow)
+= Traitement des images multithread (à désactiver si les FPS sont très bas)
+The game is not running. Its live status shows here while it is.
+= Le jeu n'est pas lancé. Son état en direct s'affiche ici pendant qu'il tourne.
+Assign keys and wheel/controller buttons for the menu here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= Attribuez ici les touches et les boutons du volant/de la manette pour le menu. Plusieurs boutons et touches sont possibles, séparés par une virgule. Pour une touche, cliquez dans la case et tapez le nom de la touche (en anglais, par exemple "Ctrl + Shift + A"). Pour un bouton, cliquez dans la case et appuyez sur le bouton : il est rempli automatiquement.
+Assign keys and wheel/controller buttons for the hotkeys here. Multiple buttons and keys are allowed, separate each with a comma. To assign a key, click on the box and type in the name of the key. Modifiers are allowed, such as "Ctrl + Shift + A". To assign a button, click on the box, and press the button. It will be filled in for you automatically.
+= Attribuez ici les touches et les boutons du volant/de la manette pour les raccourcis. Plusieurs boutons et touches sont possibles, séparés par une virgule. Pour une touche, cliquez dans la case et tapez le nom de la touche (en anglais, par exemple "Ctrl + Shift + A"). Pour un bouton, cliquez dans la case et appuyez sur le bouton : il est rempli automatiquement.
+The game has set itself up for this headset: its sizes are on the sliders now.
+= Le jeu s'est configuré pour ce casque : ses tailles sont maintenant sur les curseurs.
+The game has set itself up for a headset: save or close this window to see its sizes.
+= Le jeu s'est configuré pour un casque : enregistrez ou fermez cette fenêtre pour voir ses tailles.
+Save the changes?
+= Enregistrer les modifications ?
+GrayHorizon VR for %s - settings and live status (%s)
+= GrayHorizon VR pour %s – paramètres et état en direct (%s)
+The OpenXR runtime this game uses. System default follows the Windows setting (the "make default" button in SteamVR, Pimax Play, Virtual Desktop...). Pick one here to use it for this game only.
+= Le runtime OpenXR utilisé par ce jeu. Par défaut du système suit le réglage de Windows (le bouton "définir par défaut" de SteamVR, Pimax Play, Virtual Desktop...). Choisissez-en un ici pour l'utiliser uniquement avec ce jeu.
+Reset to defaults: puts the ticked parts back to how a new install has them. Your current files are backed up first. Close the game before you press it.
+= Rétablir les valeurs par défaut : remet les parties cochées comme après une nouvelle installation. Vos fichiers actuels sont d'abord sauvegardés. Fermez le jeu avant de cliquer.
+Open / close works at any time. The others only act while the menu is open; while it is closed they reach the game as usual.
+= Ouvrir / fermer fonctionne à tout moment. Les autres n'agissent que lorsque le menu est ouvert ; menu fermé, elles vont au jeu comme d'habitude.
+Save
+= Enregistrer
+Performance summary
+= Résumé des performances
+Close
+= Fermer
+The zip did not work (%s) - downloading the files one by one ...
+= Le zip n'a pas fonctionné (%s) – téléchargement des fichiers un par un ...
+Start Forza Horizon 3
+= Lancer Forza Horizon 3
+Video
+= Vidéo
+Up / down: choose  -  Left / right: change  -  Back: close
+= Haut / bas : choisir  -  Gauche / droite : modifier  -  Retour : fermer
+Up / down: choose  -  Left / right: change  -  Back: back
+= Haut / bas : choisir  -  Gauche / droite : modifier  -  Retour : retour
+Screenshot
+= Capture d'écran
+Learning mode: drive %d of %d done.\nRestart the game when you like.
+= Apprentissage : session %d sur %d terminée.\nRelancez le jeu quand vous voulez.
+Learning mode done: %ux%u.\nRestart the game to use it.
+= Apprentissage terminé : %ux%u.\nRelancez le jeu pour l'utiliser.
+Learning mode: drive %d of %d.\nDrive 3 minutes, then restart the game.
+= Apprentissage : session %d sur %d.\nRoulez 3 minutes, puis relancez le jeu.
+Learning mode: this start is not\nthe planned drive %d. Restart the game.
+= Apprentissage : ce lancement n'est pas\nla session %d prévue. Relancez le jeu.
+Learning mode done: %ux%u at %.0f%%.\nRender scale mattered %d%%, picture size %d%%.\nRestart the game to use it.
+= Apprentissage terminé : %ux%u à %.0f%%.\nInfluence de l'échelle de rendu %d%%, de la taille d'image %d%%.\nRelancez le jeu pour l'utiliser.
+Learning mode: drive %d of %d done.\nOne more to confirm.\nRestart the game when you like.
+= Apprentissage : session %d sur %d terminée.\nEncore une pour confirmer.\nRelancez le jeu quand vous voulez.
+right
+= droite

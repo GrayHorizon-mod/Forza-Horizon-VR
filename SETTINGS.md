@@ -107,9 +107,12 @@ Most users never need to edit the `.ini` file directly, as common settings are a
 | `half_rate` | `1` = render each eye every other headset frame for extra GPU headroom. `0` (default) = full rate. Also in **`F12` menu → Graphics**. |
 | `frame_gen` | With `half_rate=1`: `1` (default) = built-in frame generation creates in-between frames; `0` = repeats last frame. Also in **`F12` menu → Graphics**. |
 | `trim_inner` / `trim_outer` | Canted rendering trim percentages (`0` to `40`) for nose/temple edges, saved per headset under `[headset_...]`. Also in **`F12` menu → Graphics**. |
+| `cine_fullheight` | FH4, FH5 and FH6: `1` (default) = no black bars at the top and bottom of the picture in cinematic scenes and the FH5 garage. `0` = keep the game's bars. |
 | `wait_thread` | `1` (default) = waits for the next headset frame slot on a dedicated thread one frame ahead to avoid dropped frames. `0` = wait on the game's render thread. |
 | `reshade` / `reshade_dll` | `1` = enable ReShade in VR; `reshade_dll` overrides the default DLL path (`C:\ProgramData\ReShade\ReShade64.dll` for manual installs). |
 | `reshade_monitor` | `0` (default) = turn off ReShade on the desktop monitor while VR is active and the `Home` overlay is closed (saves GPU performance). `1` = keep monitor effects on always. |
+| `reshade_vr_menu` | `1` (default) = while the ReShade overlay is open in VR, show it (the monitor's picture, mouse pointer included) on a panel in the headset. `0` = overlay on the monitor only. |
+| `reshade_vr_crop` | How much of the monitor's picture that panel shows, from the left. `auto` (default) = up to the edge of ReShade's window, found in the picture so it follows a resize (ReShade's saved layout, or the left half, if it can't be found). A number = that percent of the width, e.g. `100` = all of it. |
 | `reshade_builtin_sync` | `0` (default) = GrayHorizon syncs monitor overlay changes to the headset. `1` = use ReShade's built-in *Effect Runtime Sync* add-on instead. |
 | `reshade_depth` | `0` (default) = disable ReShade's *Generic Depth* add-on for better FPS in VR. `1` = re-enable depth buffer access. |
 
