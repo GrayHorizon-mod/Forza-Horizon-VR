@@ -108,6 +108,7 @@ Most users never need to edit the `.ini` file directly, as common settings are a
 | `frame_gen` | With `half_rate=1`: `1` (default) = built-in frame generation creates in-between frames; `0` = repeats last frame. Also in **`F12` menu → Graphics**. |
 | `trim_inner` / `trim_outer` | Canted rendering trim percentages (`0` to `40`) for nose/temple edges, saved per headset under `[headset_...]`. Also in **`F12` menu → Graphics**. |
 | `cine_fullheight` | FH4, FH5 and FH6: `1` (default) = no black bars at the top and bottom of the picture in cinematic scenes and the FH5 garage. `0` = keep the game's bars. |
+| `wide_screen` | FH3 only: `1` = render at a widescreen (16:9) resolution, so the game lays out its menus and HUD as on a monitor. Your field of view in the headset stays the same, and so does the total number of pixels: the picture is sharper across and softer up and down. `0` (default) = the headset's own shape. Applies the next time the game starts. |
 | `wait_thread` | `1` (default) = waits for the next headset frame slot on a dedicated thread one frame ahead to avoid dropped frames. `0` = wait on the game's render thread. |
 | `reshade` / `reshade_dll` | `1` = enable ReShade in VR; `reshade_dll` overrides the default DLL path (`C:\ProgramData\ReShade\ReShade64.dll` for manual installs). |
 | `reshade_monitor` | `0` (default) = turn off ReShade on the desktop monitor while VR is active and the `Home` overlay is closed (saves GPU performance). `1` = keep monitor effects on always. |
