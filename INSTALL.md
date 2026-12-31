@@ -147,4 +147,5 @@ GrayHorizon Settings.exe checks the GitHub Releases page whenever it opens (this
 
 - **Steam:** Delete the copied DLLs, GrayHorizon Settings.exe, ReShade folders (if installed), and all gh?vr* files in the game folder.
 - **Game Pass:** Delete the mod files in the game's Content folder, then delete the Documents\GrayHorizon\FH5 or FH6 folder.
-- **Forza Horizon 3:** Close FH3 and GrayHorizon Settings, run Uninstall GrayHorizon FH3.cmd from your mod folder (it shows what it will remove, asks first, and deletes the desktop shortcut), then delete the mod folder. (On a loose-folder copy, also rename gfsdk_orig.dll back to GFSDK_Aftermath_Lib_UWP.x64.dll).
+- **Forza Horizon 3:** Close FH3 and GrayHorizon Settings, run Uninstall GrayHorizon FH3.cmd from your mod folder (it shows what it will remove, asks first, and deletes the desktop shortcut), then delete the mod folder.
+  - **If you put the mod in FH3's own folder (loose-folder copy), do not delete that folder, even though the uninstaller's last message says to: it is the game.** Instead, delete the mod's `GFSDK_Aftermath_Lib_UWP.x64.dll`, rename `gfsdk_orig.dll` to `GFSDK_Aftermath_Lib_UWP.x64.dll`, then delete the mod's other files.

@@ -18,7 +18,7 @@ GrayHorizon is free. If it provides enjoyment for you, [tips are welcome](https:
 
 ## Features
 
-- **Full 3D views & cameras:** True stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode (with wheel steering), photo mode, Forzavista, and cutscenes.
+- **Full 3D views & cameras:** Stereo 3D with OpenXR head tracking across cockpit, hood, bumper, chase cameras, drone mode (with wheel steering), photo mode, Forzavista, and cutscenes.
 - **VR floating menus:** Menus float on a virtual screen in front of you.
 - **Performance & scaling:** Built-in frame generation at half frame rate, stable cockpit camera (removes head-bob / G-force lean for motion rigs), canted per-eye rendering, optional foveated rendering, and picture trim.
 - **Upscaling & anti-aliasing:** Supports DLSS (NVIDIA RTX), FSR (any GPU), or the mod's built-in TAA.
@@ -57,7 +57,7 @@ Learns the best picture size, render scale, and frame rate mode for your PC in a
 ### Uninstall
 
 - **FH4 / FH5 / FH6:** Delete the mod's files from the game folder (plus `Documents\GrayHorizon` on Game Pass).
-- **FH3:** Run `Uninstall GrayHorizon FH3.cmd` (also removes the desktop shortcut), then delete its folder.
+- **FH3:** Run `Uninstall GrayHorizon FH3.cmd` (also removes the desktop shortcut), then delete its folder. If you put the mod in FH3's own folder, don't delete that folder: it is the game. See [INSTALL.md](INSTALL.md).
 
 Full install steps, Game Pass notes, and the [FH4 Save Converter](https://github.com/GrayHorizon-mod/FH4-Save-Converter) are in [INSTALL.md](INSTALL.md).
 
