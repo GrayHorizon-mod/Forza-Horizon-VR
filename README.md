@@ -1,5 +1,7 @@
 # GrayHorizon: VR mods for Forza Horizon 3, 4, 5 and 6
 
+# High CPU utilization in Forza Horizon 5 and 6 will be fixed with the next update. #
+
 Not affiliated with Playground / Turn 10 / Xbox / Microsoft. Use at your own risk.
 
 Four separate injectors (one per game) that share the same design and settings program, putting most of the game into stereo 3D with full OpenXR head tracking—cockpit, exterior cameras, and menus included.
